@@ -1,0 +1,90 @@
+{
+  "date_label": "Nov 28, 2026",
+  "briefings": "Briefing #44",
+  "hook": "San Diego signed its AI deal, it did not just talk about it. The signed note has no revenue share, no launch date, and no pricing.",
+  "market_map": "Today has two stories. San Diego signed a deal with an AI firm to explain home values, and PropIQ launched a fast rental scorer.",
+  "where_we_play": "For Jessica: build the pack that helps a small firm sign with the San Francisco listing database. The pack would hold the data map, the rules and audit terms, and proof the tool can explain its answers. It would also hold draft deal terms, ready to sign. San Diego shows the pack is needed, but a pack alone does not create demand.",
+  "one_line": "Build the collaboration pack.",
+  "days": [
+    {
+      "date": "2026-11-28",
+      "stories": [
+        {
+          "title": "Correction: San Diego MLS deal is signed, not just a talk",
+          "summary": "The San Diego MLS, the shared listing database agents use there, signed a deal with ZaminAI on Nov 16. The signed note is a memorandum of understanding, a statement of intent to work together. It runs through the Global Data Exchange, a network for sharing listing data across markets. It does not mention a revenue share, a launch date, or pricing.",
+          "tags": [
+            "pipes",
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "Nov 17, ACCESS Newswire (companies' own announcement, read in full today)",
+              "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/zaminai-and-san-diego-mls-partner-to-advance-ai-powered-property-1253121"
+            }
+          ]
+        },
+        {
+          "title": "PropIQ 2.0 launches on Product Hunt, a 60-second rental deal scorer (vendor claim, waitlist only)",
+          "summary": "PropIQ says its 2.0 version launched on Product Hunt on Nov 27. You paste in a rental home and get a deal score in 60 seconds. It shows cash flow, the money left each month after costs, and yearly return. The new version is waitlist only, and its claims and 4.9 rating are its own.",
+          "tags": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "Nov 27, founder posts on Threads and Facebook, product site read in full today",
+              "url": "https://propiqhq.com"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The collaboration pack",
+      "text": "One gap is clear from the San Diego story. No one in this record sells a ready pack for a small firm that wants to sign with a listing database. The pack would hold the data map, the rules, and proof the tool can explain its answers. Jessica could use that pack for her pitch."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Nov 27",
+      "title": "Tuccori: still no outcome, 26 days after the hearing",
+      "text": "A guide updated Nov 27 still says no final approval order was found. More briefs are due Dec 14, in 16 days. The fund is $120.3M, with 132,000-plus claims, 25 opt-outs, and 2 objections."
+    },
+    {
+      "when": "Dec 3",
+      "title": "Compass / listing database fight",
+      "text": "No new filing came in this window. Compass must file motions to dismiss or split the two New York suits by Dec 3, in 5 days. The Nov 23 move to fold all 18 cases into one court in New York still stands."
+    },
+    {
+      "when": "Nov 8",
+      "title": "National Realtor group copyright policy (approved Nov 8)",
+      "text": "No group has said it will use this policy yet. The count stays at zero. No new user was reported in this window."
+    },
+    {
+      "when": "Nov 16",
+      "title": "RESO board voting Nov 16 to 30",
+      "text": "RESO is the group that sets listing-data standards for the field. Board voting ends Nov 30 at 11:59 pm PT, in 2 days. Data Dictionary 2.2 is due at the end of Q4."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (34 days)",
+      "text": "AB 2025, California's rental-ad disclosure law, takes effect Jan 1. Act 69, Wisconsin's ad rule for AI photos, starts the same day. All RESO endorsements end that day, and RESO sets listing-data standards."
+    },
+    {
+      "when": "Nov 30",
+      "title": "Calendar pointers",
+      "text": "The RE/MAX rollout of Leo Pro is Nov 30, in 2 days. Realty Force lists its launch the same day. Wispr's Demo Day is Dec 1, in 3 days."
+    },
+    {
+      "when": "Nov 19",
+      "title": "Weekly and monthly layer",
+      "text": "Nothing new is due today. The latest Inman Tech Roundup is still the Nov 19 edition. The latest NanaStack Weekly Stack is still #017, from Nov 16, and no new CRETI or Thesis Driven report has appeared."
+    },
+    {
+      "when": "Nov 28",
+      "title": "No news from the San Francisco listing database on vendor checks",
+      "text": "Topic 14 open questions are unchanged."
+    }
+  ]
+}
