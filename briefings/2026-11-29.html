@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="data:,">
+    <title>Real-estate briefing: 2026-11-29 (Sunday, #45) | Proptech Scouting Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --bg-soft: #f7f8f7;
+        --ink: #17201a;
+        --ink-2: #55615a;
+        --ink-3: #9aa59e;
+        --line: #e7ebe7;
+        --line-soft: #eef1ee;
+        --accent: #00b140;
+        --accent-dark: #00713a;
+        --accent-faint: #f3faf5;
+      }
+
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      h1, h2, h3, p, ul, ol { margin: 0; }
+      ul, ol { padding: 0; list-style: none; }
+      a { color: var(--accent-dark); }
+
+      .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px 140px; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 88px 0 0; }
+      .byline {
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--ink-2);
+        margin-bottom: 16px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .eyebrow b { color: var(--accent-dark); font-weight: 800; }
+      h1 {
+        margin-top: 28px;
+        font-size: clamp(38px, 6.6vw, 62px);
+        font-weight: 800;
+        letter-spacing: -0.038em;
+        line-height: 1.05;
+        color: var(--ink);
+        text-wrap: balance;
+      }
+      h1 .accent { color: var(--accent); }
+      h1 .keep-together { white-space: nowrap; }
+      .lede {
+        margin-top: 30px;
+        font-size: clamp(16px, 2.4vw, 18px);
+        font-weight: 500;
+        line-height: 1.6;
+        color: var(--ink-2);
+      }
+      .hook {
+        margin-top: 20px;
+        font-size: clamp(17px, 2.6vw, 19px);
+        font-weight: 700;
+        line-height: 1.45;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+        max-width: 52ch;
+      }
+      .hook .accent { color: var(--accent); }
+      .meta-line {
+        margin-top: 22px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .meta-line b { color: var(--ink-2); font-weight: 800; }
+      .full-brief {
+        margin-top: 14px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .full-brief a { color: var(--accent-dark); text-decoration: none; }
+      .full-brief a:hover { text-decoration: underline; }
+
+      /* ---------- Scouting Report ---------- */
+      .scouting { margin-top: 96px; }
+      .section-label {
+        font-size: 11.5px;
+        font-weight: 800;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        margin-bottom: 30px;
+      }
+      .scouting-item {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 20px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .scouting-item:first-of-type { border-top: none; padding-top: 0; }
+      .scouting-item:last-of-type { padding-bottom: 0; }
+      .scouting-label {
+        font-size: 12.5px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink);
+        padding-top: 5px;
+        white-space: nowrap;
+      }
+      .scouting-item p {
+        font-size: 17.5px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+      }
+      .scouting-item p strong { color: var(--ink); font-weight: 700; }
+
+      /* ---------- In one line (TL;DR) ---------- */
+      .oneline {
+        margin-top: 96px;
+        background: var(--accent-faint);
+        border-radius: 14px;
+        padding: 34px 36px;
+      }
+      .oneline .section-label { margin-bottom: 14px; }
+      .oneline p {
+        font-size: clamp(18px, 2.8vw, 21px);
+        line-height: 1.55;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      /* ---------- Jump nav + filters (quiet) ---------- */
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        margin: 88px -24px 0;
+        padding: 16px 24px;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line-soft);
+      }
+      .toolbar-inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+        align-items: baseline;
+      }
+      .toolbar-group { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+      .toolbar-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .jump, .filter-btn {
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        border: none;
+        background: none;
+        padding: 2px 0;
+        cursor: pointer;
+        text-decoration: none;
+        color: var(--ink-3);
+        transition: color 0.15s;
+      }
+      .jump:hover, .filter-btn:hover { color: var(--accent-dark); }
+      .filter-btn[aria-pressed="true"] {
+        color: var(--accent-dark);
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-thickness: 2px;
+        text-decoration-color: var(--accent);
+      }
+
+      /* ---------- Day sections ---------- */
+      .day { margin-top: 112px; scroll-margin-top: 96px; }
+      .day-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .day-head h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .day-head .day-date {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .day-head .today-badge {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+      }
+
+      /* ---------- Stories: headline + one line + source ---------- */
+      .cards { display: grid; }
+      .card {
+        padding: 38px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .card[hidden] { display: none; }
+      .card h3 {
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.3;
+      }
+      .one-line {
+        margin-top: 8px;
+        font-size: 16px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+        max-width: 58ch;
+      }
+      .src-row { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+      .src-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 13.5px;
+        font-weight: 700;
+        text-decoration: none;
+        color: var(--accent-dark);
+      }
+      .src-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .src-link .arrow { font-weight: 400; font-size: 12px; }
+
+      /* ---------- Openings / Permission watch ---------- */
+      .panel { margin-top: 112px; scroll-margin-top: 96px; }
+      .panel h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .panel .panel-sub {
+        margin-top: 10px;
+        font-size: 15.5px;
+        font-weight: 500;
+        color: var(--ink-3);
+      }
+      .openings { margin-top: 16px; display: grid; }
+      .openings li {
+        display: grid;
+        grid-template-columns: 36px 1fr;
+        gap: 14px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .openings .n {
+        font-weight: 800;
+        font-size: 13px;
+        color: var(--accent);
+        padding-top: 3px;
+      }
+      .openings strong { color: var(--ink); font-weight: 700; }
+
+      .watch-list { margin-top: 16px; display: grid; }
+      .watch-list li {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        gap: 18px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .watch-when {
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        padding-top: 4px;
+      }
+      .watch-list strong { color: var(--ink); font-weight: 700; }
+
+      footer {
+        margin-top: 112px;
+        border-top: 1px solid var(--line);
+        padding-top: 26px;
+        font-size: 13.5px;
+        color: var(--ink-3);
+        line-height: 1.7;
+        font-weight: 500;
+      }
+      footer a { color: var(--accent-dark); font-weight: 700; text-decoration: none; }
+      footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+      .empty-note {
+        display: none;
+        font-size: 14.5px;
+        color: var(--ink-3);
+        padding: 28px 0 4px;
+      }
+
+      @media (max-width: 560px) {
+        .wrap { padding: 0 20px 110px; }
+        .hero { padding: 56px 0 0; }
+        .toolbar { margin: 64px -20px 0; padding: 14px 20px; }
+        .scouting, .oneline { margin-top: 72px; }
+        .scouting-item { grid-template-columns: 1fr; gap: 4px; padding: 22px 0; }
+        .scouting-item p { font-size: 16.5px; }
+        .oneline { padding: 28px 24px; }
+        .day, .panel { margin-top: 84px; }
+        .card { padding: 30px 0; }
+        .card h3 { font-size: 19px; }
+        .watch-list li { grid-template-columns: 1fr; gap: 3px; padding: 22px 0; }
+        .openings li { padding: 22px 0; }
+        footer { margin-top: 84px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    
+      .brief-body h2 { margin-top: 40px; font-size: 20px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; }
+      .brief-body h3 { margin-top: 28px; font-size: 17px; font-weight: 800; }
+      .brief-body p { margin-top: 14px; font-size: 16px; line-height: 1.65; color: var(--ink); }
+      .brief-body ul { margin-top: 12px; padding-left: 20px; list-style: disc; }
+      .brief-body li { margin-top: 12px; font-size: 16px; line-height: 1.65; }
+      .brief-body li p { margin-top: 0; }
+      .brief-body a { color: var(--accent-dark); }
+      .brief-body strong { font-weight: 800; }
+      .brief-meta { margin-top: 18px; font-size: 14px; font-weight: 600; color: var(--ink-3); }
+      .back-link { display: inline-block; margin-top: 26px; font-size: 15px; font-weight: 700; color: var(--accent-dark); text-decoration: none; }
+      .back-link:hover { text-decoration: underline; }
+      .brief-footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+    </style>
+  </head>
+  <body><div class="wrap">
+    <header class="hero">
+      <p class="byline">Made by Damn JJ for Jessica Branson.</p>
+      <p class="eyebrow">Full daily brief · Briefing #</p>
+      <h1>Real-estate briefing: 2026-11-29 (Sunday, #45)</h1>
+      <p class="lede">The full daily brief behind today&rsquo;s Scouting Report &mdash; every story, flag, and watch item in full.</p>
+      <a class="back-link" href="https://damn-jjs-proptech-brief.onrender.com">&larr; Back to the Scouting Report</a>
+    </header>
+    <article class="brief-body">
+<p>Three findings. Window: Nov 28 07:30 PT to Nov 29 07:30 PT, the Thanksgiving weekend in the US. The top of the source list was quiet on new US launches again: no new US agent-tech launch dated Nov 28 to 29 surfaced on Inman, HousingWire, Real Estate News, RISMedia, Vendor Alley, or CRE Daily beyond the items below. The latest Inman Tech Roundup on file is still the Nov 19 edition. Plain language throughout; any industry term is explained where it first appears.</p>
+<h2>1. AgentLoft ships a read-only API for an agent&#x27;s own leads, plus an llms.txt summary for AI search (verified, product changelog)</h2>
+<p><strong>Nov 28, AgentLoft knowledge base, read in full today</strong> | <a href="https://help.agentloft.com/article/64-2026-11-28-new-agentloft-admin" target="_blank" rel="noopener">https://help.agentloft.com/article/64-2026-11-28-new-agentloft-admin</a> and <a href="https://help.agentloft.com/article/60-api-keys-agentloft-api" target="_blank" rel="noopener">https://help.agentloft.com/article/60-api-keys-agentloft-api</a></p>
+<ul>
+<li><strong>What it is.</strong> AgentLoft, a website platform for agents, redesigned its admin on Nov 28 and shipped two things that matter here. First, an <strong>AgentLoft API</strong>: an agent can create up to 10 API keys and read their own lead data and activity from their own tools, such as a custom integration, an AI tool, or a reporting dashboard. The current release is <strong>read-only</strong>: keys cannot change data, send emails, or see billing. Limits are 120 requests per minute per key, 300 across all keys. Second, an <strong>AI Site Summary (llms.txt)</strong>: a plain text file that helps AI search tools understand the agent&#x27;s site. The same release adds an Auto Search Alerts dashboard (sends, opens, clicks on automatic listing emails), saved-search emails to a lead&#x27;s partner too, and two-way notes sync with Follow Up Boss.</li>
+<li><strong>What it means for product opportunity.</strong> This is the agent&#x27;s own data becoming portable, in the small. The pattern in this record has been CRMs opening to outside AI through MCP (the connector that lets an assistant call outside tools). AgentLoft is the website layer doing the simpler version: a read-only key plus a machine-readable summary of the site. Neither piece is hard to copy. Together they are the start of a machine-readable storefront: an agent site that both a person and an agent can read, with the lead data readable by the agent&#x27;s own tools. That is JJ&#x27;s agent-findability stack (clean page, llms.txt, structured data) arriving as a built-in feature of a vendor platform, not as a hand-built extra. Reverse-engineer angle: the limits are published and narrow (read-only, leads and activity only), so the gap is everything it does not do yet: no write-back, no listing data, no MCP. A tool that sits on top of keys like this and does the follow-up work, with the agent approving each step, is the open layer above it.</li>
+</ul>
+<h2>2. MyStreets.ai launches on Product Hunt: street rankings as a seller lead magnet (vendor claim, single source)</h2>
+<p><strong>Launched Nov 28, Product Hunt listing via Nicheloom, checked today</strong> | <a href="https://www.nicheloom.com/launches/121999/" target="_blank" rel="noopener">https://www.nicheloom.com/launches/121999/</a></p>
+<ul>
+<li><strong>What it is.</strong> MyStreets.ai pitches <strong>street rankings for real estate</strong>. The launch copy, in the maker&#x27;s own words: home valuations are everywhere, so street rankings give a homeowner a new reason to look. A homeowner explores how their street ranks, revisits it, and asks questions about it. Agents bring it to their communities through <strong>branded reports and exclusive addresses</strong>, turning neighbourhood curiosity into conversations with potential sellers. The Product Hunt listing drew 3 upvotes in the Nicheloom snapshot. No independent coverage surfaced, no pricing was checked, and the data behind the rankings is not described in the launch copy. Label: vendor claim, single source. The launch tracker itself flags the hard part: credible street rankings depend on licensed property data (sales histories, listings, assessments) that a solo builder cannot easily get.</li>
+<li><strong>What it means for product opportunity.</strong> Mostly a pattern signal. The seller lead magnet is moving from &quot;what is my home worth&quot; (saturated) to &quot;where does my street rank&quot; (curiosity, comparison, a reason to return). The ranking is the hook; the agent&#x27;s branded report is the capture. For JJ and Jessica, the read is the same one as PropIQ yesterday: the front-end hook is cheap to build, the defensible part is the data underneath it. A street ranking built on public records plus permitted sold data, for one city an agent actually farms, would be stronger than a national ranking built on thin data. Do not treat MyStreets&#x27; rankings as verified; only the launch and the pitch are verified.</li>
+</ul>
+<h2>3. In San Francisco, renters and landlords are both sending bots to the apartment hunt (secondary summary of original reporting)</h2>
+<p><strong>Nov 28, SF Standard reporting by Jessica Blough, summarised by SF Times, summary read in full today</strong> | <a href="https://www.sftimes.com/brief/2026-11-28/914fc8-you-thought-the-sf-apartment-hunt-sucked-already-now-you-re-up-against-an/" target="_blank" rel="noopener">https://www.sftimes.com/brief/2026-11-28/914fc8-you-thought-the-sf-apartment-hunt-sucked-already-now-you-re-up-against-an/</a></p>
+<ul>
+<li><strong>What it is.</strong> The SF Standard reports that renters are using AI agents to search listings, and property managers are using them to vet applications and schedule tours. Two details carry the story. A Mission condo listing drew an application <strong>within two minutes</strong>, a speed the manager, Ryan Shane of Housing Guild Management, says would normally take at least five minutes; he suspects an AI agent submitted it, and says his firm now receives far more applications within hours than a year ago. On the renter side, one engineer used ChatGPT and an agent called Instinct to comb listings, then met automated leasing chats that pointed to Google photos instead of video tours. A founder in the story had an agent map neighbourhoods but <strong>wanted to press the application button himself</strong>. Label: this briefing read the SF Times summary, not the full SF Standard original, so treat the quotes as reported in that summary.</li>
+<li><strong>What it means for product opportunity.</strong> This is the consumer side of the permission story, in Jessica&#x27;s own market. Automation is now on both sides of a rental: search and apply on one side, vet and schedule on the other, with speed as the pressure on both. The trust line in the story is precise: people will let an agent search, rank, and draft, and they hesitate at the final click that commits them. That is the same licensee-in-the-loop shape this record keeps finding on the agent side, now showing up for renters. The product gap is disclosure and control: there is no standard way for a manager to know an application was agent-submitted, or for a renter to set what their agent may and may not submit. Watch item in the summary itself: whether managers begin formally reporting agent-submitted applications. None has yet, on this reporting.</li>
+</ul>
+<h2>Whitespace</h2>
+<p><strong>The machine-readable agent storefront, sold as one pack.</strong> Finding 1 shows a website vendor shipping the pieces one at a time: a read-only API for the agent&#x27;s leads, an llms.txt summary for AI search, an alerts dashboard. Finding 3 shows why it matters now: buyers, renters, and their agents increasingly arrive through a machine first. Nobody in this record sells the whole pack to a solo agent or small brokerage as one setup: the llms.txt summary written in the agent&#x27;s own voice, clean structured data for listings and reviews, a read-only key or MCP connection to the agent&#x27;s own leads, and a simple check that shows what ChatGPT, Claude, and Google actually say about that agent today. AgentLoft proves a platform can ship two of those pieces in a routine admin update, which means the window for an independent pack is closing from the platform side. The part a platform cannot ship is the cross-platform check and the voice: what every AI says about this one agent, fixed at the source. That is buildable now, needs no MLS permission, and sits directly on JJ&#x27;s agent-findability work.</p>
+<h2>Also noted</h2>
+<ul>
+<li><strong>Checked and ruled out as not new:</strong> a CEOWORLD piece dated Nov 29 on B Capital backing SohoAI and Inspace, an Australian pair building an AI that would negotiate for homebuyers. The piece itself dates the investment and merger to <strong>early November 2026</strong>, and says the negotiating capability is an ambition, not a shipped product. Not a November 28 to 29 launch; do not cite it as new.</li>
+<li><strong>JohnHart &quot;JANE&quot;</strong>: no new product coverage surfaced (nineteenth check). The company&#x27;s own recruiting site, checked today, still describes Jane as an AI coach inside its in-house SWARMcrm, scoring contacts against new listings and drafting replies. That is the vendor&#x27;s own description, not independent coverage, and it is not new.</li>
+<li><strong>Product Hunt, Nov 29 daily list, checked:</strong> 50 launches, no real-estate launch among them. Nov 28: MyStreets.ai above was the only real-estate launch found.</li>
+<li><strong>Calendar tomorrow, Monday Nov 30:</strong> the RE/MAX network rollout of Leo Pro and Realty Force&#x27;s listed launch date both land. Leo Pro itself launched in October (3,000+ paying subscribers within a month, per the company&#x27;s Nov 5 earnings call); tomorrow is the wider network step, not a new product.</li>
+</ul>
+<h2>Permission watch</h2>
+<ul>
+<li><strong>Tuccori: STILL no outcome, 27 days post-hearing.</strong> The final approval hearing was Nov 2; the judge took it under advisement and on Nov 6 asked for further briefs on whether the amounts are adequate, due <strong>Dec 14</strong> (15 days). The trackers checked today still report no final approval order and no payment date. $120.3M fund, 132,000+ claims, 25 opt-outs, 2 objections on file. Do not cite approval.</li>
+<li><strong>Compass / MLS fight:</strong> no new filing in-window. Compass&#x27;s motions to dismiss or split the two New York MLS suits are due <strong>Thursday Dec 3</strong> (4 days). The MLSs&#x27; Nov 23 motion to fold all 18 cases into one court in New York has no panel ruling yet; a decision is not expected before 2027.</li>
+<li><strong>NAR MLS copyright policy (approved Nov 8):</strong> no confirmed adopter yet; the count stays at zero, and no new adopter was reported in-window.</li>
+<li><strong>RESO board voting Nov 16 to 30</strong> ends tomorrow, Monday Nov 30 at 11:59 pm PT; no results until after it closes. Data Dictionary 2.2 is due at the end of Q4.</li>
+<li><strong>Double deadline Jan 1, 2027 (33 days):</strong> CA AB 2025 (rental ads) and WI Act 69 AI-photo disclosure take effect, and all RESO endorsements expire the same day.</li>
+<li><strong>Calendar pointers:</strong> Leo Pro network rollout and Realty Force launch, Monday Nov 30 (tomorrow). Wispr&#x27;s Demo Day is Tuesday Dec 1 (2 days).</li>
+<li><strong>Weekly/monthly layer:</strong> nothing new due today. The latest Inman Tech Roundup on file is still the Nov 19 edition, the latest NanaStack Weekly Stack is still #017 (Nov 16), and no new CRETI monthly or Thesis Driven quarterly has appeared.</li>
+<li><strong>No SFARMLS news on vendor credentialing.</strong> Topic 14 open questions unchanged.</li>
+</ul>
+    </article>
+    <footer class="brief-footer">Compiled from Damn JJ&rsquo;s daily briefings. Vendor figures are company claims. &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/2026-11-29.html">Short edition</a> &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/">Archive</a></footer>
+  </div></body></html>

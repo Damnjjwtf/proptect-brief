@@ -1,0 +1,106 @@
+{
+  "date_label": "Nov 29, 2026",
+  "briefings": "Briefing #45",
+  "hook": "AgentLoft now lets an agent read her own leads with her own tools. It also added a plain file that helps AI search read her site.",
+  "market_map": "Today has three stories. AgentLoft opens agent leads to outside tools, MyStreets ranks streets to find sellers, and San Francisco renters and landlords both use bots to hunt flats.",
+  "where_we_play": "For Jessica: sell the full pack for a solo agent or small firm. The pack has the llms.txt file in the agent's own voice, clean data for listings and reviews, and a read-only link to her own leads. It also checks what ChatGPT, Claude, and Google say about her today. No listing database permission is needed, and that cross-check is the part a platform cannot ship.",
+  "one_line": "The machine-readable agent storefront, sold as one pack.",
+  "days": [
+    {
+      "date": "2026-11-29",
+      "stories": [
+        {
+          "title": "AgentLoft ships a read-only key for an agent's own leads, plus an llms.txt file for AI search",
+          "summary": "AgentLoft, a website platform for agents, redid its admin on Nov 28. An agent can make up to 10 keys and read her own leads and activity in her own tools. The keys are read-only, so they cannot change data, send mail, or see billing. The same release adds an llms.txt file, a plain text file that helps AI search tools read the site.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Nov 28, AgentLoft knowledge base, read in full today",
+              "url": "https://help.agentloft.com/article/64-2026-11-28-new-agentloft-admin"
+            },
+            {
+              "label": "help.agentloft.com",
+              "url": "https://help.agentloft.com/article/60-api-keys-agentloft-api"
+            }
+          ]
+        },
+        {
+          "title": "MyStreets.ai launches on Product Hunt: street rankings as a seller lead magnet (vendor claim)",
+          "summary": "MyStreets.ai pitches street rankings for real estate, launched Nov 28 on Product Hunt. A homeowner checks how her street ranks, comes back, and asks questions about it. Agents use branded reports to turn that curiosity into talks with sellers. This is the maker's claim from one source, with 3 upvotes, no price checked, and no detail on the data.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Launched Nov 28, Product Hunt listing via Nicheloom, checked today",
+              "url": "https://www.nicheloom.com/launches/121999/"
+            }
+          ]
+        },
+        {
+          "title": "In San Francisco, renters and landlords both send bots to the apartment hunt",
+          "summary": "The SF Standard reports renters use AI agents to search listings in San Francisco. Property managers use them to check applications and book tours. One Mission condo got an application in two minutes, a speed the manager links to a bot. This briefing read a summary of that report, not the full original.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Nov 28, SF Standard reporting by Jessica Blough, summarised by SF Times, summary read in full today",
+              "url": "https://www.sftimes.com/brief/2026-11-28/914fc8-you-thought-the-sf-apartment-hunt-sucked-already-now-you-re-up-against-an/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The machine-readable agent storefront, sold as one pack",
+      "text": "One buildable gap stands out from this edition. No one sells the full storefront pack to a solo agent as one setup. The pack would join the llms.txt file, clean listing data, and a read-only lead link. It would also show what top AI tools say about that agent today."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Nov 2",
+      "title": "Tuccori: still no outcome, 27 days after the hearing",
+      "text": "The final hearing was Nov 2, and the judge asked for more briefs due Dec 14, in 15 days. Trackers still show no final order and no payment date. The fund is $120.3M, with 132,000-plus claims, 25 opt-outs, and 2 objections."
+    },
+    {
+      "when": "Dec 3",
+      "title": "Compass / listing database fight",
+      "text": "No new filing came in this window. Compass must file motions to dismiss or split the two New York suits by Thursday Dec 3, in 4 days. A Nov 23 move to fold all 18 cases into one New York court has no ruling yet."
+    },
+    {
+      "when": "Nov 8",
+      "title": "National Realtor group listing copyright policy (approved Nov 8)",
+      "text": "No group has said it will use this policy yet. The count stays at zero. No new user was reported in this window."
+    },
+    {
+      "when": "Nov 16",
+      "title": "RESO board voting Nov 16 to 30",
+      "text": "RESO is the group that sets listing-data standards. Voting ends Monday Nov 30 at 11:59 pm PT. Data Dictionary 2.2 is due at the end of Q4."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (33 days)",
+      "text": "AB 2025, California's rental-ad disclosure law, takes effect Jan 1. Act 69, Wisconsin's ad rule for AI photos, starts the same day. All RESO endorsements end that day, and RESO sets listing-data standards."
+    },
+    {
+      "when": "Nov 30",
+      "title": "Calendar pointers",
+      "text": "The RE/MAX rollout of Leo Pro and the Realty Force launch are Monday Nov 30, tomorrow. Wispr's Demo Day is Tuesday Dec 1, in 2 days."
+    },
+    {
+      "when": "Nov 19",
+      "title": "Weekly and monthly layer",
+      "text": "Nothing new is due today. The latest Inman Tech Roundup is still the Nov 19 edition. The latest NanaStack Weekly Stack is still #017, from Nov 16."
+    },
+    {
+      "when": "Nov 29",
+      "title": "No news from the San Francisco listing database on vendor checks",
+      "text": "Topic 14 open questions are unchanged."
+    }
+  ]
+}
