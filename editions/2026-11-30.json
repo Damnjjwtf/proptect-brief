@@ -1,0 +1,117 @@
+{
+  "date_label": "Nov 30, 2026",
+  "briefings": "Briefing #46",
+  "hook": "A renter could carry one checked report from home to home. Rental IQ wants to bring that idea to the US, but it has no date yet.",
+  "market_map": "Today has four stories. Rental IQ plans a US entry, Realty Force serves bank-owned homes, OffersTree adds land programs, and Leo reaches RE/MAX offices.",
+  "where_we_play": "For Jessica: the gap is a US renter passport. A renter would carry one report that shows income and what rent she can afford. Each report would have a check code, an end date, and a line that says how the form was sent. The hard part is state screening and privacy rules, and that work is the edge.",
+  "one_line": "The renter passport, built for US rules, with an agent-submission line on it.",
+  "days": [
+    {
+      "date": "2026-11-30",
+      "stories": [
+        {
+          "title": "Rental IQ plans a US entry with one reusable rent report (vendor claim, GlobeNewswire)",
+          "summary": "Braiin (Nasdaq: BRAI) and MK Tech plan to bring Rental IQ to the US, UK, and Canada. In Australia, a renter pays once and can reuse one report for three months. The report shows a summary, not bank details, and has a check code. There is no US date or price yet, and the $6.5B market size is the firms' own claim.",
+          "tags": [
+            "agent",
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "Nov 30, 07:45 ET, GlobeNewswire release from Braiin Limited, read in full today via the wire text",
+              "url": "https://www.stockwatch.com/news/item/u-z9886364-u!brai-20261130/u/brai"
+            }
+          ]
+        },
+        {
+          "title": "Realty Force launches today: a work system built only for REO brokers and agents (launch listing)",
+          "summary": "Realty Force is software for REO work, which means bank-owned homes after a foreclosure. It holds all assets and clients in one place and helps sell those homes. It costs $297 a month, with no cap on homes or team seats. This is one launch listing, with no user numbers checked.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Launched Nov 30, 2026, Better Launch listing, read in full today",
+              "url": "https://www.betterlaunch.co/product/realty-force"
+            }
+          ]
+        },
+        {
+          "title": "OffersTree opens dedicated programs for agents and investors in vacant land (vendor claim, PR Newswire)",
+          "summary": "OffersTree, a US market for vacant land, launched two new programs today. Agents get bulk listing help and a free helper service now, listed at $299 per listing later. Investors get one bulk view for many land plots. Land is hard to search in the MLS, the shared listing database agents use, and its sales figures are its own claims.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Nov 30, 2026, PR Newswire release from OffersTree, read in full today",
+              "url": "https://www.prnewswire.com/news-releases/offerstree-launches-dedicated-programs-for-real-estate-agents-and-institutional-land-investors-302950893.html"
+            }
+          ]
+        },
+        {
+          "title": "The Leo step to RE/MAX landed on schedule at single brokerages today (local posts)",
+          "summary": "Local RE/MAX posts say Leo 2.0 is live today, Nov 30. One post is from RE/MAX Four Corners, and a Nov 25 video from Edmonton said Leo Pro would start today. Leo Pro first launched Oct 20 for Real agents and had 3,000-plus paid users in a month. No national release was found, so this checks out office by office, not all at once.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Nov 30, 2026, 05:53 PT, RE/MAX Four Corners post; Nov 25, 2026, RE/MAX Excellence Edmonton announcement video",
+              "url": "https://www.facebook.com/chrishardenrealtor/posts/pfbid0JuNmxpDJUnwYGRwThqegELr3czUHkUdp1JbpDvDEcifeFvDBS5nQrJWnXA5DdJGol"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The renter passport, built for US rules, with an agent-submission line on it",
+      "text": "One buildable gap stands out from this edition. No one sells a US renter passport that a renter can reuse from home to home. The report would show a summary only, with a check code and an end date. It would also say how the form was prepared and sent."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Nov 2",
+      "title": "Tuccori: still no outcome, 28 days after the hearing",
+      "text": "The final hearing was Nov 2, and the judge asked for more briefs due Dec 14, in 14 days. Trackers checked today, as of Nov 28, still show no final order and no payment date. The fund is $120.3M, with 132,000-plus claims, 25 opt-outs, and 2 objections."
+    },
+    {
+      "when": "Dec 3",
+      "title": "Compass / listing database fight",
+      "text": "No new filing came in this window. Compass must file motions to dismiss or split the two New York suits by Thursday Dec 3, in 3 days. A Nov 23 move to fold all 18 cases into one New York court has no ruling yet."
+    },
+    {
+      "when": "Nov 8",
+      "title": "National Realtor group listing copyright policy (approved Nov 8)",
+      "text": "No group has said it will use this policy yet. The count stays at zero. No new user was reported in this window."
+    },
+    {
+      "when": "Nov 16",
+      "title": "RESO board voting Nov 16 to 30",
+      "text": "RESO is the group that sets listing-data standards. Voting ends today, Monday Nov 30 at 11:59 pm PT, with no results until it closes. Data Dictionary 2.2 is due at the end of Q4."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (32 days)",
+      "text": "AB 2025, California's rental-ad disclosure law, takes effect Jan 1. Act 69, Wisconsin's ad rule for AI photos, starts the same day. All RESO endorsements end that day, and RESO sets listing-data standards."
+    },
+    {
+      "when": "Dec 1",
+      "title": "Calendar pointers",
+      "text": "Equity Angels Demo Day, with Wispr and Sayso, is Tuesday Dec 1, tomorrow. Compass motions are due Thursday Dec 3. Tuccori briefs are due Dec 14."
+    },
+    {
+      "when": "Nov 19",
+      "title": "Weekly and monthly layer",
+      "text": "Nothing new is due or found today. The latest Inman Tech Roundup is still the Nov 19 edition. The latest CRETI monthly is still October, at $1.65B across 34 rounds."
+    },
+    {
+      "when": "Nov 30",
+      "title": "No news from SFARMLS on vendor checks",
+      "text": "SFARMLS is the San Francisco listing database. Topic 14 open questions are unchanged."
+    }
+  ]
+}
