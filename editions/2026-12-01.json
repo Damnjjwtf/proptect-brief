@@ -1,0 +1,103 @@
+{
+  "date_label": "Dec 1, 2026",
+  "briefings": "Briefing #47",
+  "hook": "The shared listing database agents use is now the buyer. MLS Now named RealReports its official tax and records provider for 14,400 members.",
+  "market_map": "Today has three stories. MLS Now picks RealReports, Leo Pro goes national with REMAX, and Re-Leased raises $120 million for commercial AI.",
+  "where_we_play": "For Jessica: the gap is one approval log that travels with the agent. Agentic Aiden can do approved work inside RealReports, and Leo does the same inside reZEN. Each tool keeps its own log inside its own walls, so the record stops there. A log the agent owns, across tools, would help a brokerage answer for what its AI did.",
+  "one_line": "The portable approval record for agentic MLS tools.",
+  "days": [
+    {
+      "date": "2026-12-01",
+      "stories": [
+        {
+          "title": "MLS Now makes RealReports its official tax and public records provider for about 14,400 members (vendor claim, EIN Presswire)",
+          "summary": "MLS Now is Ohio's largest MLS, with 14,400 members in 32 counties. It named RealReports its official provider for tax and public records. Members get tax and ownership data inside the MLS, with listing fields filled in for them. The deal adds a trial of Agentic Aiden, an AI helper that can do approved work.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 1, 2026, EIN Presswire release from RealReports, read in full today",
+              "url": "https://www.einpresswire.com/article/959900399/mls-now-expands-partnership-with-realreports-as-official-tax-public-records-solution"
+            }
+          ]
+        },
+        {
+          "title": "Leo Pro's move to the REMAX network is now confirmed nationally, closing yesterday's local-only check (vendor claim, BusinessWire)",
+          "summary": "Real REMAX Group said Leo Pro is now open to REMAX agents in the US and parts of Canada. Leo Pro sits inside the reZEN system and helps agents search listings, follow leads, and make marketing. It reached Real's own 36,000 plus agents a month ago. More REMAX rollouts are due in the first half of 2027.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 1, 2026, BusinessWire release from Real REMAX Group, read in full today",
+              "url": "https://www.businesswire.com/news/home/20261130180361/en/"
+            }
+          ]
+        },
+        {
+          "title": "Re-Leased raises a $120 million investment to bring agentic AI to commercial property management (vendor claim, CNW wire)",
+          "summary": "Re-Leased runs leases, operations, and money for commercial property in one system. It raised a $120 million investment led by FTV Capital to grow its agentic AI. The deal should close by the end of 2026, so it is announced, not closed. Its own figures list nearly 2,000 firms and more than 500,000 leases.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 1, 2026, 10:00 ET, CNW release from Re-Leased, read in full today",
+              "url": "https://www.newswire.ca/news-releases/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate-877868606.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The portable approval record for agentic MLS tools",
+      "text": "One buildable gap stands out from this edition. No one sells one approval log that works across the AI tools an agent uses. The log would run on the agent's own approvals, so it needs no listing data permission. It would travel with the agent when she switches firms."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Nov 2",
+      "title": "Tuccori: still no outcome, 29 days after the hearing",
+      "text": "The final hearing was Nov 2, and the judge asked for more briefs due Dec 14, in 13 days. Trackers checked Dec 1 still show no final order and no payment date. The fund is $120.3M, with 132,000 plus claims, 25 opt-outs, and 2 objections."
+    },
+    {
+      "when": "Dec 3",
+      "title": "Compass and MLS fight: no new filing",
+      "text": "Compass must file motions to dismiss or split the two New York MLS suits by Thursday Dec 3, in 2 days. A Nov 23 move to fold all 18 cases into one New York court has no ruling yet. The CRMLS stay hearing stays set for Jan 14, 2027."
+    },
+    {
+      "when": "Dec 7",
+      "title": "Compass securities case: date flag",
+      "text": "Two law firm wires give different lead plaintiff deadlines, Dec 7 and Dec 8. Both are firm notices, not a court order checked in this run, so neither date is asserted here. The Dec 8 date on file for the Magloire case stands as recorded."
+    },
+    {
+      "when": "Nov 8",
+      "title": "National Realtor group MLS copyright policy (approved Nov 8)",
+      "text": "No group has said it will use this policy yet. The count stays at zero. No new user was reported in this window."
+    },
+    {
+      "when": "Nov 16",
+      "title": "RESO board voting Nov 16 to 30",
+      "text": "RESO is the group that sets listing-data standards. Voting ended Nov 30 at 11:59 pm PT, with no results out by this morning. Its certification page, updated Dec 1, lists Web API Core 2.1.0 and Data Dictionary 2.1."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (31 days)",
+      "text": "AB 2025, California's rental-ad disclosure law, takes effect Jan 1. Act 69, Wisconsin's ad rule for AI photos, starts the same day. All RESO endorsements end that day too."
+    },
+    {
+      "when": "Dec 1",
+      "title": "Calendar pointers",
+      "text": "Equity Angels Demo Day, with Wispr and Sayso, is today, Dec 1. Compass motions are due Thursday Dec 3. Tuccori briefs are due Dec 14."
+    },
+    {
+      "when": "Dec 1",
+      "title": "No news from SFARMLS on vendor checks",
+      "text": "SFARMLS is the San Francisco listing database. Topic 14 open questions are unchanged, including its place on Data Dictionary 2.1 certification."
+    }
+  ]
+}

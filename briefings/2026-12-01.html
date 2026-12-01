@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="data:,">
+    <title>Real-estate briefing: 2026-12-01 (Tuesday, #47) | Proptech Scouting Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --bg-soft: #f7f8f7;
+        --ink: #17201a;
+        --ink-2: #55615a;
+        --ink-3: #9aa59e;
+        --line: #e7ebe7;
+        --line-soft: #eef1ee;
+        --accent: #00b140;
+        --accent-dark: #00713a;
+        --accent-faint: #f3faf5;
+      }
+
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      h1, h2, h3, p, ul, ol { margin: 0; }
+      ul, ol { padding: 0; list-style: none; }
+      a { color: var(--accent-dark); }
+
+      .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px 140px; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 88px 0 0; }
+      .byline {
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--ink-2);
+        margin-bottom: 16px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .eyebrow b { color: var(--accent-dark); font-weight: 800; }
+      h1 {
+        margin-top: 28px;
+        font-size: clamp(38px, 6.6vw, 62px);
+        font-weight: 800;
+        letter-spacing: -0.038em;
+        line-height: 1.05;
+        color: var(--ink);
+        text-wrap: balance;
+      }
+      h1 .accent { color: var(--accent); }
+      h1 .keep-together { white-space: nowrap; }
+      .lede {
+        margin-top: 30px;
+        font-size: clamp(16px, 2.4vw, 18px);
+        font-weight: 500;
+        line-height: 1.6;
+        color: var(--ink-2);
+      }
+      .hook {
+        margin-top: 20px;
+        font-size: clamp(17px, 2.6vw, 19px);
+        font-weight: 700;
+        line-height: 1.45;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+        max-width: 52ch;
+      }
+      .hook .accent { color: var(--accent); }
+      .meta-line {
+        margin-top: 22px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .meta-line b { color: var(--ink-2); font-weight: 800; }
+      .full-brief {
+        margin-top: 14px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .full-brief a { color: var(--accent-dark); text-decoration: none; }
+      .full-brief a:hover { text-decoration: underline; }
+
+      /* ---------- Scouting Report ---------- */
+      .scouting { margin-top: 96px; }
+      .section-label {
+        font-size: 11.5px;
+        font-weight: 800;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        margin-bottom: 30px;
+      }
+      .scouting-item {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 20px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .scouting-item:first-of-type { border-top: none; padding-top: 0; }
+      .scouting-item:last-of-type { padding-bottom: 0; }
+      .scouting-label {
+        font-size: 12.5px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink);
+        padding-top: 5px;
+        white-space: nowrap;
+      }
+      .scouting-item p {
+        font-size: 17.5px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+      }
+      .scouting-item p strong { color: var(--ink); font-weight: 700; }
+
+      /* ---------- In one line (TL;DR) ---------- */
+      .oneline {
+        margin-top: 96px;
+        background: var(--accent-faint);
+        border-radius: 14px;
+        padding: 34px 36px;
+      }
+      .oneline .section-label { margin-bottom: 14px; }
+      .oneline p {
+        font-size: clamp(18px, 2.8vw, 21px);
+        line-height: 1.55;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      /* ---------- Jump nav + filters (quiet) ---------- */
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        margin: 88px -24px 0;
+        padding: 16px 24px;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line-soft);
+      }
+      .toolbar-inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+        align-items: baseline;
+      }
+      .toolbar-group { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+      .toolbar-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .jump, .filter-btn {
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        border: none;
+        background: none;
+        padding: 2px 0;
+        cursor: pointer;
+        text-decoration: none;
+        color: var(--ink-3);
+        transition: color 0.15s;
+      }
+      .jump:hover, .filter-btn:hover { color: var(--accent-dark); }
+      .filter-btn[aria-pressed="true"] {
+        color: var(--accent-dark);
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-thickness: 2px;
+        text-decoration-color: var(--accent);
+      }
+
+      /* ---------- Day sections ---------- */
+      .day { margin-top: 112px; scroll-margin-top: 96px; }
+      .day-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .day-head h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .day-head .day-date {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .day-head .today-badge {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+      }
+
+      /* ---------- Stories: headline + one line + source ---------- */
+      .cards { display: grid; }
+      .card {
+        padding: 38px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .card[hidden] { display: none; }
+      .card h3 {
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.3;
+      }
+      .one-line {
+        margin-top: 8px;
+        font-size: 16px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+        max-width: 58ch;
+      }
+      .src-row { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+      .src-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 13.5px;
+        font-weight: 700;
+        text-decoration: none;
+        color: var(--accent-dark);
+      }
+      .src-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .src-link .arrow { font-weight: 400; font-size: 12px; }
+
+      /* ---------- Openings / Permission watch ---------- */
+      .panel { margin-top: 112px; scroll-margin-top: 96px; }
+      .panel h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .panel .panel-sub {
+        margin-top: 10px;
+        font-size: 15.5px;
+        font-weight: 500;
+        color: var(--ink-3);
+      }
+      .openings { margin-top: 16px; display: grid; }
+      .openings li {
+        display: grid;
+        grid-template-columns: 36px 1fr;
+        gap: 14px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .openings .n {
+        font-weight: 800;
+        font-size: 13px;
+        color: var(--accent);
+        padding-top: 3px;
+      }
+      .openings strong { color: var(--ink); font-weight: 700; }
+
+      .watch-list { margin-top: 16px; display: grid; }
+      .watch-list li {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        gap: 18px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .watch-when {
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        padding-top: 4px;
+      }
+      .watch-list strong { color: var(--ink); font-weight: 700; }
+
+      footer {
+        margin-top: 112px;
+        border-top: 1px solid var(--line);
+        padding-top: 26px;
+        font-size: 13.5px;
+        color: var(--ink-3);
+        line-height: 1.7;
+        font-weight: 500;
+      }
+      footer a { color: var(--accent-dark); font-weight: 700; text-decoration: none; }
+      footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+      .empty-note {
+        display: none;
+        font-size: 14.5px;
+        color: var(--ink-3);
+        padding: 28px 0 4px;
+      }
+
+      @media (max-width: 560px) {
+        .wrap { padding: 0 20px 110px; }
+        .hero { padding: 56px 0 0; }
+        .toolbar { margin: 64px -20px 0; padding: 14px 20px; }
+        .scouting, .oneline { margin-top: 72px; }
+        .scouting-item { grid-template-columns: 1fr; gap: 4px; padding: 22px 0; }
+        .scouting-item p { font-size: 16.5px; }
+        .oneline { padding: 28px 24px; }
+        .day, .panel { margin-top: 84px; }
+        .card { padding: 30px 0; }
+        .card h3 { font-size: 19px; }
+        .watch-list li { grid-template-columns: 1fr; gap: 3px; padding: 22px 0; }
+        .openings li { padding: 22px 0; }
+        footer { margin-top: 84px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    
+      .brief-body h2 { margin-top: 40px; font-size: 20px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; }
+      .brief-body h3 { margin-top: 28px; font-size: 17px; font-weight: 800; }
+      .brief-body p { margin-top: 14px; font-size: 16px; line-height: 1.65; color: var(--ink); }
+      .brief-body ul { margin-top: 12px; padding-left: 20px; list-style: disc; }
+      .brief-body li { margin-top: 12px; font-size: 16px; line-height: 1.65; }
+      .brief-body li p { margin-top: 0; }
+      .brief-body a { color: var(--accent-dark); }
+      .brief-body strong { font-weight: 800; }
+      .brief-meta { margin-top: 18px; font-size: 14px; font-weight: 600; color: var(--ink-3); }
+      .back-link { display: inline-block; margin-top: 26px; font-size: 15px; font-weight: 700; color: var(--accent-dark); text-decoration: none; }
+      .back-link:hover { text-decoration: underline; }
+      .brief-footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+    </style>
+  </head>
+  <body><div class="wrap">
+    <header class="hero">
+      <p class="byline">Made by Damn JJ for Jessica Branson.</p>
+      <p class="eyebrow">Full daily brief · Briefing #</p>
+      <h1>Real-estate briefing: 2026-12-01 (Tuesday, #47)</h1>
+      <p class="lede">The full daily brief behind today&rsquo;s Scouting Report &mdash; every story, flag, and watch item in full.</p>
+      <a class="back-link" href="https://damn-jjs-proptech-brief.onrender.com">&larr; Back to the Scouting Report</a>
+    </header>
+    <article class="brief-body">
+<p>Three findings. Window: Nov 30 07:30 PT to Dec 1 07:30 PT. The Tier 1 core (Inman, HousingWire, Real Estate News, RISMedia, Vendor Alley, CRE Daily) carried no new US agent-tech launch dated Nov 30 to Dec 1 beyond the items below, so today is again a launch-radar and permission day. Two findings start on a wire and are labeled that way. Plain language throughout; any industry term is explained where it first appears.</p>
+<h2>1. MLS Now makes RealReports its official tax and public records provider for about 14,400 members (vendor claim, EIN Presswire)</h2>
+<p><strong>Dec 1, 2026, EIN Presswire release from RealReports, read in full today</strong> | <a href="https://www.einpresswire.com/article/959900399/mls-now-expands-partnership-with-realreports-as-official-tax-public-records-solution" target="_blank" rel="noopener">https://www.einpresswire.com/article/959900399/mls-now-expands-partnership-with-realreports-as-official-tax-public-records-solution</a></p>
+<ul>
+<li><strong>What it is.</strong> MLS Now, Ohio&#x27;s largest MLS (14,400 members, 12 associations, 32 counties in Ohio and West Virginia), has designated RealReports as its official provider for tax and public records. MLS Now first brought RealReports in during April 2025 and invested in the company later that year. Members now get nationwide tax, ownership, and other public-records data inside their MLS, with listing fields auto-filled from that data. The wider package includes Prospector (finding likely sellers), RealCMA (pricing comparisons for a listing), introductory Pulse invitations for homeowner outreach, and unlimited use of Aiden in Classic Mode. Aiden is RealReports&#x27; AI advisor. The new part is a trial of Agentic Aiden, a version that surfaces daily, personalized business opportunities and can carry out authorized work across RealReports and connected third-party tools. The same release says Southwest MLS, Staten Island MLS, State-Wide MLS, and Imagine MLS have also recently picked RealReports as their tax and public records provider. Label: vendor claim, single source. The designation itself has not been confirmed on MLS Now&#x27;s own site in this run, and the scale figures in the release (more than 150 million properties, more than 135 sources) are the company&#x27;s own.</li>
+<li><strong>What it means for product opportunity.</strong> The pattern on file keeps repeating, and today it gets bigger: the MLS is the buyer and the channel. LERA MLS brought RealReports to more than 15,000 members on Nov 3, Southwest MLS expanded it on Nov 10, and now MLS Now does the same at similar scale. The data at the center is public records, which needs no listing-data permission at all. That is the around-the-gate stack from Jessica&#x27;s file, except the MLS itself is now buying it and handing it to every member. For a pitch to SFARMLS, the shape to copy is official provider, not one-off app: one core service the MLS needs every day (tax and public records), then the AI layer on top of it. Reverse-engineer angle: RealReports&#x27; own CRMLS help pages (Aug 24, 2026) show how Agentic Aiden is fenced in practice, with credits charged per prompt by complexity, Classic Mode kept free of those charges, and user confirmation required before a paid purchase goes through: <a href="https://kb.crmls.org/knowledgebase/realreports-updates-08-24-26/" target="_blank" rel="noopener">https://kb.crmls.org/knowledgebase/realreports-updates-08-24-26/</a></li>
+</ul>
+<h2>2. Leo Pro&#x27;s move to the REMAX network is now confirmed nationally, closing yesterday&#x27;s local-only check (vendor claim, BusinessWire)</h2>
+<p><strong>Dec 1, 2026, BusinessWire release from Real REMAX Group, read in full today</strong> | <a href="https://www.businesswire.com/news/home/20261130180361/en/" target="_blank" rel="noopener">https://www.businesswire.com/news/home/20261130180361/en/</a></p>
+<ul>
+<li><strong>What it is.</strong> Yesterday&#x27;s briefing (#46, finding 4) found Leo switching on at individual REMAX brokerages and noted that no national release had surfaced. That gap closed overnight. Real REMAX Group announced that Leo Pro is now available to REMAX franchisees and agents in the United States and select provinces in Canada. Leo Pro is the AI platform built into the company&#x27;s reZEN operating system: through plain-language requests an agent can search listings, follow up leads inside their customer database, create marketing, manage social media, and communicate with clients. The company says this comes three months after Real completed its purchase of RE/MAX Holdings and one month after Leo Pro launched to Real&#x27;s own more than 36,000 agents, and that it is the first in a series of rollouts for the REMAX network, with more due in the first half of 2027. One cost note in the release itself: Leo Pro is subject to fees and token terms, at <a href="https://onereal.com/pages/leo-pro-plan-and-tokens-terms" target="_blank" rel="noopener">https://onereal.com/pages/leo-pro-plan-and-tokens-terms</a> . Label: vendor claim for the benefits; the availability announcement itself is the company&#x27;s own dated release, which is the primary source for a rollout date.</li>
+<li><strong>What it means for product opportunity.</strong> The distribution lesson from #46 now has its national receipt. A tool built inside one brokerage system, proved on about 36,000 agents, has been carried into a franchise network of more than 100,000 US and Canada agents in about a month. An independent tool still has to be sold office by office against a built-in that is already in the agent&#x27;s system. The gap that stays open is the same one named yesterday: work that crosses brokerage walls, such as referral handoffs and pre-market sharing, because Leo only works inside reZEN and stops at that system&#x27;s edge.</li>
+</ul>
+<h2>3. Re-Leased raises a $120 million investment to bring agentic AI to commercial property management (vendor claim, CNW wire)</h2>
+<p><strong>Dec 1, 2026, 10:00 ET, CNW release from Re-Leased, read in full today</strong> | <a href="https://www.newswire.ca/news-releases/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate-877868606.html" target="_blank" rel="noopener">https://www.newswire.ca/news-releases/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate-877868606.html</a></p>
+<ul>
+<li><strong>What it is.</strong> Re-Leased, a commercial property management platform (leases, operations, and financials in one system), announced a $120 million investment led by FTV Capital. The money is for its agentic AI work and for expanding in the United States and Canada, on top of its base in the United Kingdom, Australia, and New Zealand. The investment is expected to close by the end of 2026, subject to the usual conditions, so it is announced, not closed. The company&#x27;s own figures, not independently checked: nearly 2,000 property businesses in more than 20 countries, more than 500,000 leases, more than $10 billion in active rent roll, its Credia AI used by more than 80 percent of its largest customers, and AI recurring revenue nearly five times a year ago. A new agentic product that coordinates work across people, messages, and systems is being tested with a small group of customers and is due early next year. Label: vendor claim, single source.</li>
+<li><strong>What it means for product opportunity.</strong> This is the money layer, and it matches the CRETI October picture already on file ($1.65 billion across 34 rounds, with none of the biggest deals going to agent tools). The large check went to a commercial system of record that already owns the workflow and the customer relationship, with AI added on top, not to a standalone agent assistant. For JJ and Jessica, the read is consistent: capital is paying for the system that holds the permission and the daily work first, and for the AI second. A product that wants that kind of backing needs to own a workflow, not just sit beside one.</li>
+</ul>
+<h2>Whitespace</h2>
+<p><strong>The portable approval record for agentic MLS tools.</strong> Finding 1 puts a trial of an agent that can carry out authorized work into another large MLS today. RealReports&#x27; own help pages show the fence around that work: credits by complexity, confirmation before charges, and a record of what was approved. What nobody in this record sells is that record as a standalone layer the agent or brokerage owns: one approval and provenance log that works across whichever MLS-bought or brokerage-bought tools the agent uses this year (RealReports in one MLS, Leo in one brokerage, the next built-in in the next), and that travels with the agent when they switch. Each built-in keeps its own log inside its own walls, which is exactly where it stops being useful for compliance. The log needs no MLS data permission, it runs on the agent&#x27;s own approvals, and it completes the paper-trail set built up in this record: the exposure receipt (#38), the steering-evidence log (#39), and the promise log (#41). Buyer: a brokerage that has to answer for what its agents&#x27; AI tools did, whichever tools those were.</p>
+<h2>Also noted</h2>
+<ul>
+<li><strong>Equity Angels Demo Day is today, Tuesday Dec 1, with no outcome yet at briefing time.</strong> Wispr (cross-brokerage pre-market marketplace), Sayso (live call coaching), Brokrly, and Velasight present the go-to-market plans built in the third cohort, with follow-up through April 2027. This is the adoption check flagged for Jessica&#x27;s pre-market thread in briefing #28. At 07:30 PT no results, adoption numbers, or investor outcomes from today had surfaced, so any story this morning claiming a result would be ahead of the event. Watch tomorrow.</li>
+<li><strong>Product Hunt, Dec 1 daily list, checked:</strong> no US real-estate launch surfaced among today&#x27;s launches in the searches run. Closio&#x27;s Product Hunt launch was Nov 25 and is already on file in briefing #41.</li>
+<li><strong>Instagram sweep:</strong> no new US agent-tech launch in-window beyond finding 2. The REMAX Leo Pro promo video (posted Nov 30) is the social version of the same rollout. One teaser, Promise AI (posted Dec 1), announces a December 2026 start with a vision video only: no product details, pricing, or data source, so it is not counted as a launch.</li>
+<li><strong>JohnHart &quot;JANE&quot;:</strong> no new product coverage surfaced (twenty-first check). The newest items on file remain the &quot;We Built This&quot; docuseries episodes (episode 1, Nov 12; episode 2, Nov 20).</li>
+<li><strong>Weekly and monthly layer:</strong> nothing new due or found today. The latest Inman Tech Roundup surfaced is still the Nov 19 edition on file, the latest CRETI monthly is still October, and no new NanaStack Weekly Stack surfaced past the edition on file.</li>
+</ul>
+<h2>Permission watch</h2>
+<ul>
+<li><strong>Tuccori: STILL no outcome, 29 days post-hearing.</strong> The final approval hearing was Nov 2; the judge took it under advisement and on Nov 6 asked for further briefs on whether the amounts are adequate, due <strong>Dec 14</strong> (13 days). The tracker checked today, Dec 1, still lists the case as awaiting final approval, ruling pending, with no payment date: <a href="https://openclassactions.com/settlements/real-estate/homebuyer-antitrust-class-action-settlement.php" target="_blank" rel="noopener">https://openclassactions.com/settlements/real-estate/homebuyer-antitrust-class-action-settlement.php</a> . $120.3M fund, 132,000+ claims, 25 opt-outs, 2 objections on file. Do not cite approval.</li>
+<li><strong>Compass and MLS fight:</strong> no new filing in-window. Compass&#x27;s motions to dismiss or split the two New York MLS suits are due <strong>Thursday Dec 3</strong> (2 days). The MLSs&#x27; Nov 23 motion to fold all 18 cases into one court in New York has no panel ruling yet, and the CRMLS stay hearing stays set for Jan 14, 2027.</li>
+<li><strong>Compass securities case, date flag:</strong> two law-firm wires for the Anywhere merger securities case give different lead-plaintiff deadlines, Dec 7 (Robbins LLP, PR Newswire) and Dec 8 (Portnoy Law Firm, GlobeNewswire, Dec 1). Both are law-firm announcements, not a court order checked in this run, so neither date is asserted here. The Dec 8 date on file for the Magloire case stands as previously recorded, unverified against a docket today.</li>
+<li><strong>NAR MLS copyright policy (approved Nov 8):</strong> no confirmed adopter yet; the count stays at zero, and no new adopter was reported in-window.</li>
+<li><strong>RESO board voting Nov 16 to 30</strong> ended last night, Nov 30 at 11:59 pm PT; no results had surfaced by this morning&#x27;s check. RESO&#x27;s certification page shows data updated Dec 1, 2026, and lists current certification on Web API Core 2.1.0, Data Dictionary 2.1, and RESO Common Format: <a href="https://www.reso.org/certification/" target="_blank" rel="noopener">https://www.reso.org/certification/</a></li>
+<li><strong>Double deadline Jan 1, 2027 (31 days):</strong> CA AB 2025 (rental ads) and WI Act 69 AI-photo disclosure take effect, and all RESO endorsements expire the same day.</li>
+<li><strong>Calendar pointers:</strong> Equity Angels Demo Day (Wispr, Sayso), today Dec 1. Compass motions, Thursday Dec 3. Tuccori briefs, Dec 14.</li>
+<li><strong>No SFARMLS news on vendor credentialing.</strong> Topic 14 open questions unchanged, including where SFARMLS sits on Data Dictionary 2.1 certification.</li>
+</ul>
+    </article>
+    <footer class="brief-footer">Compiled from Damn JJ&rsquo;s daily briefings. Vendor figures are company claims. &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/2026-12-01.html">Short edition</a> &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/">Archive</a></footer>
+  </div></body></html>
