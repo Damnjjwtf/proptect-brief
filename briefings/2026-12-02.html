@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="data:,">
+    <title>Real-estate briefing: 2026-12-02 (Wednesday, #48) | Proptech Scouting Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --bg-soft: #f7f8f7;
+        --ink: #17201a;
+        --ink-2: #55615a;
+        --ink-3: #9aa59e;
+        --line: #e7ebe7;
+        --line-soft: #eef1ee;
+        --accent: #00b140;
+        --accent-dark: #00713a;
+        --accent-faint: #f3faf5;
+      }
+
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      h1, h2, h3, p, ul, ol { margin: 0; }
+      ul, ol { padding: 0; list-style: none; }
+      a { color: var(--accent-dark); }
+
+      .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px 140px; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 88px 0 0; }
+      .byline {
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--ink-2);
+        margin-bottom: 16px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .eyebrow b { color: var(--accent-dark); font-weight: 800; }
+      h1 {
+        margin-top: 28px;
+        font-size: clamp(38px, 6.6vw, 62px);
+        font-weight: 800;
+        letter-spacing: -0.038em;
+        line-height: 1.05;
+        color: var(--ink);
+        text-wrap: balance;
+      }
+      h1 .accent { color: var(--accent); }
+      h1 .keep-together { white-space: nowrap; }
+      .lede {
+        margin-top: 30px;
+        font-size: clamp(16px, 2.4vw, 18px);
+        font-weight: 500;
+        line-height: 1.6;
+        color: var(--ink-2);
+      }
+      .hook {
+        margin-top: 20px;
+        font-size: clamp(17px, 2.6vw, 19px);
+        font-weight: 700;
+        line-height: 1.45;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+        max-width: 52ch;
+      }
+      .hook .accent { color: var(--accent); }
+      .meta-line {
+        margin-top: 22px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .meta-line b { color: var(--ink-2); font-weight: 800; }
+      .full-brief {
+        margin-top: 14px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .full-brief a { color: var(--accent-dark); text-decoration: none; }
+      .full-brief a:hover { text-decoration: underline; }
+
+      /* ---------- Scouting Report ---------- */
+      .scouting { margin-top: 96px; }
+      .section-label {
+        font-size: 11.5px;
+        font-weight: 800;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        margin-bottom: 30px;
+      }
+      .scouting-item {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 20px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .scouting-item:first-of-type { border-top: none; padding-top: 0; }
+      .scouting-item:last-of-type { padding-bottom: 0; }
+      .scouting-label {
+        font-size: 12.5px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink);
+        padding-top: 5px;
+        white-space: nowrap;
+      }
+      .scouting-item p {
+        font-size: 17.5px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+      }
+      .scouting-item p strong { color: var(--ink); font-weight: 700; }
+
+      /* ---------- In one line (TL;DR) ---------- */
+      .oneline {
+        margin-top: 96px;
+        background: var(--accent-faint);
+        border-radius: 14px;
+        padding: 34px 36px;
+      }
+      .oneline .section-label { margin-bottom: 14px; }
+      .oneline p {
+        font-size: clamp(18px, 2.8vw, 21px);
+        line-height: 1.55;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      /* ---------- Jump nav + filters (quiet) ---------- */
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        margin: 88px -24px 0;
+        padding: 16px 24px;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line-soft);
+      }
+      .toolbar-inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+        align-items: baseline;
+      }
+      .toolbar-group { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+      .toolbar-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .jump, .filter-btn {
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        border: none;
+        background: none;
+        padding: 2px 0;
+        cursor: pointer;
+        text-decoration: none;
+        color: var(--ink-3);
+        transition: color 0.15s;
+      }
+      .jump:hover, .filter-btn:hover { color: var(--accent-dark); }
+      .filter-btn[aria-pressed="true"] {
+        color: var(--accent-dark);
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-thickness: 2px;
+        text-decoration-color: var(--accent);
+      }
+
+      /* ---------- Day sections ---------- */
+      .day { margin-top: 112px; scroll-margin-top: 96px; }
+      .day-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .day-head h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .day-head .day-date {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .day-head .today-badge {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+      }
+
+      /* ---------- Stories: headline + one line + source ---------- */
+      .cards { display: grid; }
+      .card {
+        padding: 38px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .card[hidden] { display: none; }
+      .card h3 {
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.3;
+      }
+      .one-line {
+        margin-top: 8px;
+        font-size: 16px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+        max-width: 58ch;
+      }
+      .src-row { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+      .src-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 13.5px;
+        font-weight: 700;
+        text-decoration: none;
+        color: var(--accent-dark);
+      }
+      .src-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .src-link .arrow { font-weight: 400; font-size: 12px; }
+
+      /* ---------- Openings / Permission watch ---------- */
+      .panel { margin-top: 112px; scroll-margin-top: 96px; }
+      .panel h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .panel .panel-sub {
+        margin-top: 10px;
+        font-size: 15.5px;
+        font-weight: 500;
+        color: var(--ink-3);
+      }
+      .openings { margin-top: 16px; display: grid; }
+      .openings li {
+        display: grid;
+        grid-template-columns: 36px 1fr;
+        gap: 14px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .openings .n {
+        font-weight: 800;
+        font-size: 13px;
+        color: var(--accent);
+        padding-top: 3px;
+      }
+      .openings strong { color: var(--ink); font-weight: 700; }
+
+      .watch-list { margin-top: 16px; display: grid; }
+      .watch-list li {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        gap: 18px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .watch-when {
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        padding-top: 4px;
+      }
+      .watch-list strong { color: var(--ink); font-weight: 700; }
+
+      footer {
+        margin-top: 112px;
+        border-top: 1px solid var(--line);
+        padding-top: 26px;
+        font-size: 13.5px;
+        color: var(--ink-3);
+        line-height: 1.7;
+        font-weight: 500;
+      }
+      footer a { color: var(--accent-dark); font-weight: 700; text-decoration: none; }
+      footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+      .empty-note {
+        display: none;
+        font-size: 14.5px;
+        color: var(--ink-3);
+        padding: 28px 0 4px;
+      }
+
+      @media (max-width: 560px) {
+        .wrap { padding: 0 20px 110px; }
+        .hero { padding: 56px 0 0; }
+        .toolbar { margin: 64px -20px 0; padding: 14px 20px; }
+        .scouting, .oneline { margin-top: 72px; }
+        .scouting-item { grid-template-columns: 1fr; gap: 4px; padding: 22px 0; }
+        .scouting-item p { font-size: 16.5px; }
+        .oneline { padding: 28px 24px; }
+        .day, .panel { margin-top: 84px; }
+        .card { padding: 30px 0; }
+        .card h3 { font-size: 19px; }
+        .watch-list li { grid-template-columns: 1fr; gap: 3px; padding: 22px 0; }
+        .openings li { padding: 22px 0; }
+        footer { margin-top: 84px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    
+      .brief-body h2 { margin-top: 40px; font-size: 20px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; }
+      .brief-body h3 { margin-top: 28px; font-size: 17px; font-weight: 800; }
+      .brief-body p { margin-top: 14px; font-size: 16px; line-height: 1.65; color: var(--ink); }
+      .brief-body ul { margin-top: 12px; padding-left: 20px; list-style: disc; }
+      .brief-body li { margin-top: 12px; font-size: 16px; line-height: 1.65; }
+      .brief-body li p { margin-top: 0; }
+      .brief-body a { color: var(--accent-dark); }
+      .brief-body strong { font-weight: 800; }
+      .brief-meta { margin-top: 18px; font-size: 14px; font-weight: 600; color: var(--ink-3); }
+      .back-link { display: inline-block; margin-top: 26px; font-size: 15px; font-weight: 700; color: var(--accent-dark); text-decoration: none; }
+      .back-link:hover { text-decoration: underline; }
+      .brief-footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+    </style>
+  </head>
+  <body><div class="wrap">
+    <header class="hero">
+      <p class="byline">Made by Damn JJ for Jessica Branson.</p>
+      <p class="eyebrow">Full daily brief · Briefing #</p>
+      <h1>Real-estate briefing: 2026-12-02 (Wednesday, #48)</h1>
+      <p class="lede">The full daily brief behind today&rsquo;s Scouting Report &mdash; every story, flag, and watch item in full.</p>
+      <a class="back-link" href="https://damn-jjs-proptech-brief.onrender.com">&larr; Back to the Scouting Report</a>
+    </header>
+    <article class="brief-body">
+<p>Three findings. Window: Dec 1 07:30 PT to Dec 2 07:30 PT. The Tier 1 core (Inman, HousingWire, Real Estate News, RISMedia, Vendor Alley, CRE Daily) carried no new US agent-tech launch dated in-window beyond the items below, so today is a launch-radar and permission day again. All three findings start on a vendor or network announcement and are labeled that way. Plain language throughout; any industry term is explained where it first appears.</p>
+<h2>1. Simplicity&#x27;s AI agent Sara joins LeadingRE&#x27;s preferred vendor program, reaching 500 firms (network announcement, vendor claims for the product)</h2>
+<p><strong>Dec 1, 2026, Leading Real Estate Companies of the World media room, read in full today</strong> | <a href="https://www.leadingre.com/mediaroom/2026/12" target="_blank" rel="noopener">https://www.leadingre.com/mediaroom/2026/12</a></p>
+<ul>
+<li><strong>What it is.</strong> LeadingRE, a network of 500 independent firms with 129,000 sales associates in 70 countries, has added Simplicity USA to its Solutions Group, its list of preferred business resources for member firms. Simplicity&#x27;s AI agent is called Sara. The announcement says Sara searches MLS listings and public records, builds a comparative market analysis (a pricing comparison for a listing, usually called a CMA) in about 30 seconds, surfaces owners of off-market homes, and produces listing videos, virtual staging, and lifestyle maps. The 30-second figure and the rest of the product description are Simplicity&#x27;s own claims, carried in LeadingRE&#x27;s announcement. The partnership itself is confirmed by LeadingRE, which is the primary source for its own program. No pricing, and no word on how Sara&#x27;s MLS access is licensed in each market, appears in the announcement.</li>
+<li><strong>What it means for product opportunity.</strong> The distribution pattern on file keeps winning: the MLS buys the tool (RealReports, Dec 1 briefing), the brokerage system builds it in (Leo Pro), and now a referral network hands it to 500 firms at once. A standalone tool still has to be sold firm by firm against all three. Sara&#x27;s bundle is also worth noting for Jessica&#x27;s thread: MLS search plus public records plus a fast CMA plus off-market owner finding is close to the stack this record keeps circling, and it is being sold with no public explanation of the listing-data permission underneath it. Reverse-engineer angle: the open question to ask any network-distributed agent is which license tier its MLS search runs on in each market, display-only or the fuller tier, because that decides what a competing product is legally allowed to do with the same data.</li>
+</ul>
+<h2>2. Luxury Presence launches done-for-you social media for agents, with a human check and agent approval on every post (vendor claim, BusinessWire)</h2>
+<p><strong>Dec 2, 2026, BusinessWire release from Luxury Presence, read in full today</strong> | <a href="https://www.businesswire.com/news/home/20261202090816/en/Luxury-Presence-Launches-Done-for-You-Social-Media-Management-That-Turns-Agents-Stories-and-Local-Knowledge-Into-Posts-Worth-Following" target="_blank" rel="noopener">https://www.businesswire.com/news/home/20261202090816/en/Luxury-Presence-Launches-Done-for-You-Social-Media-Management-That-Turns-Agents-Stories-and-Local-Knowledge-Into-Posts-Worth-Following</a></p>
+<ul>
+<li><strong>What it is.</strong> Luxury Presence, an agent website and marketing platform, launched Social Media Management today. The service turns an agent&#x27;s stories, listings, and local knowledge into Instagram and Facebook posts. Luxury Presence staff specialists review each post first, then the agent approves, rejects, or asks for changes before anything goes live. It is available now to clients on the company&#x27;s Scale and All In plans, and as an upgrade on other plans. The beta figures in the release are the company&#x27;s own and have not been independently checked: more than 30,000 posts approved since the beta began earlier this year, more than 9 million views, and posts carrying an agent&#x27;s own story reaching 2.5 times as many viewers as that agent&#x27;s typical posts. Label: vendor claim, single source.</li>
+<li><strong>What it means for product opportunity.</strong> The selling point is the opposite of a generic AI content tool: no new brief to fill out, because the service draws on the website, listings, and marketing the platform already runs for that agent, and a person checks the work before the agent sees it. That is the licensee-in-the-loop pattern from the permission layer, applied to marketing: a named human reviews, the agent approves, nothing publishes on its own. For a builder, the lesson is that the approval step is now a feature agents will pay for, and the input that makes the posts work is the agent&#x27;s own local material, which today lives inside whichever platform collected it.</li>
+</ul>
+<h2>3. symmetRE adds scheduled AI workflows on top of its ownership record, and lets clients bring their own AI through MCP (vendor claim, Newswire)</h2>
+<p><strong>Dec 2, 2026, Newswire release from symmetRE, read in full today</strong> | <a href="https://www.newswire.com/newsroom/en/real-estate/symmetre-turns-real-estates-system-of-record-into-an-active-ai-layer-1548369" target="_blank" rel="noopener">https://www.newswire.com/newsroom/en/real-estate/symmetre-turns-real-estates-system-of-record-into-an-active-ai-layer-1548369</a></p>
+<ul>
+<li><strong>What it is.</strong> symmetRE is a system of record for real estate owners and asset managers. A system of record is the one place where the official numbers live. The company pulls data from the different property management systems across a portfolio, maps it to the owner&#x27;s own chart of accounts, and validates it into one governed record. Today it launched automated AI workflows: clients can schedule recurring portfolio reviews (for example a Monday check for properties collecting less than 95 percent of billed charges, a lease expiration outlook, or a loan covenant watch) that run on their own against that validated data. Its AI assistant, Benny, already answers questions inside the platform and shows how any figure was calculated. Two design choices matter here. First, the AI reasons over reconciled figures the system has already computed, never raw data, and every flagged figure links back to how it was calculated. Second, following a Model Context Protocol (MCP) connector released in June 2026, clients can run symmetRE&#x27;s AI, bring their own AI tool such as Claude, ChatGPT, or Gemini through MCP, or use both. MCP is the open standard that lets an outside AI tool connect to a system under set permissions. User permissions carry through, so a workflow or a connected tool sees only the assets that user is allowed to see. Label: vendor claim, single source. This is commercial and ownership software, not a residential agent tool, and it is filed for the design pattern, not the market.</li>
+<li><strong>What it means for product opportunity.</strong> This is the cleanest statement yet of the shape this record has been tracking on the agent side: own the validated record first, then let any model work on top of it under permissions that travel with the data. It is the same bet as the sanctioned MLS MCP path in Jessica&#x27;s file (SourceRE, Trestle), moved to ownership data, where no MLS permission is needed at all because the owner owns the data. Reverse-engineer angle: the bring-your-own-model choice is the part to copy. A product that locks a brokerage or an MLS into one model competes with a product that lets the customer keep their model and sells them the governed data layer underneath.</li>
+</ul>
+<h2>Whitespace</h2>
+<p><strong>The portable agent story bank.</strong> Finding 2 shows the input problem clearly. Done-for-you social works when the posts carry the agent&#x27;s own stories and local knowledge, and Luxury Presence can do it because it already holds the agent&#x27;s website, listings, and marketing in one place. An agent who changes platforms loses that collected material and starts again. Nobody in this record sells the bank itself as a product the agent owns: a simple capture layer, mostly voice notes from the car, that turns an agent&#x27;s stories, neighborhood takes, and listing moments into a tidy, searchable library, with a record of what the agent approved for use, that any content service or AI tool can draw from with permission. It needs no MLS data and no listing license, it travels with the agent across brokerages and platforms, and it pairs with the approval record named in yesterday&#x27;s whitespace without duplicating it: that one logs what a tool did, this one holds what the agent gave it to work with. Buyer: a solo agent or small team that posts often and has already changed platforms once.</p>
+<h2>Also noted</h2>
+<ul>
+<li><strong>Braiin says it is prepared to launch ARIA in the United States (vendor claim, GlobeNewswire, Dec 2).</strong> ARIA (Agentic Real Estate Intelligence and Automation) is described as an AI workforce for leasing, property management, documentation, accounting support, and customer engagement, with human oversight of material decisions. The release gives no US launch date, no named customer, and no commercial terms, and says the rollout is still subject to localization, integration, and onboarding work. Filed as a pre-launch notice, not a launch: <a href="https://www.globenewswire.com/news-release/2026/12/02/3413829/0/en/braiin-enters-us-1-62-billion-u-s-property-management-software-market-as-it-prepares-aria-launch.html" target="_blank" rel="noopener">https://www.globenewswire.com/news-release/2026/12/02/3413829/0/en/braiin-enters-us-1-62-billion-u-s-property-management-software-market-as-it-prepares-aria-launch.html</a></li>
+<li><strong>Re-Leased&#x27;s $120 million round, reported yesterday as a single-source vendor claim, now has second sources.</strong> CRE Daily covered it as a $120M investment led by FTV Capital, expected to close by the end of 2026, and New Zealand coverage puts the same round at NZ$220 million, the largest Series C by a New Zealand-founded firm on that report&#x27;s count. The round itself is now confirmed beyond the company&#x27;s wire; the company&#x27;s operating figures remain its own. <a href="https://www.credaily.com/briefs/re-leased-lands-120m-from-ftv-to-build-agentic-ai/" target="_blank" rel="noopener">https://www.credaily.com/briefs/re-leased-lands-120m-from-ftv-to-build-agentic-ai/</a></li>
+<li><strong>Equity Angels Demo Day, Dec 1: still no outcome at briefing time.</strong> No results, adoption numbers, or investor outcomes from yesterday&#x27;s Demo Day (Wispr, Sayso, Brokrly, Velasight) had surfaced by this morning&#x27;s check, for the second morning in a row. The follow-up tracking through April 2027 is the real adoption signal. Watch again tomorrow.</li>
+<li><strong>Product Hunt, Dec 2 daily list, checked:</strong> 50 launches, no US real-estate launch among them.</li>
+<li><strong>Instagram sweep:</strong> no new US agent-tech launch in-window. The Luxury Presence service in finding 2 is a service launch delivered through Instagram and Facebook, not an Instagram-first product announcement.</li>
+<li><strong>JohnHart &quot;JANE&quot;:</strong> no new product coverage surfaced (twenty-second check). The JohnHart recruiting pages describe Jane as an AI coach inside its SWARMcrm, drafting replies and reading the agent&#x27;s database daily. That is the company&#x27;s own recruiting copy, already the shape on file, not new coverage.</li>
+<li><strong>Weekly and monthly layer:</strong> nothing new due or found today. The latest Inman Tech Roundup on file is still the Nov 19 edition, the latest CRETI monthly is still October, and no new NanaStack Weekly Stack surfaced.</li>
+</ul>
+<h2>Permission watch</h2>
+<ul>
+<li><strong>Tuccori: STILL no outcome, 30 days post-hearing.</strong> The final approval hearing was Nov 2; the judge took it under advisement and on Nov 6 asked for further briefs on whether the amounts are adequate, due <strong>Dec 14</strong> (12 days). Checks today still show no final order posted as of Dec 1, and no payment date. $120.3M fund, 132,000+ claims, 25 opt-outs, 2 objections on file. Do not cite approval.</li>
+<li><strong>Inman commission-litigation roundup, Dec 1 (status as of Nov 30), read in full today:</strong> <a href="https://www.inman.com/2026/12/01/sitzer-burnett-gibson-moehrl-burton-lawsuits/" target="_blank" rel="noopener">https://www.inman.com/2026/12/01/sitzer-burnett-gibson-moehrl-burton-lawsuits/</a> The homeseller settlement money is still sitting: about $711 million held in Morgan Stanley settlement accounts as of Sept 30, with no confirmed timetable for paying eligible sellers, and a court-ordered audit of settlement administrator JND Legal Administration still open. One objector appeal (Wang) remains pending in Sitzer; Wang asked on Nov 26 for until Dec 22 to file a supplemental brief, and the docket entries Inman reviewed do not show whether that was granted. Gibson/Umpa class certification against Berkshire Hathaway Energy and Crye-Leike has oral arguments set for Jan 13, 2027. Moehrl, Burton, and Whaley remain stayed pending exhaustion of appeals, and the 11th Circuit&#x27;s Nov 10 dismissal of the challenge to the eXp and Weichert settlements was on jurisdiction only, leaving the merits unresolved. Plain read: the practice changes are settled law in effect, the cash is not yet moving, and the stays mean several related cases cannot move until the appeal clock fully runs out.</li>
+<li><strong>Compass and MLS fight:</strong> no new filing in-window. Compass&#x27;s motions to dismiss or split the two New York MLS suits are due <strong>tomorrow, Thursday Dec 3</strong>. The MLSs&#x27; motion to fold all 18 cases into one court in New York has no panel ruling yet, and the CRMLS stay hearing stays set for Jan 14, 2027.</li>
+<li><strong>Compass securities case:</strong> the lead-plaintiff deadline on the law-firm wires is Dec 7 (Robbins LLP, PR Newswire, checked again today). That is a law-firm announcement, not a court order checked in this run.</li>
+<li><strong>NAR MLS copyright policy (approved Nov 8):</strong> no confirmed adopter yet; the count stays at zero, and no new adopter was reported in-window.</li>
+<li><strong>RESO:</strong> the certification page shows data updated Dec 2, 2026, and lists current certification on Web API Core 2.1.0, Data Dictionary 2.1, and RESO Common Format: <a href="https://www.reso.org/certification/" target="_blank" rel="noopener">https://www.reso.org/certification/</a> Board voting Nov 16 to 30 has ended; no results for the next board had surfaced by this morning&#x27;s check. The board results in search results today are the 2026 board announced in December 2025, not a new result, and are not reported as one.</li>
+<li><strong>Double deadline Jan 1, 2027 (30 days):</strong> CA AB 2025 (rental ads) and WI Act 69 AI-photo disclosure take effect, and all RESO endorsements expire the same day.</li>
+<li><strong>Calendar pointers:</strong> Compass motions, tomorrow Dec 3. Tuccori briefs, Dec 14. Gibson/Umpa class certification arguments, Jan 13, 2027.</li>
+<li><strong>No SFARMLS news on vendor credentialing.</strong> Topic 14 open questions unchanged, including where SFARMLS sits on Data Dictionary 2.1 certification. No open question was answered in this window, so topics.md is unchanged today.</li>
+</ul>
+    </article>
+    <footer class="brief-footer">Compiled from Damn JJ&rsquo;s daily briefings. Vendor figures are company claims. &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/2026-12-02.html">Short edition</a> &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/">Archive</a></footer>
+  </div></body></html>

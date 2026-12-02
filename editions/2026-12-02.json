@@ -1,0 +1,109 @@
+{
+  "date_label": "Dec 2, 2026",
+  "briefings": "Briefing #48",
+  "hook": "A referral network now hands one AI agent to 500 firms at once. The shared listing database pattern keeps winning, and the network is the newest path.",
+  "market_map": "Today has three stories. A network picks Simplicity's Sara, Luxury Presence adds done-for-you social posts, and symmetRE adds timed AI checks on owner data.",
+  "where_we_play": "For Jessica: the gap is a story bank the agent owns. Luxury Presence can make good posts because it already holds the agent's site, listings, and past posts. If the agent leaves, that material stays behind. A simple bank of voice notes the agent owns would travel with her.",
+  "one_line": "The portable agent story bank.",
+  "days": [
+    {
+      "date": "2026-12-02",
+      "stories": [
+        {
+          "title": "Simplicity's AI agent Sara joins LeadingRE's preferred vendor list, reaching 500 firms (network announcement, vendor claims)",
+          "summary": "LeadingRE is a network of 500 firms with 129,000 agents in 70 countries. It added Simplicity USA to its preferred vendor list. Simplicity says its agent Sara searches the shared listing database and public records and builds a price comparison in about 30 seconds. Those product claims are Simplicity's own.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 1, 2026, Leading Real Estate Companies of the World media room, read in full today",
+              "url": "https://www.leadingre.com/mediaroom/2026/12"
+            }
+          ]
+        },
+        {
+          "title": "Luxury Presence launches done-for-you social media for agents, with a human check on every post (vendor claim, BusinessWire)",
+          "summary": "Luxury Presence launched Social Media Management today for its Scale and All In clients. Staff check each post first, then the agent approves it before it goes live. The company says beta posts passed 30,000 approvals and 9 million views. Those figures are the company's own and were not checked on their own.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 2, 2026, BusinessWire release from Luxury Presence, read in full today",
+              "url": "https://www.businesswire.com/news/home/20261202090816/en/Luxury-Presence-Launches-Done-for-You-Social-Media-Management-That-Turns-Agents-Stories-and-Local-Knowledge-Into-Posts-Worth-Following"
+            }
+          ]
+        },
+        {
+          "title": "symmetRE adds timed AI workflows on owner data and lets clients bring their own AI (vendor claim, Newswire)",
+          "summary": "symmetRE holds the official numbers for property owners in one clean record. It now lets clients set timed checks, like a Monday look at late rent or leases about to end. Clients can also bring their own AI through MCP, a standard plug that lets an AI tool pull data. Access follows each user's own permissions.",
+          "tags": [
+            "ai",
+            "agent",
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "Dec 2, 2026, Newswire release from symmetRE, read in full today",
+              "url": "https://www.newswire.com/newsroom/en/real-estate/symmetre-turns-real-estates-system-of-record-into-an-active-ai-layer-1548369"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The portable agent story bank",
+      "text": "One buildable gap stands out from this edition. No one sells a story bank the agent owns, built from short voice notes in the car. It would hold her stories and local takes in a tidy, searchable library. Any content tool could draw from it only with her OK, and it needs no listing data."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Nov 2",
+      "title": "Tuccori: still no outcome, 30 days after the hearing",
+      "text": "The final hearing was Nov 2, and the judge asked for more briefs due Dec 14, in 12 days. Checks on Dec 1 still show no final order and no payment date. The fund is $120.3M, with 132,000 plus claims, 25 opt-outs, and 2 objections."
+    },
+    {
+      "when": "Dec 1",
+      "title": "Inman roundup: seller settlement cash is still held",
+      "text": "About $711 million sits in Morgan Stanley settlement accounts as of Sept 30, with no set pay date. A court audit of the claims handler is still open. One appeal by Wang is still open in Sitzer, and Gibson class talks are set for Jan 13, 2027."
+    },
+    {
+      "when": "Dec 3",
+      "title": "Compass and the listing database fight: motions due Dec 3",
+      "text": "Compass must file motions to dismiss or split the two New York suits over the shared listing database by Thursday Dec 3. A move to fold all 18 cases into one New York court has no ruling yet. The CRMLS stay hearing stays set for Jan 14, 2027."
+    },
+    {
+      "when": "Dec 7",
+      "title": "Compass securities case: lead deadline Dec 7",
+      "text": "The lead plaintiff deadline on the law firm wires is Dec 7. That date comes from Robbins LLP on PR Newswire. It is a firm notice, not a court order checked in this run."
+    },
+    {
+      "when": "Nov 8",
+      "title": "National Realtor group copyright policy for listings (approved Nov 8)",
+      "text": "No group has said it will use this policy yet. The count stays at zero. No new user was reported in this window."
+    },
+    {
+      "when": "Dec 2",
+      "title": "RESO: data updated Dec 2, board vote ended",
+      "text": "RESO is the group that sets listing-data standards. Its page, updated Dec 2, lists Web API Core 2.1.0 and Data Dictionary 2.1. Board voting ran Nov 16 to 30, with no results out by this morning."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (30 days)",
+      "text": "AB 2025, California's rental-ad disclosure law, takes effect Jan 1. Act 69, Wisconsin's ad rule for AI photos, starts the same day. All RESO endorsements end that day too."
+    },
+    {
+      "when": "Dec 3",
+      "title": "Calendar pointers",
+      "text": "Compass motions are due tomorrow, Dec 3. Tuccori briefs are due Dec 14. Gibson class talks are set for Jan 13, 2027."
+    },
+    {
+      "when": "Dec 2",
+      "title": "No news from SFARMLS on vendor checks",
+      "text": "SFARMLS is the San Francisco listing database. Topic 14 open questions are unchanged, including its place on Data Dictionary 2.1 certification. No question was answered in this window."
+    }
+  ]
+}
