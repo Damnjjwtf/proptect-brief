@@ -1,0 +1,124 @@
+{
+  "date_label": "Dec 3, 2026",
+  "briefings": "Briefing #49",
+  "hook": "Listing data rules were read only for two months. Now RESO, the group that sets listing-data standards, is pushing write access too.",
+  "market_map": "Today has four stories. RESO pushes listing write access, PrimeMLS lets two systems write to one database, Realty-Route plans showing days, and a Wisconsin group buys fraud cover.",
+  "where_we_play": "For Jessica: the gap is a write-back tool with an approval record. It would connect through RESO Add/Edit, show the exact change, and hold it for the agent's OK before it writes. It would follow each group's own rules and keep a log of who approved what. It needs no listing data of its own and sells to tool makers, not against them.",
+  "one_line": "The write-back connector with an approval record.",
+  "days": [
+    {
+      "date": "2026-12-03",
+      "stories": [
+        {
+          "title": "RESO's December issue makes Add/Edit the headline and certifies 36 more systems on Data Dictionary 2.1 (RESO itself)",
+          "summary": "RESO is the group that sets listing-data standards. Its December issue leads with Add/Edit, where outside tools create and change listings. RESO already shows that work done by voice or text through MCP, a standard plug that lets an AI tool pull data. It also lists 36 groups newly certified on Data Dictionary 2.1, with a draft of version 3.0 out for comment.",
+          "tags": [
+            "pipes",
+            "ai",
+            "agent",
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "Dec 2, 2026, RESO Monthly, December 2026, read in full today",
+              "url": "https://www.reso.org/blog/reso-monthly-12-2026/"
+            }
+          ]
+        },
+        {
+          "title": "PrimeMLS lets agents enter listings in Paragon, Flexmls, or both, with one MLS-owned database underneath (Nov 30)",
+          "summary": "PrimeMLS in New Hampshire and Vermont launched System of Choice on Nov 30. Members can search, run a price comparison, and enter listings in Paragon or Flexmls, or use both. Both systems write to the same shared listing database, with REcore's hub in the middle. Both are free through the end of Q1 2027, then using both costs $15 a month extra.",
+          "tags": [
+            "pipes",
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Nov 30, 2026, PrimeMLS announcement; Vendor Alley analysis Dec 1, 2026",
+              "url": "https://primemls.com/blog/primemls-unveils-new-system-of-choice/7020"
+            },
+            {
+              "label": "vendoralley.com",
+              "url": "https://www.vendoralley.com/2026/12/01/primemls-skips-the-conversion/"
+            }
+          ]
+        },
+        {
+          "title": "Realty-Route launches a showing-day planner for buyer's agents, priced in the open (vendor claim, EIN Presswire)",
+          "summary": "Realty-Route plans a day of showings around times listing agents have already approved. It never moves an approved time, orders stops around them, and flags trips that are too tight. It uses live TomTom traffic data. Solo is $19 a month, Brokerage is $99 plus $12 per agent, and Brokerage Pro is $149 plus $15 per agent.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 2, 2026, EIN Presswire release from Realty-Route, read in full today",
+              "url": "https://www.einpresswire.com/article/959205274/realty-route-launches-web-app-that-plans-buyer-s-agents-showing-days-around-approved-appointments"
+            }
+          ]
+        },
+        {
+          "title": "Northwestern Wisconsin MLS gives all 1,250 subscribers Property Shield fraud protection as a member benefit (Nov 30)",
+          "summary": "The Northwestern Wisconsin group will give all 1,250 of its members Property Shield's fraud cover in early December. The service watches for fake copies of listings on sites like Facebook and Craigslist. Once an agent confirms a copy is fake, it works to get it taken down. It is the 20th group to sign, taking stated cover to about 164,000 agents.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Nov 30, 2026, NWWMLS and Property Shield announcement; Real Estate News Dec 1, HousingWire Dec 2",
+              "url": "https://www.realestatenews.com/2026/12/01/leo-pro-access-expands-wisconsin-mls-inks-property-shield-deal"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The write-back connector with an approval record",
+      "text": "One buildable gap stands out from this edition. No one sells one plug-in tool that writes listings across groups, shows the exact change first, and holds it for approval. It would follow each group's rules and keep a log of who approved what and when. It needs no listing data of its own and fits Jessica's path, since each group keeps its database and final say."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Nov 2",
+      "title": "Tuccori: still no outcome, 31 days after the hearing",
+      "text": "The final hearing was Nov 2, and the judge asked for more briefs due Dec 14, in 11 days. No final order and no payment date had been posted as of Dec 1 checks. The fund is $120.3M, with 132,000 plus claims, 25 opt-outs, and 2 objections."
+    },
+    {
+      "when": "Dec 3",
+      "title": "Compass and MLS fight: two moves, motions due today Dec 3",
+      "text": "Compass's motions to dismiss or split the two New York suits are due today, Thursday Dec 3. No filing had been reported by this morning, which is expected. On Dec 2, a group of MLSs asked the court to pause their suit until a panel rules on folding all related cases into one court."
+    },
+    {
+      "when": "Dec 7",
+      "title": "Compass securities case: lead deadline Dec 7",
+      "text": "The lead plaintiff deadline on the law firm wires is Dec 7. That date comes from Robbins LLP on PR Newswire. It is a firm notice, not a court order checked in this run."
+    },
+    {
+      "when": "Nov 8",
+      "title": "National Realtor group copyright policy for listings (approved Nov 8)",
+      "text": "No group has said it will use this policy yet. The count stays at zero. No new user was reported in this window."
+    },
+    {
+      "when": "Dec 3",
+      "title": "RESO: certification page updated Dec 3",
+      "text": "The certification page shows data updated Dec 3, 2026. It still lists Web API Core 2.1.0, Data Dictionary 2.1, and RESO Common Format. Board voting ran Nov 16 to 30, and the December issue carries no board results."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (29 days)",
+      "text": "AB 2025, California's rental-ad disclosure law, takes effect Jan 1. Act 69, Wisconsin's ad rule for AI photos, starts the same day. All RESO endorsements end that day too."
+    },
+    {
+      "when": "Dec 3",
+      "title": "Calendar pointers",
+      "text": "Compass motions are due today, Dec 3. RESO AI and MCP webinars run Dec 8 to 9. Tuccori briefs are due Dec 14, and Gibson class talks are set for Jan 13, 2027."
+    },
+    {
+      "when": "Dec 3",
+      "title": "No SFARMLS news on vendor checks",
+      "text": "SFARMLS is the San Francisco listing database. It does not appear in RESO's December list of newly certified Data Dictionary 2.1 groups. That leaves its overall 2.1 status unconfirmed, not answered."
+    }
+  ]
+}
