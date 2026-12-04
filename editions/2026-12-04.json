@@ -1,0 +1,130 @@
+{
+  "date_label": "Dec 4, 2026",
+  "briefings": "Briefing #50",
+  "hook": "A Michigan listing database now lets agents share homes before they go public. It is open to all, not just one big firm.",
+  "market_map": "Today has four stories. A pre-market network opens to all agents, an AI helper gets a set price, Zillow's AI search reaches everyone, and a foreclosure tool adds an AI layer.",
+  "where_we_play": "For Jessica: the gap is one search across many listing databases at once. In the Bay Area, a buyer's agent must check several databases and private lanes to find early homes. A tool could show each home's lane, seller consent, price if any, and go-live date. It would hold no listings itself and sit on top of all lanes.",
+  "one_line": "The cross-database pre-market search, with consent and status attached.",
+  "days": [
+    {
+      "date": "2026-12-04",
+      "stories": [
+        {
+          "title": "Realcomp in Michigan launches a pre-market network open to all 15,000 plus subscribers (Dec 1)",
+          "summary": "Realcomp is Michigan's largest shared listing database that agents use. On Dec 1 it launched a pre-market network open to all 15,000 plus subscribers. With seller consent in writing, agents list a home early with one photo and no price needed. Buyer agents search inside the system and contact the listing agent direct.",
+          "tags": [
+            "pipes",
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 1, 2026, Realcomp II announcement; Inman Rewire, Dec 3, 2026, read in full today",
+              "url": "https://www.inman.com/2026/12/03/rewire-real-estate-tech-news/"
+            },
+            {
+              "label": "realtytimes.com",
+              "url": "https://realtytimes.com/consumeradvice/announcements/realcomp-launches-pre-market-listing-network"
+            }
+          ]
+        },
+        {
+          "title": "Leo Pro, Real's AI assistant, expands to REMAX, with price and CRM gaps in the open (Nov 30)",
+          "summary": "Leo Pro is a set of AI helpers in Real's reZEN system. It searches listings, follows up leads in the system agents use to track leads, and drafts marketing. It now reaches REMAX agents in the US and Canada, a network of over 100,000 agents in all. Price is $19.99 a month, $9.99 on promo through Dec 7, but only three lead systems link direct.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Nov 30, 2026, Real REMAX Group launch announcement via BusinessWire; The Close breakdown Dec 3, 2026, read in full today",
+              "url": "https://www.businesswire.com/news/home/20261130180361/en/"
+            },
+            {
+              "label": "theclose.com",
+              "url": "https://theclose.com/news/news-leo-pro-remax-crm-integrations/"
+            }
+          ]
+        },
+        {
+          "title": "Zillow's AI mode is now open to 100 percent of signed-in users, and buyers ask it first",
+          "summary": "AI mode is Zillow's chat-style home search. A shopper states what they want, checks costs, compares homes, and books a tour. Zillow says 2.5 million people used it from March to September and asked 8.5 million questions. Users spend nearly three times as long on the site, per Zillow's own figures.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Nov 4, 2026, Zillow Q3 shareholder letter, filed with the SEC; PYMNTS Dec 2, 2026, read in full today",
+              "url": "https://www.pymnts.com/news/artificial-intelligence/2026/home-buyers-ask-zillows-ai-first-then-call-real-estate-agent/"
+            },
+            {
+              "label": "sec.gov",
+              "url": "https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/exhibit992.htm"
+            }
+          ]
+        },
+        {
+          "title": "PropCue adds Virgil AI, a cross-model layer at $15 a month, for pre-foreclosure work (vendor claim, Dec 3)",
+          "summary": "PropCue helps agents and loan firms work homes between a missed payment and a foreclosure date. Virgil is an AI layer that sits above Claude, ChatGPT, Gemini, and Grok. It drafts outreach, sums up filing history, and builds status reports. It asks before it sends or changes anything and keeps a record of what it did.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 3, 2026, EIN Presswire announcement from Empower AI 365 and Virgil AI LLC; Orlando Citizen write-up read in full today",
+              "url": "https://orlandocitizen.com/propcue-virgil-orlando-startup-pre-foreclosure-ai/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The cross-database pre-market search, with consent and status attached",
+      "text": "One buildable gap from this edition. No search yet crosses several listing databases and all early-sale lanes at once. A tool could show each home's lane, seller consent, price if any, and go-live date. It would hold no listings itself and sit on top of all lanes."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 3",
+      "title": "Compass and MLS fight: filings landed Dec 2, ahead of the Dec 3 deadline",
+      "text": "Compass asked the court to dismiss the shared listing database cases or split them by market. It also asked to pause both New York cases until the court decides. A ruling on folding all related cases into one court is still pending, with a stay hearing on Jan 14, 2027."
+    },
+    {
+      "when": "Nov 2",
+      "title": "Tuccori: still no outcome, 32 days after the hearing",
+      "text": "The final hearing was Nov 2, and briefs the judge asked for are due Dec 14. No final order has surfaced yet. The fund is $120.3M, with 132,000 plus claims, 25 opt-outs, and 2 objections."
+    },
+    {
+      "when": "Dec 7",
+      "title": "Compass securities case: lead deadline Dec 7",
+      "text": "The lead plaintiff deadline on Dec 7 comes from Robbins LLP on a law firm wire. It is not a court order checked in this run."
+    },
+    {
+      "when": "Nov 8",
+      "title": "National Realtor group copyright policy for listings (approved Nov 8)",
+      "text": "No group has said it will use this policy yet. The count of users stays at zero. No new user was reported in this window."
+    },
+    {
+      "when": "Dec 1",
+      "title": "RESO: only Data Dictionary 2.1 certifies now",
+      "text": "RESO, the group that sets listing-data standards, says only version 2.1 certifies now. Version 2.0 is a retest only, and version 1.7 no longer certifies at all. Its Dec 8 and 9 webinars cover AI and MCP, a standard plug that lets an AI tool pull data."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (28 days)",
+      "text": "AB 2025, California's rental-ad disclosure law, takes effect Jan 1. Act 69, Wisconsin's ad rule for AI photos, starts the same day. All RESO endorsements end that day too."
+    },
+    {
+      "when": "Dec 7",
+      "title": "Calendar pointers",
+      "text": "Leo Pro promo ends Dec 7, and RESO webinars and REMAX training run Dec 8 to 9. Data Dictionary votes close Dec 13, and Tuccori briefs are due Dec 14. Court dates follow on Jan 13 and Jan 14, 2027."
+    },
+    {
+      "when": "Dec 4",
+      "title": "No SFARMLS news on vendor checks",
+      "text": "SFARMLS is the San Francisco listing database. Nothing in this window changes its position on vendor checks. Its Data Dictionary 2.1 status stays unconfirmed, not answered."
+    }
+  ]
+}

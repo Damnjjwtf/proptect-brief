@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="data:,">
+    <title>Real-estate briefing: 2026-12-04 (Friday, #50) | Proptech Scouting Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --bg-soft: #f7f8f7;
+        --ink: #17201a;
+        --ink-2: #55615a;
+        --ink-3: #9aa59e;
+        --line: #e7ebe7;
+        --line-soft: #eef1ee;
+        --accent: #00b140;
+        --accent-dark: #00713a;
+        --accent-faint: #f3faf5;
+      }
+
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      h1, h2, h3, p, ul, ol { margin: 0; }
+      ul, ol { padding: 0; list-style: none; }
+      a { color: var(--accent-dark); }
+
+      .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px 140px; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 88px 0 0; }
+      .byline {
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--ink-2);
+        margin-bottom: 16px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .eyebrow b { color: var(--accent-dark); font-weight: 800; }
+      h1 {
+        margin-top: 28px;
+        font-size: clamp(38px, 6.6vw, 62px);
+        font-weight: 800;
+        letter-spacing: -0.038em;
+        line-height: 1.05;
+        color: var(--ink);
+        text-wrap: balance;
+      }
+      h1 .accent { color: var(--accent); }
+      h1 .keep-together { white-space: nowrap; }
+      .lede {
+        margin-top: 30px;
+        font-size: clamp(16px, 2.4vw, 18px);
+        font-weight: 500;
+        line-height: 1.6;
+        color: var(--ink-2);
+      }
+      .hook {
+        margin-top: 20px;
+        font-size: clamp(17px, 2.6vw, 19px);
+        font-weight: 700;
+        line-height: 1.45;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+        max-width: 52ch;
+      }
+      .hook .accent { color: var(--accent); }
+      .meta-line {
+        margin-top: 22px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .meta-line b { color: var(--ink-2); font-weight: 800; }
+      .full-brief {
+        margin-top: 14px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .full-brief a { color: var(--accent-dark); text-decoration: none; }
+      .full-brief a:hover { text-decoration: underline; }
+
+      /* ---------- Scouting Report ---------- */
+      .scouting { margin-top: 96px; }
+      .section-label {
+        font-size: 11.5px;
+        font-weight: 800;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        margin-bottom: 30px;
+      }
+      .scouting-item {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 20px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .scouting-item:first-of-type { border-top: none; padding-top: 0; }
+      .scouting-item:last-of-type { padding-bottom: 0; }
+      .scouting-label {
+        font-size: 12.5px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink);
+        padding-top: 5px;
+        white-space: nowrap;
+      }
+      .scouting-item p {
+        font-size: 17.5px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+      }
+      .scouting-item p strong { color: var(--ink); font-weight: 700; }
+
+      /* ---------- In one line (TL;DR) ---------- */
+      .oneline {
+        margin-top: 96px;
+        background: var(--accent-faint);
+        border-radius: 14px;
+        padding: 34px 36px;
+      }
+      .oneline .section-label { margin-bottom: 14px; }
+      .oneline p {
+        font-size: clamp(18px, 2.8vw, 21px);
+        line-height: 1.55;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      /* ---------- Jump nav + filters (quiet) ---------- */
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        margin: 88px -24px 0;
+        padding: 16px 24px;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line-soft);
+      }
+      .toolbar-inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+        align-items: baseline;
+      }
+      .toolbar-group { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+      .toolbar-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .jump, .filter-btn {
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        border: none;
+        background: none;
+        padding: 2px 0;
+        cursor: pointer;
+        text-decoration: none;
+        color: var(--ink-3);
+        transition: color 0.15s;
+      }
+      .jump:hover, .filter-btn:hover { color: var(--accent-dark); }
+      .filter-btn[aria-pressed="true"] {
+        color: var(--accent-dark);
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-thickness: 2px;
+        text-decoration-color: var(--accent);
+      }
+
+      /* ---------- Day sections ---------- */
+      .day { margin-top: 112px; scroll-margin-top: 96px; }
+      .day-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .day-head h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .day-head .day-date {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .day-head .today-badge {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+      }
+
+      /* ---------- Stories: headline + one line + source ---------- */
+      .cards { display: grid; }
+      .card {
+        padding: 38px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .card[hidden] { display: none; }
+      .card h3 {
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.3;
+      }
+      .one-line {
+        margin-top: 8px;
+        font-size: 16px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+        max-width: 58ch;
+      }
+      .src-row { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+      .src-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 13.5px;
+        font-weight: 700;
+        text-decoration: none;
+        color: var(--accent-dark);
+      }
+      .src-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .src-link .arrow { font-weight: 400; font-size: 12px; }
+
+      /* ---------- Openings / Permission watch ---------- */
+      .panel { margin-top: 112px; scroll-margin-top: 96px; }
+      .panel h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .panel .panel-sub {
+        margin-top: 10px;
+        font-size: 15.5px;
+        font-weight: 500;
+        color: var(--ink-3);
+      }
+      .openings { margin-top: 16px; display: grid; }
+      .openings li {
+        display: grid;
+        grid-template-columns: 36px 1fr;
+        gap: 14px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .openings .n {
+        font-weight: 800;
+        font-size: 13px;
+        color: var(--accent);
+        padding-top: 3px;
+      }
+      .openings strong { color: var(--ink); font-weight: 700; }
+
+      .watch-list { margin-top: 16px; display: grid; }
+      .watch-list li {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        gap: 18px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .watch-when {
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        padding-top: 4px;
+      }
+      .watch-list strong { color: var(--ink); font-weight: 700; }
+
+      footer {
+        margin-top: 112px;
+        border-top: 1px solid var(--line);
+        padding-top: 26px;
+        font-size: 13.5px;
+        color: var(--ink-3);
+        line-height: 1.7;
+        font-weight: 500;
+      }
+      footer a { color: var(--accent-dark); font-weight: 700; text-decoration: none; }
+      footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+      .empty-note {
+        display: none;
+        font-size: 14.5px;
+        color: var(--ink-3);
+        padding: 28px 0 4px;
+      }
+
+      @media (max-width: 560px) {
+        .wrap { padding: 0 20px 110px; }
+        .hero { padding: 56px 0 0; }
+        .toolbar { margin: 64px -20px 0; padding: 14px 20px; }
+        .scouting, .oneline { margin-top: 72px; }
+        .scouting-item { grid-template-columns: 1fr; gap: 4px; padding: 22px 0; }
+        .scouting-item p { font-size: 16.5px; }
+        .oneline { padding: 28px 24px; }
+        .day, .panel { margin-top: 84px; }
+        .card { padding: 30px 0; }
+        .card h3 { font-size: 19px; }
+        .watch-list li { grid-template-columns: 1fr; gap: 3px; padding: 22px 0; }
+        .openings li { padding: 22px 0; }
+        footer { margin-top: 84px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    
+      .brief-body h2 { margin-top: 40px; font-size: 20px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; }
+      .brief-body h3 { margin-top: 28px; font-size: 17px; font-weight: 800; }
+      .brief-body p { margin-top: 14px; font-size: 16px; line-height: 1.65; color: var(--ink); }
+      .brief-body ul { margin-top: 12px; padding-left: 20px; list-style: disc; }
+      .brief-body li { margin-top: 12px; font-size: 16px; line-height: 1.65; }
+      .brief-body li p { margin-top: 0; }
+      .brief-body a { color: var(--accent-dark); }
+      .brief-body strong { font-weight: 800; }
+      .brief-meta { margin-top: 18px; font-size: 14px; font-weight: 600; color: var(--ink-3); }
+      .back-link { display: inline-block; margin-top: 26px; font-size: 15px; font-weight: 700; color: var(--accent-dark); text-decoration: none; }
+      .back-link:hover { text-decoration: underline; }
+      .brief-footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+    </style>
+  </head>
+  <body><div class="wrap">
+    <header class="hero">
+      <p class="byline">Made by Damn JJ for Jessica Branson.</p>
+      <p class="eyebrow">Full daily brief · Briefing #</p>
+      <h1>Real-estate briefing: 2026-12-04 (Friday, #50)</h1>
+      <p class="lede">The full daily brief behind today&rsquo;s Scouting Report &mdash; every story, flag, and watch item in full.</p>
+      <a class="back-link" href="https://damn-jjs-proptech-brief.onrender.com">&larr; Back to the Scouting Report</a>
+    </header>
+    <article class="brief-body">
+<p>Four findings. Window: Dec 3 07:30 PT to Dec 4 07:30 PT. Findings 1 and 2 are Nov 30 to Dec 1 launches that surfaced in Dec 3 trade coverage and had not been filed yet, so their real dates are shown. Finding 3 is a November rollout that got its first full numbers coverage on Dec 2. Plain language throughout; any industry term is explained where it first appears.</p>
+<h2>1. Realcomp, Michigan&#x27;s largest MLS, launches a pre-market network open to all 15,000 plus subscribers (MLS announcement, Dec 1; Inman coverage Dec 3)</h2>
+<p><strong>Dec 1, 2026, Realcomp II announcement; Inman Rewire, Dec 3, 2026, read in full today</strong> | <a href="https://www.inman.com/2026/12/03/rewire-real-estate-tech-news/" target="_blank" rel="noopener">https://www.inman.com/2026/12/03/rewire-real-estate-tech-news/</a> and <a href="https://realtytimes.com/consumeradvice/announcements/realcomp-launches-pre-market-listing-network" target="_blank" rel="noopener">https://realtytimes.com/consumeradvice/announcements/realcomp-launches-pre-market-listing-network</a></p>
+<ul>
+<li><strong>What it is.</strong> Realcomp II, Michigan&#x27;s largest agent-owned multiple listing service (MLS, the shared listing database agents in a market use), launched a Pre-Market Listing Network on Dec 1. With the seller&#x27;s written consent, a listing agent enters a home as &quot;Pre-Market Limited Exposure&quot; with a few required fields and one photo; no list price is required. Buyer&#x27;s agents who subscribe to Realcomp can search the network inside the MLS system and contact the listing agent directly. The listings do not go to public portals, agent websites (IDX sites), or data-sharing partners, and the pre-market period adds no days on market and no listing history. It is open to every Realcomp subscriber, more than 15,000 agents, whatever brokerage they work for, and there is no separate MLS charge for the pre-market phase. A signed listing agreement and the seller&#x27;s acknowledgment of limited exposure are required.</li>
+<li><strong>What it means for product opportunity.</strong> This record has tracked three ways to show a home before it goes public: a big brokerage&#x27;s private inventory (the Compass fight), a cross-brokerage marketplace built by a startup (Wispr, briefing #28), and now an MLS-run version open to all subscribers on equal terms. Inman&#x27;s own read, in the Rewire column, is that the open-to-all part is the key difference from brokerage-run private inventory. For a builder, Realcomp is a reference design that can be studied today: the consent paperwork, the limited fields, the no-price option, and the rule that the clock does not start until full exposure. It also proves an MLS will build this itself when brokers and agents ask, which changes the pitch to other MLSs from &quot;let a vendor do this&quot; to &quot;here is the version a peer MLS already shipped.&quot;</li>
+</ul>
+<h2>2. Leo Pro, Real&#x27;s AI assistant, expands to the REMAX network, and The Close publishes the price, the token limits, and the CRM gaps (company launch Nov 30; trade breakdown Dec 3)</h2>
+<p><strong>Nov 30, 2026, Real REMAX Group launch announcement via BusinessWire; The Close breakdown Dec 3, 2026, read in full today</strong> | <a href="https://www.businesswire.com/news/home/20261130180361/en/" target="_blank" rel="noopener">https://www.businesswire.com/news/home/20261130180361/en/</a> and <a href="https://theclose.com/news/news-leo-pro-remax-crm-integrations/" target="_blank" rel="noopener">https://theclose.com/news/news-leo-pro-remax-crm-integrations/</a></p>
+<ul>
+<li><strong>What it is.</strong> Leo Pro is a set of specialized AI agents inside Real&#x27;s reZEN platform: it searches listings, follows up leads in the agent&#x27;s customer system (CRM), makes marketing, and messages clients, all from plain-language requests. It first launched Oct 20 to Real&#x27;s own 36,000 plus agents. On Nov 30 it became available to REMAX franchisees and agents in the US and select Canadian provinces, three months after Real completed its acquisition of REMAX Holdings. The Close, an agent trade site in the SOURCES.md weekly layer, did the useful breakdown on Dec 3: Leo Pro is optional and still in beta; the standard price is $19.99 a month with 20,000 Leo Tokens (the unit its work is metered in), a promo price of $9.99 a month for 12 months runs through Dec 7, agents get 20,000 free starter tokens, and extra tokens cost $10 for 10,000. Real&#x27;s own CRM connection guide names exactly three direct integrations: Lofty, Sierra Interactive, and Follow Up Boss. Everyone else imports contacts by CSV file, and Real&#x27;s documents do not say how often imports refresh, whether updates sync back, or whether REMAX&#x27;s existing MAXTech system (powered by BoldTrail) connects directly at all. A planned property-based prospecting feature is still listed as forthcoming. Pricing and feature claims are the company&#x27;s; the integration gaps are The Close reading Real&#x27;s own guides, which is stronger.</li>
+<li><strong>What it means for product opportunity.</strong> Scale is the story: one AI assistant is now offered, at a published per-agent price, to a network of more than 100,000 agents in the US and Canada. That sets the market price for a brokerage AI assistant at about $20 a month metered, which any independent tool now has to beat on either price or depth. Reverse-engineer angle: the weak seam is the CRM connection. Three named integrations, a CSV fallback with no stated sync rules, and no named connection to the network&#x27;s own existing CRM is exactly where a small builder can sell the unglamorous piece: a two-way sync and approval layer that keeps Leo Pro, the agent&#x27;s real CRM, and the brokerage&#x27;s compliance rules telling the same story. The Dec 8 REMAX training session is the next adoption signal to watch.</li>
+</ul>
+<h2>3. Zillow&#x27;s AI mode is now open to 100 percent of signed-in users, and buyers ask it before they call an agent (Zillow Q3 letter Nov 4 and Nov 25 release; PYMNTS coverage Dec 2)</h2>
+<p><strong>Nov 4, 2026, Zillow Q3 shareholder letter, filed with the SEC; PYMNTS Dec 2, 2026, read in full today</strong> | <a href="https://www.pymnts.com/news/artificial-intelligence/2026/home-buyers-ask-zillows-ai-first-then-call-real-estate-agent/" target="_blank" rel="noopener">https://www.pymnts.com/news/artificial-intelligence/2026/home-buyers-ask-zillows-ai-first-then-call-real-estate-agent/</a> and <a href="https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/exhibit992.htm" target="_blank" rel="noopener">https://www.sec.gov/Archives/edgar/data/0001617640/000161764026000068/exhibit992.htm</a></p>
+<ul>
+<li><strong>What it is.</strong> AI mode is Zillow&#x27;s conversational home search: a shopper describes what they want in their own words, then explores affordability, compares homes, schedules a tour, and connects with an agent. It launched to a limited group in March, reached about 20 percent of signed-in users by August, and is now available to 100 percent of signed-in users, per Zillow&#x27;s Q3 letter. The usage numbers are Zillow&#x27;s own, from that letter and its Nov 4 release: more than 2.5 million people used AI mode between March and September and asked 8.5 million questions, more than half of them outside traditional business hours, with financing and affordability among the most common topics. Zillow says AI mode users spend nearly three times as long on the site, run more searches, view more homes, and request more tours than other users. Zillow has not disclosed how many AI mode users went on to buy a home. Label: engagement figures are vendor claims, even though they sit in a shareholder letter; the availability change itself is verified by the letter.</li>
+<li><strong>What it means for product opportunity.</strong> The portal, not the agent&#x27;s own tools, now owns the first conversation with the buyer, and it happens at night, before any agent is involved. Zillow&#x27;s own framing is that buyers still want agents for offer details (61 percent in its 2026 Consumer Housing Trends Report), paperwork (57 percent), and negotiations (49 percent), which is a precise map of where the agent&#x27;s value is left standing: the offer and the paperwork, not the search. That lines up with this record&#x27;s offer-outcome thesis for Jessica&#x27;s thread. A product that helps an agent win the offer conversation, with real outcome data behind it, is selling into the part of the job the portal itself says it is not taking. The other opening is smaller and nearer: agents need to know what AI mode tells buyers about their listings and their market, and no tool in this record yet audits that for a listing agent.</li>
+</ul>
+<h2>4. PropCue adds Virgil AI, a cross-model layer at $15 a month, for agents working pre-foreclosure files (vendor claim, EIN Presswire, Dec 3)</h2>
+<p><strong>Dec 3, 2026, EIN Presswire announcement from Empower AI 365 and Virgil AI LLC; Orlando Citizen write-up read in full today</strong> | <a href="https://orlandocitizen.com/propcue-virgil-orlando-startup-pre-foreclosure-ai/" target="_blank" rel="noopener">https://orlandocitizen.com/propcue-virgil-orlando-startup-pre-foreclosure-ai/</a></p>
+<ul>
+<li><strong>What it is.</strong> PropCue is a platform for real estate agents and loan servicers (the companies that handle a mortgage after it is made) that works the window between a missed payment and a foreclosure date, when a short sale or a loan change is still possible. A servicer runs its early-default homes inside PropCue or hands them to PropCue&#x27;s team, which assigns a local agent and manages the outreach. On Dec 3 the maker, Empower AI 365, announced that every PropCue customer now gets Virgil, an AI layer from Virgil AI LLC that sits above the major models (Claude, ChatGPT, Gemini, Grok) instead of inside one of them, at a partner rate of $15 a month. As the companies describe it, Virgil drafts outreach, summarizes a property&#x27;s filing history, and builds servicer status reports, and it asks before it sends, posts, or changes anything, keeping a record of what it did. The announcement publishes no recovery rates, portfolio figures, or customer counts, and none are claimed here. Label: vendor claim, single source, with the local paper reporting the announcement and no more than the announcement.</li>
+<li><strong>What it means for product opportunity.</strong> Filed for two shapes. First, the niche: pre-foreclosure is a timed, paperwork-heavy, compliance-checked workflow where the agent&#x27;s real job is a doorstep conversation, and the software sells the hours around it. That is a cleaner wedge than a general agent assistant, because the deadline and the buyer (the servicer) are both named. Second, the pattern, which is now three days running in this record: a cross-model layer that asks before it acts and keeps a record. Basking Advisor (Dec 3 briefing, approve every step), the write-back approval record (Dec 3 whitespace), and now Virgil all sell the same trust shape. Whoever builds that approval-and-record layer once, well, can sell it into many of these vertical tools instead of building each vertical tool.</li>
+</ul>
+<h2>Whitespace</h2>
+<p><strong>The cross-MLS pre-market search, with consent and status attached.</strong> Finding 1 narrows a whitespace this record first named on Nov 12. The single-MLS version of a pre-market network now exists: Realcomp built it, open to all its subscribers, inside its own system. What still does not exist is the version a buyer&#x27;s agent actually needs in a metro like the Bay Area, where one search crosses several MLSs (SFARMLS, MLSListings, BridgeMLS, Bay East and others in Jessica&#x27;s alliance circle) and several pre-market lanes at once: an MLS-run network like Realcomp&#x27;s, a brokerage&#x27;s private inventory, and a cross-brokerage marketplace like Wispr. A search layer that shows, for each pre-market home, which lane it sits in, what consent the seller gave, whether a price exists, and when it is expected to reach full exposure, without holding the listings itself, would sit on top of all three lanes instead of competing with any of them. Realcomp&#x27;s launch helps rather than hurts that pitch: it gives the layer a working reference design, a consent form to point to, and proof that agents asked an MLS for exactly this.</p>
+<h2>Also noted</h2>
+<ul>
+<li><strong>BHHS Fox and Roach Maestro, Dec 1 (brokerage announcement; HousingWire roundup Dec 3).</strong> Berkshire Hathaway HomeServices Fox and Roach, part of HomeServices of America, gave its nearly 4,000 agents across Pennsylvania, Delaware and New Jersey an all-in-one platform called Maestro on Dec 1: client management, marketing, contract management and financial analysis, plus Lucy, an AI assistant that drafts social posts, listing presentations and pricing comparisons (CMAs), an Agent Network for sharing listings inside the region, and OnePoint Digital for buyer agency agreements. The brokerage-as-buyer, one-platform pattern again; filed as a pointer, not a finding, because the shape is now familiar. <a href="https://www.foxroach.com/blog/newsroom/berkshire-hathaway-homeservices-fox-roach-realtors-introduces-maestro-an-all-in-one-digital-platform-designed-to-simplify-operations-and-elevate-the-client-experience/" target="_blank" rel="noopener">https://www.foxroach.com/blog/newsroom/berkshire-hathaway-homeservices-fox-roach-realtors-introduces-maestro-an-all-in-one-digital-platform-designed-to-simplify-operations-and-elevate-the-client-experience/</a> and <a href="https://www.housingwire.com/articles/real-estate-leadership-ai-teams/" target="_blank" rel="noopener">https://www.housingwire.com/articles/real-estate-leadership-ai-teams/</a></li>
+<li><strong>Leedee Claude Connector, listed Dec 3 (single-source directory listing).</strong> Leedee gives an agent one shareable link for their profile, properties and client inquiries, with share links tagged by channel (Instagram, WhatsApp, TikTok), and its new connector lets the agent run that account by asking Claude. Small, but it is another instance of the MCP connector as the distribution surface for a tiny agent tool. Label: single source, not verified beyond the listing. <a href="https://yavio.ai/directory/leedee" target="_blank" rel="noopener">https://yavio.ai/directory/leedee</a></li>
+<li><strong>Xara AI Social Media Manager, Dec 2 (vendor claim).</strong> Xara, a real estate marketing platform, launched an autonomous social manager at $49 a month that researches, creates, schedules and publishes across Facebook, Instagram and LinkedIn. Same category as the Luxury Presence service in the Dec 2 briefing, with two differences worth keeping: the price is published, and it publishes on its own rather than holding every post for approval. <a href="https://www.xara.com/blog/xara-launches-fully-autonomous-ai-social-media-manager/" target="_blank" rel="noopener">https://www.xara.com/blog/xara-launches-fully-autonomous-ai-social-media-manager/</a></li>
+<li><strong>Equity Angels Demo Day, Dec 1: still no outcome at briefing time.</strong> Fourth morning with no results, adoption numbers, or investor outcomes surfaced for Wispr, Sayso, Brokrly, or Velasight. The follow-up tracking through April 2027 remains the real adoption signal.</li>
+<li><strong>Product Hunt, Dec 3 to 4, checked:</strong> no US real-estate agent launch surfaced. The Dec 3 list was developer and marketing tools.</li>
+<li><strong>Instagram sweep:</strong> no new US agent-tech launch in-window. The social tools above (Xara, Luxury Presence follow-up) arrived through trade and vendor sources, not through an Instagram-first launch.</li>
+<li><strong>JohnHart &quot;JANE&quot;:</strong> no new product coverage surfaced (twenty-fourth check). Company copy on file stands.</li>
+<li><strong>Weekly and monthly layer:</strong> this week&#x27;s Inman Rewire (the renamed Tech Roundup) is finding 1&#x27;s source, dated Dec 3. The latest CRETI monthly on file is still October, and no new NanaStack Weekly Stack surfaced. Re-Leased&#x27;s $120M round (Dec 3 coverage) is commercial property management, already covered as a pointer on Dec 2, and is not repeated as a finding.</li>
+</ul>
+<h2>Permission watch</h2>
+<ul>
+<li><strong>Compass and MLS fight: the Dec 3 deadline produced filings, on Dec 2.</strong> Compass filed motions to dismiss or sever and transfer in both New York cases on Wednesday Dec 2, one day ahead of Judge Vyskocil&#x27;s Dec 3 deadline (Real Estate News, Dec 3, read in full today). In nearly identical filings in the CRMLS case (filed Oct 5, OneKey joined later) and the ARMLS-led case (filed Oct 21, with BridgeMLS, Canopy, REcolorado, MLSListings, Hive and Doorify), Compass asked the court to dismiss the MLSs&#x27; amended complaints; failing that, to split each MLS&#x27;s claims off and send them to that MLS&#x27;s home district; and to pause both cases until the court decides. Compass argued there is &quot;no relevant efficiency&quot; in trying seven different MLSs&#x27; claims together, because each MLS is a separate market with different rules, exceptions, penalties and forms, and it called CRMLS adding OneKey a form of &quot;gamesmanship.&quot; This corrects yesterday&#x27;s watch, which said no filing had been reported by morning: the filings landed Dec 2, during the court day, after that check. Still pending with no ruling surfaced: the MLS group&#x27;s Dec 2 ask to pause its own case until the multidistrict panel rules, the Nov 23 consolidation motion (16 MLSs, 18 cases), and the CRMLS stay hearing set for Jan 14, 2027.</li>
+<li><strong>Tuccori: STILL no outcome, 32 days post-hearing.</strong> Final approval hearing was Nov 2; briefs the judge asked for are due Dec 14 (10 days). No final order surfaced in-window. $120.3M fund, 132,000 plus claims, 25 opt-outs, 2 objections on file. Do not cite approval.</li>
+<li><strong>Compass securities case:</strong> lead-plaintiff deadline Dec 7 stands as a law-firm wire date (Robbins LLP), not a court order checked in this run.</li>
+<li><strong>NAR MLS copyright policy (approved Nov 8):</strong> no confirmed adopter yet; the count stays at zero, and no new adopter was reported in-window.</li>
+<li><strong>RESO:</strong> two dated items. (1) RESO&#x27;s own certification toolkit pages, published Dec 1, state plainly that only Data Dictionary 2.1 certifies now: version 2.0 runs only as a retest that is not eligible for certification, and RESO no longer certifies providers on 1.7 at all. That is the Jan 1 cliff arriving early in the tooling. <a href="https://tools.reso.org/packages/reso-certification/data-dictionary/" target="_blank" rel="noopener">https://tools.reso.org/packages/reso-certification/data-dictionary/</a> (2) RESO&#x27;s product updates page confirms the Dec 8 and 9 AI and MCP webinars, the second a hands-on MCP workshop, and Data Dictionary vote items open through Dec 13. <a href="https://www.reso.org/product-updates/" target="_blank" rel="noopener">https://www.reso.org/product-updates/</a></li>
+<li><strong>Double deadline Jan 1, 2027 (28 days):</strong> CA AB 2025 (rental ads) and WI Act 69 AI-photo disclosure take effect, and all RESO endorsements expire the same day.</li>
+<li><strong>Calendar pointers:</strong> Leo Pro promo price ends Dec 7. RESO AI and MCP webinars, Dec 8 to 9. REMAX Leo Pro training, Dec 8. Data Dictionary votes close Dec 13. Tuccori briefs, Dec 14. Gibson/Umpa class certification arguments, Jan 13, 2027. CRMLS stay hearing, Jan 14, 2027.</li>
+<li><strong>No SFARMLS news on vendor credentialing.</strong> Nothing in-window changes SFARMLS&#x27;s position, and its Data Dictionary 2.1 status stays unconfirmed, not answered. Topic 14 open questions are otherwise unchanged, so topics.md is unchanged today.</li>
+</ul>
+    </article>
+    <footer class="brief-footer">Compiled from Damn JJ&rsquo;s daily briefings. Vendor figures are company claims. &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/2026-12-04.html">Short edition</a> &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/">Archive</a></footer>
+  </div></body></html>
