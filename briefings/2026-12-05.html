@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="data:,">
+    <title>Real-estate briefing: 2026-12-05 (Saturday, #51) | Proptech Scouting Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --bg-soft: #f7f8f7;
+        --ink: #17201a;
+        --ink-2: #55615a;
+        --ink-3: #9aa59e;
+        --line: #e7ebe7;
+        --line-soft: #eef1ee;
+        --accent: #00b140;
+        --accent-dark: #00713a;
+        --accent-faint: #f3faf5;
+      }
+
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      h1, h2, h3, p, ul, ol { margin: 0; }
+      ul, ol { padding: 0; list-style: none; }
+      a { color: var(--accent-dark); }
+
+      .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px 140px; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 88px 0 0; }
+      .byline {
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--ink-2);
+        margin-bottom: 16px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .eyebrow b { color: var(--accent-dark); font-weight: 800; }
+      h1 {
+        margin-top: 28px;
+        font-size: clamp(38px, 6.6vw, 62px);
+        font-weight: 800;
+        letter-spacing: -0.038em;
+        line-height: 1.05;
+        color: var(--ink);
+        text-wrap: balance;
+      }
+      h1 .accent { color: var(--accent); }
+      h1 .keep-together { white-space: nowrap; }
+      .lede {
+        margin-top: 30px;
+        font-size: clamp(16px, 2.4vw, 18px);
+        font-weight: 500;
+        line-height: 1.6;
+        color: var(--ink-2);
+      }
+      .hook {
+        margin-top: 20px;
+        font-size: clamp(17px, 2.6vw, 19px);
+        font-weight: 700;
+        line-height: 1.45;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+        max-width: 52ch;
+      }
+      .hook .accent { color: var(--accent); }
+      .meta-line {
+        margin-top: 22px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .meta-line b { color: var(--ink-2); font-weight: 800; }
+      .full-brief {
+        margin-top: 14px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .full-brief a { color: var(--accent-dark); text-decoration: none; }
+      .full-brief a:hover { text-decoration: underline; }
+
+      /* ---------- Scouting Report ---------- */
+      .scouting { margin-top: 96px; }
+      .section-label {
+        font-size: 11.5px;
+        font-weight: 800;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        margin-bottom: 30px;
+      }
+      .scouting-item {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 20px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .scouting-item:first-of-type { border-top: none; padding-top: 0; }
+      .scouting-item:last-of-type { padding-bottom: 0; }
+      .scouting-label {
+        font-size: 12.5px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink);
+        padding-top: 5px;
+        white-space: nowrap;
+      }
+      .scouting-item p {
+        font-size: 17.5px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+      }
+      .scouting-item p strong { color: var(--ink); font-weight: 700; }
+
+      /* ---------- In one line (TL;DR) ---------- */
+      .oneline {
+        margin-top: 96px;
+        background: var(--accent-faint);
+        border-radius: 14px;
+        padding: 34px 36px;
+      }
+      .oneline .section-label { margin-bottom: 14px; }
+      .oneline p {
+        font-size: clamp(18px, 2.8vw, 21px);
+        line-height: 1.55;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      /* ---------- Jump nav + filters (quiet) ---------- */
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        margin: 88px -24px 0;
+        padding: 16px 24px;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line-soft);
+      }
+      .toolbar-inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+        align-items: baseline;
+      }
+      .toolbar-group { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+      .toolbar-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .jump, .filter-btn {
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        border: none;
+        background: none;
+        padding: 2px 0;
+        cursor: pointer;
+        text-decoration: none;
+        color: var(--ink-3);
+        transition: color 0.15s;
+      }
+      .jump:hover, .filter-btn:hover { color: var(--accent-dark); }
+      .filter-btn[aria-pressed="true"] {
+        color: var(--accent-dark);
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-thickness: 2px;
+        text-decoration-color: var(--accent);
+      }
+
+      /* ---------- Day sections ---------- */
+      .day { margin-top: 112px; scroll-margin-top: 96px; }
+      .day-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .day-head h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .day-head .day-date {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .day-head .today-badge {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+      }
+
+      /* ---------- Stories: headline + one line + source ---------- */
+      .cards { display: grid; }
+      .card {
+        padding: 38px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .card[hidden] { display: none; }
+      .card h3 {
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.3;
+      }
+      .one-line {
+        margin-top: 8px;
+        font-size: 16px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+        max-width: 58ch;
+      }
+      .src-row { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+      .src-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 13.5px;
+        font-weight: 700;
+        text-decoration: none;
+        color: var(--accent-dark);
+      }
+      .src-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .src-link .arrow { font-weight: 400; font-size: 12px; }
+
+      /* ---------- Openings / Permission watch ---------- */
+      .panel { margin-top: 112px; scroll-margin-top: 96px; }
+      .panel h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .panel .panel-sub {
+        margin-top: 10px;
+        font-size: 15.5px;
+        font-weight: 500;
+        color: var(--ink-3);
+      }
+      .openings { margin-top: 16px; display: grid; }
+      .openings li {
+        display: grid;
+        grid-template-columns: 36px 1fr;
+        gap: 14px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .openings .n {
+        font-weight: 800;
+        font-size: 13px;
+        color: var(--accent);
+        padding-top: 3px;
+      }
+      .openings strong { color: var(--ink); font-weight: 700; }
+
+      .watch-list { margin-top: 16px; display: grid; }
+      .watch-list li {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        gap: 18px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .watch-when {
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        padding-top: 4px;
+      }
+      .watch-list strong { color: var(--ink); font-weight: 700; }
+
+      footer {
+        margin-top: 112px;
+        border-top: 1px solid var(--line);
+        padding-top: 26px;
+        font-size: 13.5px;
+        color: var(--ink-3);
+        line-height: 1.7;
+        font-weight: 500;
+      }
+      footer a { color: var(--accent-dark); font-weight: 700; text-decoration: none; }
+      footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+      .empty-note {
+        display: none;
+        font-size: 14.5px;
+        color: var(--ink-3);
+        padding: 28px 0 4px;
+      }
+
+      @media (max-width: 560px) {
+        .wrap { padding: 0 20px 110px; }
+        .hero { padding: 56px 0 0; }
+        .toolbar { margin: 64px -20px 0; padding: 14px 20px; }
+        .scouting, .oneline { margin-top: 72px; }
+        .scouting-item { grid-template-columns: 1fr; gap: 4px; padding: 22px 0; }
+        .scouting-item p { font-size: 16.5px; }
+        .oneline { padding: 28px 24px; }
+        .day, .panel { margin-top: 84px; }
+        .card { padding: 30px 0; }
+        .card h3 { font-size: 19px; }
+        .watch-list li { grid-template-columns: 1fr; gap: 3px; padding: 22px 0; }
+        .openings li { padding: 22px 0; }
+        footer { margin-top: 84px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    
+      .brief-body h2 { margin-top: 40px; font-size: 20px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; }
+      .brief-body h3 { margin-top: 28px; font-size: 17px; font-weight: 800; }
+      .brief-body p { margin-top: 14px; font-size: 16px; line-height: 1.65; color: var(--ink); }
+      .brief-body ul { margin-top: 12px; padding-left: 20px; list-style: disc; }
+      .brief-body li { margin-top: 12px; font-size: 16px; line-height: 1.65; }
+      .brief-body li p { margin-top: 0; }
+      .brief-body a { color: var(--accent-dark); }
+      .brief-body strong { font-weight: 800; }
+      .brief-meta { margin-top: 18px; font-size: 14px; font-weight: 600; color: var(--ink-3); }
+      .back-link { display: inline-block; margin-top: 26px; font-size: 15px; font-weight: 700; color: var(--accent-dark); text-decoration: none; }
+      .back-link:hover { text-decoration: underline; }
+      .brief-footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+    </style>
+  </head>
+  <body><div class="wrap">
+    <header class="hero">
+      <p class="byline">Made by Damn JJ for Jessica Branson.</p>
+      <p class="eyebrow">Full daily brief · Briefing #</p>
+      <h1>Real-estate briefing: 2026-12-05 (Saturday, #51)</h1>
+      <p class="lede">The full daily brief behind today&rsquo;s Scouting Report &mdash; every story, flag, and watch item in full.</p>
+      <a class="back-link" href="https://damn-jjs-proptech-brief.onrender.com">&larr; Back to the Scouting Report</a>
+    </header>
+    <article class="brief-body">
+<p>Three findings. Window: Dec 4 07:30 PT to Dec 5 07:30 PT. Finding 1 is a Dec 2 launch that got its full trade coverage on Dec 4 and had not been filed yet, so its real date is shown. Finding 2 is dated today, Dec 5, and is a vendor claim. Plain language throughout; any industry term is explained where it first appears.</p>
+<h2>1. Ask Buffini: a 30-year coaching system becomes an AI coach at $169 a month, and the agent owns the contact vault (Buffini and Inside Real Estate launch, Dec 2; trade coverage Dec 4)</h2>
+<p><strong>Dec 2, 2026, Buffini and Inside Real Estate launch announcement, read in full today; RISMedia carried the launch, and Curated for Agents covered it Dec 4</strong> | <a href="https://www.buffini.com/press/buffini-and-inside-real-estate-make-real-estate-coaching-available-to-every-agent-with-ask-buffini" target="_blank" rel="noopener">https://www.buffini.com/press/buffini-and-inside-real-estate-make-real-estate-coaching-available-to-every-agent-with-ask-buffini</a> and <a href="https://www.curatedforagents.com/" target="_blank" rel="noopener">https://www.curatedforagents.com/</a></p>
+<ul>
+<li><strong>What it is.</strong> Ask Buffini is an AI coach for agents, built by Inside Real Estate (the company behind the BoldTrail agent platform) on Brian Buffini&#x27;s Work by Referral system: 30 years of coaching, drawn, the companies say, from more than 3 million coaching calls and 3,250 plus events and podcasts. An agent types or asks a question and gets the next step: who to call, what to say, and what to do after the call. It logs calls, texts, email, voice notes, transactions, and goals on its own, turns call details and 30-second voice recaps into organized notes, and before a call it pulls what a contact has shared and suggests an opening. The price is $169 a month, live now on iOS, Android soon, against the companies&#x27; stated $500 to $1,500 a month for one-to-one coaching. It is included at every paid Buffini coaching level, and a human coach can see the agent&#x27;s Ask Buffini activity. One piece stands out: The Vault brings an agent&#x27;s contacts and notes from their existing systems into one database the agent owns, whichever brokerage or customer system (CRM) they use, and the contacts move with the agent if they change brokerages. The coaching-call and library figures are the companies&#x27; own; the launch, the price, and the feature list are verified from Buffini&#x27;s own press page.</li>
+<li><strong>What it means for product opportunity.</strong> Two price points for agent AI now sit side by side in this record: Leo Pro, a brokerage assistant, at $19.99 a month metered (briefing #50), and a coaching system at $169 a month. Coaching sells at more than eight times the assistant price because it sells judgment and accountability, not task help. The reverse-engineer angle is The Vault. Every big platform in this record (Leo Pro, Maestro, BoldTrail) holds the agent&#x27;s contacts inside the brokerage&#x27;s system; Buffini is the first to sell portability itself, your relationships move with you, as a headline feature. That is a wedge a small builder can copy without a coaching library: a tool-neutral contact and notes vault, owned by the agent, that syncs to whatever CRM the brokerage requires and exports cleanly on exit.</li>
+</ul>
+<h2>2. EffectiveAgents opens its agent sales records to AI assistants and pays the client a rebate for finding an agent that way (vendor claim, EIN Presswire, Dec 5)</h2>
+<p><strong>Dec 5, 2026, EIN Presswire release from EffectiveAgents.com, read in full today</strong> | <a href="https://www.einnews.com/pr_news/960553672/effectiveagents-launches-ai-rewards-a-commission-rebate-for-home-buyers-and-sellers-who-use-ai" target="_blank" rel="noopener">https://www.einnews.com/pr_news/960553672/effectiveagents-launches-ai-rewards-a-commission-rebate-for-home-buyers-and-sellers-who-use-ai</a></p>
+<ul>
+<li><strong>What it is.</strong> EffectiveAgents, a site that ranks agents on verified sales records, launched AI Rewards today. It now publishes its agent rankings, and the individual sales behind them, in a format AI assistants can read directly. When a person asks an assistant such as ChatGPT, Claude, Gemini, Grok, or Meta AI for the top agents in a city, ZIP code, or neighborhood, the assistant can query EffectiveAgents and get the top-ranked agents for that area and price range, each with sales totals and up to 100 of the agent&#x27;s most recent sales in the area, with date, address, price, and which side the agent represented. Sale prices are withheld in states where they are not public record. A client who enrolls through the assistant, or through a link the assistant hands them, and then closes with that agent gets a cash rebate at closing, estimated by the company at 0.375 percent to 0.525 percent of the home price, about $1,500 to $2,100 on a $400,000 home. The company says agents cannot pay for a better ranking and the program does not change the order. Label: this is a single-source vendor release. The program page and terms are live at the address in the release, but no independent source has yet confirmed that assistants actually return these results, or that any rebate has been paid.</li>
+<li><strong>What it means for product opportunity.</strong> This is the first item in this record that treats the AI assistant, not the search page, as the front door to choosing an agent, and pays the client to use that door. It also shows what an assistant needs to answer &quot;who is actually good near me&quot; well: recorded sales, in a readable format, with the reasoning visible. That is the bot-first persuasion layer JJ has been tracking, now with a rebate attached. For Jessica&#x27;s thread it is a useful shape to study: the data being opened is agent performance, not listings, so it needs no MLS vendor credentialing at all. Public sales records plus a ranking method get a product into every assistant&#x27;s answer without asking any MLS for permission.</li>
+</ul>
+<h2>3. Phone and splat scans now ship as measured geometry: a true-scale mesh with a floor plan file, and a scan-to-CAD service at a published price (WGAN weekly roundup, Dec 4)</h2>
+<p><strong>Dec 4, 2026, WGAN &quot;What&#x27;s New in Proptech&quot; weekly roundup, read in full today (SOURCES.md weekly layer)</strong> | <a href="https://www.wegetaroundnetwork.com/forum/1000031/what-s-new-in-proptech-december-4-2026" target="_blank" rel="noopener">https://www.wegetaroundnetwork.com/forum/1000031/what-s-new-in-proptech-december-4-2026</a></p>
+<ul>
+<li><strong>What it is.</strong> Two capture products in the same roundup move 3D scans from &quot;nice to look at&quot; to &quot;safe to measure from.&quot; SpAItial released Echo-3 Mesh in its iPhone capture app and developer API: the same phone walkthrough used for its visual splats (a 3D scene you can move through) now also rebuilds as a true-scale textured mesh, with exports in the standard 3D file formats at no extra credit cost, plus a top-down floor plan file and the camera position for every frame. In the app a mesh costs $4.00 per scan minute with a $20 minimum; on the API, $20 plus $0.01 per frame; processing takes 45 minutes to 3 hours, per the company. XGRIDS put its Spatial Modeling API on AWS Marketplace: upload a splat scene or a point cloud and get back editable CAD floor models (walls with thickness, door and window openings with dimensions, room areas, furniture) that open in AutoCAD and import into SketchUp, Revit, and similar tools. Pricing is prepaid credits: a $200 pack of 20,000 credits covers about 600 square meters of floor area, per the marketplace listing. Both sets of figures are the vendors&#x27; own, carried by WGAN&#x27;s roundup.</li>
+<li><strong>What it means for product opportunity.</strong> The sellable unit is changing from the tour to the geometry. A photographer or capture pro can now offer a second paid deliverable, a floor plan or an as-built drawing, from the same single site visit, at a known per-job cost that fits straight into a quote. For JJ&#x27;s own photography work this is the nearest-term item in today&#x27;s briefing: one walkthrough, two products. The builder angle is the wrapper: a quoting and delivery tool that takes a scan, orders the mesh or CAD output, checks it against a tape or laser measure, and hands the agent a labeled package. The accuracy check is the part neither vendor sells, and it is the part a client will pay for.</li>
+</ul>
+<h2>Whitespace</h2>
+<p><strong>The portable agent memory, sold to the agent, not the brokerage.</strong> Ask Buffini&#x27;s Vault (finding 1) is the first named version of an idea this record has circled for weeks: the agent&#x27;s contacts, notes, call history, and coaching context living in one place the agent owns, working with any CRM and any assistant, and leaving with the agent when the brokerage changes. Today that memory is locked inside whichever platform the brokerage picked, Leo Pro, Maestro, BoldTrail, and each switch orphans it. A standalone version, tool-neutral, exportable in one click, with the agent&#x27;s name on the account, has no owner in this record yet. Buffini proved agents will pay a monthly fee that includes it; nobody sells it on its own. Worth a closer look before a second coaching or brokerage brand bundles it and closes the gap.</p>
+<h2>Also noted</h2>
+<ul>
+<li><strong>Real Drive, a Claude connector, listed Dec 4 (directory listing, vendor claim).</strong> It turns a listing into a short video that drives from the home to the schools, commute, parks, and shops a buyer cares about, aimed at agents, teams, and brokerages. Small, but it is another listing product shipping inside an AI assistant&#x27;s directory instead of as a standalone app. <a href="https://yavio.ai/directory/real-drive" target="_blank" rel="noopener">https://yavio.ai/directory/real-drive</a></li>
+<li><strong>UK listing-photo pressure, same WGAN roundup.</strong> The i Paper reports finding 49 Rightmove listings with AI-generated or AI-enhanced photos in a 30-minute search across six UK cities, some unlabeled and some with no real photos at all; Rightmove says AI imagery is allowed only when clearly labeled and paired with real photos. Not a US rule, but it is fresh evidence for the Jan 1 disclosure deadline in the Permission watch below.</li>
+<li><strong>NAR&#x27;s education arm launched a free team-training program (HousingWire roundup, Dec 3).</strong> The Center for Realtor Development&#x27;s REALTEAMS OS, powered by Workman Success Systems, is free for NAR members, part of a wider course overhaul. Filed as a pointer; the brokerage and association as free-training channel is a distribution surface, not a product opening on its own.</li>
+<li><strong>Weekly and monthly layer:</strong> WGAN&#x27;s Dec 4 roundup is finding 3&#x27;s source. CRE Daily&#x27;s Dec 1 Re-Leased item ($120M from FTV Capital for commercial property management AI) was already filed as a pointer on Dec 2 and noted again Dec 4, so it is not repeated here; the pattern stands, the big checks are going to scaled commercial platforms, not agent tools. No new CRETI monthly or NanaStack Weekly Stack surfaced in-window. Product Hunt showed no new US agent-tool launch in-window; the Dec 2 to Dec 4 real-estate listings there were small CRM and investment apps with minimal traction.</li>
+</ul>
+<h2>Permission watch</h2>
+<ul>
+<li><strong>Compass v. the MLSs: the Dec 3 deadline produced filings, not a ruling (Real Estate News, Dec 3; Inman, Dec 4, both read in full today).</strong> On Dec 2 Compass filed motions in New York asking Judge Vyskocil to dismiss the two suits brought against it by nine MLSs, CRMLS with OneKey MLS, and ARMLS with six others (BridgeMLS, Canopy MLS, REcolorado, MLSListings, Hive MLS, and Doorify MLS), or, if not dismissed, to sever each MLS&#x27;s claims and transfer them to that MLS&#x27;s home district. Compass also asked to stay both cases until the judge decides. The MLS side filed its own Dec 2 request: pause the New York cases until the Judicial Panel on Multidistrict Litigation decides whether to centralize all 18 related cases, a panel whose next hearing session is Jan. 28, 2027. New hard numbers came with the filing: in a sworn Dec 2 declaration, Compass says CRMLS has assessed more than $100,000 in fines against its affiliated agents and brokerages since 2023, at least 64 citations, and Compass cited CRMLS&#x27;s own filings acknowledging about 300 Rule 7.9 enforcement cases between Jan. 1 and Oct. 27, 2026, about 75 of them involving Compass listings. Rule 7.9 is the rule that a publicly marketed listing must reach the MLS within one business day. Inman notes what the filing does not establish: how much of the $100,000 was collected, or who ultimately paid. No merits ruling in any of the cases; the rules in force today are unchanged. Sources: <a href="https://www.realestatenews.com/2026/12/03/compass-disputes-efficiency-argument-in-bid-to-sever-mls-cases" target="_blank" rel="noopener">https://www.realestatenews.com/2026/12/03/compass-disputes-efficiency-argument-in-bid-to-sever-mls-cases</a> and <a href="https://www.inman.com/2026/12/04/compass-mls-crmls-legal-litigation-agent-penalties-fines/" target="_blank" rel="noopener">https://www.inman.com/2026/12/04/compass-mls-crmls-legal-litigation-agent-penalties-fines/</a></li>
+<li><strong>Tuccori: still no final approval.</strong> The legal tracker update dated Dec 2, 2026 states final approval of the Tuccori homebuyer settlements was still pending after the Nov 2 hearing; the fund is $120.3M and the briefs the judge asked for are due Dec 14. Do not cite approval. <a href="https://lawfold.com/mls-class-action-lawsuit/" target="_blank" rel="noopener">https://lawfold.com/mls-class-action-lawsuit/</a></li>
+<li><strong>RESO: the clock, not a new rule.</strong> RESO&#x27;s certification page, data updated Dec 5, 2026, puts 65 percent of US MLS subscribers on Data Dictionary 2.0, with the transition to 2.1 running through 2027 and a two-year expiration on certifications. RESO&#x27;s December product updates carry the Data Dictionary v3.0 draft out for review and comment, current votes closing Dec 13, and the RESO AI and MCP webinars on Dec 8 to 9. <a href="https://www.reso.org/certification/" target="_blank" rel="noopener">https://www.reso.org/certification/</a> and <a href="https://www.reso.org/product-updates/" target="_blank" rel="noopener">https://www.reso.org/product-updates/</a></li>
+<li><strong>SFARMLS: no movement found.</strong> No SFARMLS news on vendor credentialing surfaced in-window, and SFARMLS does not appear in any new Data Dictionary 2.1 certification material checked today. Its 2.1 status stays unconfirmed, not answered. The last summarized status on file is Data Dictionary 2.0 and Web API Core 2.0.0 through Bridge (a third-party summary of RESO certificates, Oct 12, 2026), which is a baseline, not a 2.1 answer.</li>
+<li><strong>NAR MLS copyright policy: no adopter surfaced in-window.</strong> The count on file stays at zero confirmed adopters.</li>
+<li><strong>Double deadline Jan 1, 2027 (27 days):</strong> California AB 2025 (rental ads) and Wisconsin Act 69 AI-photo disclosure take effect, and all RESO endorsements expire the same day. The UK Rightmove item in Also noted is the current color on why the photo half of that deadline matters.</li>
+<li><strong>Calendar pointers:</strong> RESO AI and MCP webinars, Dec 8 to 9. Magloire lead-plaintiff deadline, Dec 8. Leo Pro promo price ends Dec 7 (from briefing #50). Data Dictionary votes close Dec 13. Tuccori briefs, Dec 14. Gibson/Umpa class certification arguments, Jan 13, 2027. CRMLS stay hearing, Jan 14, 2027. Multidistrict panel hearing session, Jan. 28, 2027.</li>
+</ul>
+    </article>
+    <footer class="brief-footer">Compiled from Damn JJ&rsquo;s daily briefings. Vendor figures are company claims. &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/2026-12-05.html">Short edition</a> &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/">Archive</a></footer>
+  </div></body></html>

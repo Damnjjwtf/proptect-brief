@@ -1,0 +1,103 @@
+{
+  "date_label": "Dec 5, 2026",
+  "briefings": "Briefing #51",
+  "hook": "A coaching AI now costs $169 a month, while a brokerage helper costs $19.99. The gap is judgment, plus a contact vault the agent owns.",
+  "market_map": "Today has three stories. An AI coach sells portability, a site opens agent sales records to AI assistants, and phone scans now ship as measured files.",
+  "where_we_play": "For Jessica: the gap is a portable memory sold to the agent, not the firm. It would hold contacts, notes, and call history in one place the agent owns. It would work with any lead system and export in one click on exit. Buffini bundles it in coaching, but nobody sells it on its own yet.",
+  "one_line": "The portable agent memory, sold to the agent, not the brokerage.",
+  "days": [
+    {
+      "date": "2026-12-05",
+      "stories": [
+        {
+          "title": "Ask Buffini: a 30-year coaching system becomes an AI coach at $169 a month (Dec 2)",
+          "summary": "Ask Buffini is an AI coach built by Inside Real Estate on Brian Buffini's system. It draws on 30 years of coaching, more than 3 million calls, and 3,250 plus events, the companies say. It costs $169 a month, against $500 to $1,500 for one-to-one coaching. Its Vault lets the agent own contacts and notes and take them if they change firms.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 2, 2026, Buffini and Inside Real Estate launch announcement, read in full today; RISMedia carried the launch, and Curated for Agents covered it Dec 4",
+              "url": "https://www.buffini.com/press/buffini-and-inside-real-estate-make-real-estate-coaching-available-to-every-agent-with-ask-buffini"
+            },
+            {
+              "label": "curatedforagents.com",
+              "url": "https://www.curatedforagents.com/"
+            }
+          ]
+        },
+        {
+          "title": "EffectiveAgents opens its sales records to AI assistants and pays a client rebate (vendor claim, Dec 5)",
+          "summary": "EffectiveAgents ranks agents on verified sales records. Its new AI Rewards opens those records so AI assistants can read them direct. A client who finds an agent that way and closes gets a rebate, the company says. The rebate is 0.375 to 0.525 percent, about $1,500 to $2,100 on a $400,000 home.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 5, 2026, EIN Presswire release from EffectiveAgents.com, read in full today",
+              "url": "https://www.einnews.com/pr_news/960553672/effectiveagents-launches-ai-rewards-a-commission-rebate-for-home-buyers-and-sellers-who-use-ai"
+            }
+          ]
+        },
+        {
+          "title": "Phone scans now ship as measured files: a true-scale mesh and a scan-to-CAD service (Dec 4)",
+          "summary": "Two products in a Dec 4 roundup turn phone scans into files safe to measure from. SpAItial's Echo-3 Mesh builds a true-scale mesh and a floor plan from one walkthrough. In the app it costs $4 per scan minute, with a $20 minimum, the company says. XGRIDS turns scans into floor models you can edit in design software, at $200 for 20,000 credits.",
+          "tags": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "Dec 4, 2026, WGAN \"What's New in Proptech\" weekly roundup, read in full today (SOURCES.md weekly layer)",
+              "url": "https://www.wegetaroundnetwork.com/forum/1000031/what-s-new-in-proptech-december-4-2026"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The portable agent memory, sold to the agent, not the brokerage",
+      "text": "One buildable gap from this edition. A standalone vault would hold an agent's contacts, notes, and call history in one owned place. It would work with any lead system and export cleanly on exit. Buffini proved agents will pay for it inside coaching, but nobody sells it alone yet."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 3",
+      "title": "Compass v. the MLSs: filings, not a ruling, after the Dec 3 deadline",
+      "text": "Compass asked a New York judge to dismiss two suits by nine MLSs, the shared listing databases agents use. It says CRMLS fined its agents more than $100,000 since 2023, with at least 64 citations. No ruling on the merits has landed, and the rules in force today are unchanged."
+    },
+    {
+      "when": "Dec 2",
+      "title": "Tuccori: still no final approval",
+      "text": "Final approval was still pending after the Nov 2 hearing, per a Dec 2 tracker update. The fund is $120.3M. Briefs the judge asked for are due Dec 14, so do not cite approval."
+    },
+    {
+      "when": "Dec 5",
+      "title": "RESO: the clock, not a new rule",
+      "text": "RESO, the group that sets listing-data standards, puts 65 percent of US listing database subscribers on Data Dictionary 2.0. The move to 2.1 runs through 2027, and the v3.0 draft is out for comment. Votes close Dec 13, and AI webinars run Dec 8 to 9."
+    },
+    {
+      "when": "Oct 12",
+      "title": "SFARMLS: no movement found",
+      "text": "SFARMLS is the San Francisco listing database. No news on vendor checks surfaced in this window. Its 2.1 status stays unconfirmed, with 2.0 as the last status on file."
+    },
+    {
+      "when": "Dec 5",
+      "title": "Realtor group copyright policy: no adopter surfaced",
+      "text": "NAR is the national Realtor group. Its copyright policy for the shared listing database agents use still has zero confirmed adopters. The count on file stays at zero."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (27 days)",
+      "text": "California AB 2025, the state's rental-ad disclosure law, takes effect Jan 1. Wisconsin Act 69, its ad rule for AI photos, starts the same day. All RESO endorsements expire that day too."
+    },
+    {
+      "when": "Dec 8",
+      "title": "Calendar pointers",
+      "text": "RESO AI webinars run Dec 8 to 9, covering MCP, a standard plug that lets an AI tool pull data. The Leo Pro promo price ends Dec 7. Votes close Dec 13, Tuccori briefs are due Dec 14, and court dates follow in January 2027."
+    }
+  ]
+}
