@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="data:,">
+    <title>Real-estate briefing: 2026-12-06 (Sunday, #52) | Proptech Scouting Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --bg-soft: #f7f8f7;
+        --ink: #17201a;
+        --ink-2: #55615a;
+        --ink-3: #9aa59e;
+        --line: #e7ebe7;
+        --line-soft: #eef1ee;
+        --accent: #00b140;
+        --accent-dark: #00713a;
+        --accent-faint: #f3faf5;
+      }
+
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      h1, h2, h3, p, ul, ol { margin: 0; }
+      ul, ol { padding: 0; list-style: none; }
+      a { color: var(--accent-dark); }
+
+      .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px 140px; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 88px 0 0; }
+      .byline {
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--ink-2);
+        margin-bottom: 16px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .eyebrow b { color: var(--accent-dark); font-weight: 800; }
+      h1 {
+        margin-top: 28px;
+        font-size: clamp(38px, 6.6vw, 62px);
+        font-weight: 800;
+        letter-spacing: -0.038em;
+        line-height: 1.05;
+        color: var(--ink);
+        text-wrap: balance;
+      }
+      h1 .accent { color: var(--accent); }
+      h1 .keep-together { white-space: nowrap; }
+      .lede {
+        margin-top: 30px;
+        font-size: clamp(16px, 2.4vw, 18px);
+        font-weight: 500;
+        line-height: 1.6;
+        color: var(--ink-2);
+      }
+      .hook {
+        margin-top: 20px;
+        font-size: clamp(17px, 2.6vw, 19px);
+        font-weight: 700;
+        line-height: 1.45;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+        max-width: 52ch;
+      }
+      .hook .accent { color: var(--accent); }
+      .meta-line {
+        margin-top: 22px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .meta-line b { color: var(--ink-2); font-weight: 800; }
+      .full-brief {
+        margin-top: 14px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .full-brief a { color: var(--accent-dark); text-decoration: none; }
+      .full-brief a:hover { text-decoration: underline; }
+
+      /* ---------- Scouting Report ---------- */
+      .scouting { margin-top: 96px; }
+      .section-label {
+        font-size: 11.5px;
+        font-weight: 800;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        margin-bottom: 30px;
+      }
+      .scouting-item {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 20px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .scouting-item:first-of-type { border-top: none; padding-top: 0; }
+      .scouting-item:last-of-type { padding-bottom: 0; }
+      .scouting-label {
+        font-size: 12.5px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink);
+        padding-top: 5px;
+        white-space: nowrap;
+      }
+      .scouting-item p {
+        font-size: 17.5px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+      }
+      .scouting-item p strong { color: var(--ink); font-weight: 700; }
+
+      /* ---------- In one line (TL;DR) ---------- */
+      .oneline {
+        margin-top: 96px;
+        background: var(--accent-faint);
+        border-radius: 14px;
+        padding: 34px 36px;
+      }
+      .oneline .section-label { margin-bottom: 14px; }
+      .oneline p {
+        font-size: clamp(18px, 2.8vw, 21px);
+        line-height: 1.55;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      /* ---------- Jump nav + filters (quiet) ---------- */
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        margin: 88px -24px 0;
+        padding: 16px 24px;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line-soft);
+      }
+      .toolbar-inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+        align-items: baseline;
+      }
+      .toolbar-group { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+      .toolbar-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .jump, .filter-btn {
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        border: none;
+        background: none;
+        padding: 2px 0;
+        cursor: pointer;
+        text-decoration: none;
+        color: var(--ink-3);
+        transition: color 0.15s;
+      }
+      .jump:hover, .filter-btn:hover { color: var(--accent-dark); }
+      .filter-btn[aria-pressed="true"] {
+        color: var(--accent-dark);
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-thickness: 2px;
+        text-decoration-color: var(--accent);
+      }
+
+      /* ---------- Day sections ---------- */
+      .day { margin-top: 112px; scroll-margin-top: 96px; }
+      .day-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .day-head h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .day-head .day-date {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .day-head .today-badge {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+      }
+
+      /* ---------- Stories: headline + one line + source ---------- */
+      .cards { display: grid; }
+      .card {
+        padding: 38px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .card[hidden] { display: none; }
+      .card h3 {
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.3;
+      }
+      .one-line {
+        margin-top: 8px;
+        font-size: 16px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+        max-width: 58ch;
+      }
+      .src-row { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+      .src-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 13.5px;
+        font-weight: 700;
+        text-decoration: none;
+        color: var(--accent-dark);
+      }
+      .src-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .src-link .arrow { font-weight: 400; font-size: 12px; }
+
+      /* ---------- Openings / Permission watch ---------- */
+      .panel { margin-top: 112px; scroll-margin-top: 96px; }
+      .panel h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .panel .panel-sub {
+        margin-top: 10px;
+        font-size: 15.5px;
+        font-weight: 500;
+        color: var(--ink-3);
+      }
+      .openings { margin-top: 16px; display: grid; }
+      .openings li {
+        display: grid;
+        grid-template-columns: 36px 1fr;
+        gap: 14px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .openings .n {
+        font-weight: 800;
+        font-size: 13px;
+        color: var(--accent);
+        padding-top: 3px;
+      }
+      .openings strong { color: var(--ink); font-weight: 700; }
+
+      .watch-list { margin-top: 16px; display: grid; }
+      .watch-list li {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        gap: 18px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .watch-when {
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        padding-top: 4px;
+      }
+      .watch-list strong { color: var(--ink); font-weight: 700; }
+
+      footer {
+        margin-top: 112px;
+        border-top: 1px solid var(--line);
+        padding-top: 26px;
+        font-size: 13.5px;
+        color: var(--ink-3);
+        line-height: 1.7;
+        font-weight: 500;
+      }
+      footer a { color: var(--accent-dark); font-weight: 700; text-decoration: none; }
+      footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+      .empty-note {
+        display: none;
+        font-size: 14.5px;
+        color: var(--ink-3);
+        padding: 28px 0 4px;
+      }
+
+      @media (max-width: 560px) {
+        .wrap { padding: 0 20px 110px; }
+        .hero { padding: 56px 0 0; }
+        .toolbar { margin: 64px -20px 0; padding: 14px 20px; }
+        .scouting, .oneline { margin-top: 72px; }
+        .scouting-item { grid-template-columns: 1fr; gap: 4px; padding: 22px 0; }
+        .scouting-item p { font-size: 16.5px; }
+        .oneline { padding: 28px 24px; }
+        .day, .panel { margin-top: 84px; }
+        .card { padding: 30px 0; }
+        .card h3 { font-size: 19px; }
+        .watch-list li { grid-template-columns: 1fr; gap: 3px; padding: 22px 0; }
+        .openings li { padding: 22px 0; }
+        footer { margin-top: 84px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    
+      .brief-body h2 { margin-top: 40px; font-size: 20px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; }
+      .brief-body h3 { margin-top: 28px; font-size: 17px; font-weight: 800; }
+      .brief-body p { margin-top: 14px; font-size: 16px; line-height: 1.65; color: var(--ink); }
+      .brief-body ul { margin-top: 12px; padding-left: 20px; list-style: disc; }
+      .brief-body li { margin-top: 12px; font-size: 16px; line-height: 1.65; }
+      .brief-body li p { margin-top: 0; }
+      .brief-body a { color: var(--accent-dark); }
+      .brief-body strong { font-weight: 800; }
+      .brief-meta { margin-top: 18px; font-size: 14px; font-weight: 600; color: var(--ink-3); }
+      .back-link { display: inline-block; margin-top: 26px; font-size: 15px; font-weight: 700; color: var(--accent-dark); text-decoration: none; }
+      .back-link:hover { text-decoration: underline; }
+      .brief-footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+    </style>
+  </head>
+  <body><div class="wrap">
+    <header class="hero">
+      <p class="byline">Made by Damn JJ for Jessica Branson.</p>
+      <p class="eyebrow">Full daily brief · Briefing #</p>
+      <h1>Real-estate briefing: 2026-12-06 (Sunday, #52)</h1>
+      <p class="lede">The full daily brief behind today&rsquo;s Scouting Report &mdash; every story, flag, and watch item in full.</p>
+      <a class="back-link" href="https://damn-jjs-proptech-brief.onrender.com">&larr; Back to the Scouting Report</a>
+    </header>
+    <article class="brief-body">
+<p>Three findings. Window: Dec 5 07:30 PT to Dec 6 07:30 PT. It was a Saturday window, and the evidence is thin: no new US agent-tool launch dated Dec 5 to 6 surfaced on any Tier 1 or Tier 2 source. Finding 2 is a Dec 3 announcement that had not been filed yet, so its real date is shown. Finding 1 is a vendor blog, labeled as such. Plain language throughout; any industry term is explained where it first appears.</p>
+<h2>1. The MCP map is now written down in one place: which data servers an AI assistant can actually call, what each costs, and where the MLS gate still sits (vendor blog, updated Dec 6)</h2>
+<p><strong>Dec 6, 2026, Bull Estate blog, &quot;Best MCP servers for real estate,&quot; read in full today; the author says every server was checked on the maker&#x27;s own page, docs, or code repository on Dec 2, and each address was tested with a sign-in-free request</strong> | <a href="https://bullestate.co/blog/best-mcp-servers-for-real-estate/" target="_blank" rel="noopener">https://bullestate.co/blog/best-mcp-servers-for-real-estate/</a></p>
+<ul>
+<li><strong>What it is.</strong> MCP (Model Context Protocol) is the standard way an AI assistant such as Claude or ChatGPT calls an outside service directly, by one web address and one sign-in. This roundup lists the real-estate servers that answer today, with prices. Zillow&#x27;s server needs no sign-in and lists no price. Cotality (the company formerly called CoreLogic) offers 21 tools, including value, flood, fire, wind, and earthquake risk, sold through its sales team. ATTOM offers property details, value estimates, and comparable sales (comps) for a key, price not public. RentCast gives 50 free requests a month, then plans from $74 a month. Realie gives 25 free property calls a month. For live listings, there are two routes that matter here. Flexmls, the listing system many MLSs use, has a server for your own listings and market stats, but only where your MLS has switched it on, and the agent turns it on under Preferences, then AI Settings. Repliers serves live listings from more than 500 MLS boards in the US and Canada, is open source, and offers a free preview on sample data; real listing data needs a licensed agent, and sold data needs MLS agreements. The standards body itself, RESO, publishes its own MCP server for any RESO feed a user already has access to; it runs on the user&#x27;s own computer, and a hosted version is in beta for RESO members. Lofty&#x27;s CRM server is listed at 123 operations across leads, tasks, and transactions. Label: this is a single-source vendor blog, and Bull Estate sells its own media server, which appears on its own list. The endpoints and prices are the author&#x27;s Dec 2 checks, not independently re-verified here, except that RESO&#x27;s own product page, checked yesterday, confirms RESO is building MCP tooling and running AI and MCP webinars on Dec 8 to 9.</li>
+<li><strong>What it means for product opportunity.</strong> For Jessica&#x27;s thread, this is the most usable page in weeks, because it separates what can be built today from what still needs permission. The free and sample layers (Zillow with no sign-in, RentCast and Realie free tiers, Repliers sample data, RESO&#x27;s own server against any feed you already hold) are enough to build and demo a working product with no SFARMLS credential at all. The gate has not moved: live Flexmls data still waits on each MLS switching the server on. That makes the near-term build a connector that works the moment a broker&#x27;s existing access is turned on, not a data product that needs its own license first. Reverse-engineer angle: the Repliers server is open source, so its shape can be studied and reused legally.</li>
+</ul>
+<h2>2. Zillow becomes the data backbone of Inman 2.0, and basic market numbers go free on the trade press homepage in January (announcement Dec 3, catch-up)</h2>
+<p><strong>Dec 3, 2026, PRWeb release from Inman, read via search results today; Inman is a Tier 1 source, the release is the companies&#x27; own announcement, so the partnership terms are a vendor claim until the pages go live</strong> | <a href="https://www.prweb.com/releases/zillow-joins-inman-2-0-as-founding-partner-delivering-zillows-economic-research-and-market-intelligence-to-all-inman-readers-302956966.html" target="_blank" rel="noopener">https://www.prweb.com/releases/zillow-joins-inman-2-0-as-founding-partner-delivering-zillows-economic-research-and-market-intelligence-to-all-inman-readers-302956966.html</a></p>
+<ul>
+<li><strong>What it is.</strong> Inman, the main trade publication agents read, named Zillow a founding partner of Inman 2.0, its plan to become an intelligence platform for residential real estate, and its Official Market Intelligence Partner. Zillow&#x27;s home value index, rent index, and affordability figures will show directly on the Inman homepage when the new homepage launches in January 2027, visible to agents with no extra step. The deal also brings a quarterly outlook report, the Inman Inflection Report, whose first edition was published in November 2026, regular updates from Zillow economists in Inman&#x27;s news section, and a new Inman Agent Council, a curated community of agents and team leaders, launching in January 2027.</li>
+<li><strong>What it means for product opportunity.</strong> Basic market numbers are becoming a free commodity, handed to every agent on the homepage of the publication they already open. A small product cannot sell &quot;here are local values, rents, and affordability&quot; on its own anymore; that layer is now sponsored and free. What it does not give away is the work on top of the numbers: what a specific seller should do, in a specific street, with a specific offer history. That is the same gap Jessica&#x27;s offer-outcome idea sits in. Partner angle: the Agent Council is a new, named distribution surface for reaching working agents in January, worth watching for who gets in and what tools get shown there.</li>
+</ul>
+<h2>3. Pre-marketing is now mainstream at every portal, not just Compass: a year-end synthesis confirms the shape (Real Estate News, Dec 5)</h2>
+<p><strong>Dec 5, 2026, Real Estate News, &quot;The Ten: Listing wars get uglier as pre-marketing raises the stakes,&quot; read in full today</strong> | <a href="https://www.realestatenews.com/2026/12/05/the-ten-listing-wars-get-uglier-as-pre-marketing-raises-the-stakes" target="_blank" rel="noopener">https://www.realestatenews.com/2026/12/05/the-ten-listing-wars-get-uglier-as-pre-marketing-raises-the-stakes</a></p>
+<ul>
+<li><strong>What it is.</strong> This is a year-end synthesis, not a new launch or ruling, and it is filed for the confirmed shape, not as new Dec 5 news. Through 2026, every major portal built its own version of pre-marketing, which means showing a home to a limited audience before it is fully public. Compass and Redfin allied in February, with Redfin showing Compass exclusive listings. Zillow, long the loudest voice for broad access, launched its own program, Preview, a month later and loosened its earlier listing standards (Zillow disputes that wording). eXp announced a coming-soon partnership with Realtor.com and Homes.com, Realtor.com later agreed to show Zillow Preview listings, Redfin launched Early Access, which hides days on market and price-drop history, and in October Zillow&#x27;s New York site StreetEasy added a Preview phase of up to 14 days with the same hidden history. On the MLS side, the Aug 31, 2026 Compass and Northwest MLS settlement, already on file in this record, created a &quot;First Look&quot; status allowing up to 21 days of pre-marketing. The piece counts 18 federal lawsuits still pending over listing control.</li>
+<li><strong>What it means for product opportunity.</strong> The pre-market shelf idea in this record (briefings #28 and #41: one agent-side view of every pre-market source, with cooperation status attached) is no longer a bet on one company&#x27;s strategy. Every portal and several MLSs now run a pre-market lane, each with a different name, a different time limit, and different rules for what buyers can see. That fragmentation is the product problem, and it is getting worse, not better, which is good news for a tool that translates it. It also means a pre-market product now has to work across all of these lanes from day one, not just Compass&#x27;s.</li>
+</ul>
+<h2>Whitespace</h2>
+<p><strong>The pre-market translator.</strong> One plain table, kept current, that an agent can check before they list: for each pre-market lane in their market (Compass phased marketing, Zillow Preview, Redfin Early Access, StreetEasy Preview, Northwest MLS First Look, Realcomp&#x27;s Pre-Market Listing Network, and the rest), how long it lasts, whether days on market and price changes stay hidden, who can see the listing, and what signed form or MLS rule sits behind it. Finding 3 shows every lane exists; no source in this record sells the translation between them, and the state laws in the Permission watch below now attach a signed disclosure form to some of these choices in some states, so the answer changes by state as well as by portal. A translator with a date on it is a small, sellable product that needs no MLS data license at all, only rule tracking. Worth a closer look while the lanes are still multiplying.</p>
+<h2>Also noted</h2>
+<ul>
+<li><strong>Splatware 2.0, in the WGAN Dec 4 roundup already used yesterday (missed item).</strong> Its December release adds click-to-walk navigation and tour authoring for 3D property tours built from splat scans, with five quality levels replacing the old model picker. Small capture-side item, filed so the roundup is fully consumed. <a href="https://www.wegetaroundnetwork.com/forum/1000031/what-s-new-in-proptech-december-4-2026" target="_blank" rel="noopener">https://www.wegetaroundnetwork.com/forum/1000031/what-s-new-in-proptech-december-4-2026</a></li>
+<li><strong>Visionly, a phone-photo video maker, listing updated Dec 6 (vendor listing).</strong> Two photos per room become a roughly 15-second property video, with a shareable link and a downloadable file. One more small entrant in the crowded listing-video lane, with no independent coverage. Label: vendor claim. <a href="https://tools.launchllama.co/products/visionly" target="_blank" rel="noopener">https://tools.launchllama.co/products/visionly</a></li>
+<li><strong>Weekly and monthly layer:</strong> no new CRETI monthly, NanaStack Weekly Stack, or Thesis Driven piece surfaced in-window. Product Hunt showed no new US agent-tool launch in-window; the Dec 2 real-estate listings there (a bilingual CRM and an investment app, one upvote each) are below the signal bar. The Slice insurance expansion (Dec 2 to 3, AI underwriting for commercial property insurance, sold to insurance brokers) is commercial and insurance-side, not a residential agent tool, so it is filed here as a pointer only, from its BusinessWire original, not a syndication mirror.</li>
+</ul>
+<h2>Permission watch</h2>
+<ul>
+<li><strong>Listing control is now a state-law and federal-oversight question, not only an MLS rule fight (recap items from the Dec 5 Real Estate News synthesis, checked today).</strong> Washington, Connecticut, and New York passed laws in 2026 restricting the marketing of private listings; Illinois and Hawaii have proposed similar bills. The New York law was filed in this record on Nov 26 (briefing dated Nov 23 to 25 in topics): it takes effect in late May 2027 and attaches a signed disclosure form to limited marketing. Two federal asks are recap, not new actions: in July, a faction of the House Judiciary Committee asked Compass&#x27;s CEO and MRED&#x27;s CEO for a briefing on their listings partnership, and in October, Senators Cory Booker and Elizabeth Warren wrote to the FTC about private listings among three practices. No new federal action surfaced in-window. The practical point for building: in a growing set of states, a private or pre-market listing is a documented exception with paperwork behind it, which makes its status a data point a product can record.</li>
+<li><strong>Compass v. the MLSs: no ruling in-window.</strong> The Dec 2 motions covered yesterday stand; the multidistrict panel&#x27;s next hearing session is Jan. 28, 2027. The Dec 5 synthesis counts 18 related federal cases pending, which matches the figure already on file.</li>
+<li><strong>Tuccori: still no final approval, and a recycled item to avoid.</strong> The status on file stands: $120.3M fund, final approval pending after the Nov 2 hearing, briefs due Dec 14. A page updated Dec 5, 2026 (TheCentWise) re-presents the May 2026 preliminary approval as if it were a fresh win; preliminary approval is not final approval, and that page must not be cited as an outcome. Do not cite approval.</li>
+<li><strong>RESO: the clock, checked today.</strong> RESO&#x27;s certification page, data updated Dec 6, 2026, still puts 65 percent of US MLS subscribers on Data Dictionary 2.0, with the transition to 2.1 running through 2027 and a two-year expiration on certifications. No new certification for SFARMLS surfaced. Its 2.1 status stays unconfirmed, not answered.</li>
+<li><strong>SFARMLS: no movement found.</strong> No SFARMLS news on vendor credentialing surfaced in-window.</li>
+<li><strong>NAR MLS copyright policy: no adopter surfaced in-window.</strong> The count on file stays at zero confirmed adopters.</li>
+<li><strong>Double deadline Jan 1, 2027 (26 days):</strong> California AB 2025 (rental ads) and Wisconsin Act 69 AI-photo disclosure take effect, and all RESO endorsements expire the same day.</li>
+<li><strong>Calendar pointers:</strong> Leo Pro promo price ends Dec 7 (from briefing #50). RESO AI and MCP webinars, Dec 8 to 9. Magloire lead-plaintiff deadline, Dec 8. Data Dictionary votes close Dec 13. Tuccori briefs, Dec 14. Gibson/Umpa class certification arguments, Jan 13, 2027. CRMLS stay hearing, Jan 14, 2027. Multidistrict panel hearing session, Jan. 28, 2027.</li>
+</ul>
+    </article>
+    <footer class="brief-footer">Compiled from Damn JJ&rsquo;s daily briefings. Vendor figures are company claims. &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/2026-12-06.html">Short edition</a> &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/">Archive</a></footer>
+  </div></body></html>

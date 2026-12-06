@@ -1,0 +1,104 @@
+{
+  "date_label": "Dec 6, 2026",
+  "briefings": "Briefing #52",
+  "hook": "A new map shows which AI data plugs work today and which still need permission. Free tools are enough to build a demo with no San Francisco listing access yet.",
+  "market_map": "Today has three stories. A vendor blog maps AI data plugs and prices, Zillow's free numbers join Inman's homepage, and every portal now runs pre-marketing.",
+  "where_we_play": "For Jessica: the gap is a pre-market translator agents can check before they list. One table would show each lane's time limit, who can see it, and what stays hidden. It would also show the signed form each state requires. No listing database license is needed, only careful rule tracking.",
+  "one_line": "The pre-market translator.",
+  "days": [
+    {
+      "date": "2026-12-06",
+      "stories": [
+        {
+          "title": "The MCP map: which AI data servers work today, what they cost, and where the gate sits (vendor blog, Dec 6)",
+          "summary": "MCP is a standard plug that lets an AI tool pull data from outside services. A Bull Estate blog, updated Dec 6, lists servers its author checked on Dec 2. Zillow needs no sign-in, RentCast gives 50 free calls a month then plans from $74, and Realie gives 25 free. Cotality offers 21 tools, and live listings still need a licensed agent or a switch-on by the shared listing database agents use.",
+          "tags": [
+            "pipes",
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 6, 2026, Bull Estate blog, \"Best MCP servers for real estate,\" read in full today; the author says every server was checked on the maker's own page, docs, or code repository on Dec 2, and each address was tested with a sign-in-free request",
+              "url": "https://bullestate.co/blog/best-mcp-servers-for-real-estate/"
+            }
+          ]
+        },
+        {
+          "title": "Zillow becomes Inman 2.0's data backbone, and basic market numbers go free in January (Dec 3)",
+          "summary": "Inman named Zillow a founding partner of Inman 2.0 on Dec 3. Zillow's home value, rent, and affordability figures will sit on Inman's homepage in January 2027. Agents will see them with no extra step. A new Agent Council for agents and team leaders also launches in January 2027.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 3, 2026, PRWeb release from Inman, read via search results today; Inman is a Tier 1 source, the release is the companies' own announcement, so the partnership terms are a vendor claim until the pages go live",
+              "url": "https://www.prweb.com/releases/zillow-joins-inman-2-0-as-founding-partner-delivering-zillows-economic-research-and-market-intelligence-to-all-inman-readers-302956966.html"
+            }
+          ]
+        },
+        {
+          "title": "Pre-marketing is now mainstream at every portal, not just Compass (Dec 5)",
+          "summary": "A Dec 5 year-end review in Real Estate News confirms the shape. Compass, Zillow, Redfin, and eXp each run their own pre-marketing lane now. Each lane has a different name, time limit, and set of hidden details. The review counts 18 federal lawsuits still pending over listing control.",
+          "tags": [
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "Dec 5, 2026, Real Estate News, \"The Ten: Listing wars get uglier as pre-marketing raises the stakes,\" read in full today",
+              "url": "https://www.realestatenews.com/2026/12/05/the-ten-listing-wars-get-uglier-as-pre-marketing-raises-the-stakes"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The pre-market translator",
+      "text": "One buildable gap from this edition. One plain table would show each pre-marketing lane before an agent lists. It would list the time limit, who can see the home, and what stays hidden. It would also note the signed form or rule behind each lane, by state and by portal."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 5",
+      "title": "Listing control is now a state-law question, not only a listing database rule fight",
+      "text": "Washington, Connecticut, and New York passed laws in 2026 that limit private listing marketing. Illinois and Hawaii have proposed similar bills. New York's law starts in late May 2027 and adds a signed disclosure form."
+    },
+    {
+      "when": "Dec 2",
+      "title": "Compass v. the listing databases: no ruling in this window",
+      "text": "The Dec 2 motions covered yesterday still stand. The panel's next hearing session is Jan 28, 2027. A Dec 5 review counts 18 related federal cases pending."
+    },
+    {
+      "when": "Nov 2",
+      "title": "Tuccori: still no final approval, and a recycled item to avoid",
+      "text": "The fund is $120.3M, with final approval still pending after the Nov 2 hearing. Briefs are due Dec 14. A Dec 5 page re-presents May 2026 early approval as a fresh win, so do not cite it as an outcome."
+    },
+    {
+      "when": "Dec 6",
+      "title": "RESO: the clock, checked today",
+      "text": "RESO, the group that sets listing-data standards, puts 65 percent of US users on Data Dictionary 2.0. The move to 2.1 runs through 2027. No new check for the San Francisco listing database surfaced."
+    },
+    {
+      "when": "Dec 6",
+      "title": "SFARMLS: no movement found",
+      "text": "SFARMLS is the San Francisco listing database. No news on vendor checks surfaced in this window."
+    },
+    {
+      "when": "Dec 6",
+      "title": "Realtor group copyright policy: no adopter surfaced",
+      "text": "The national Realtor group's copyright policy still has zero confirmed adopters. The count on file stays at zero."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (26 days)",
+      "text": "California AB 2025, the state's rental-ad disclosure law, takes effect Jan 1. Wisconsin Act 69, its ad rule for AI photos, starts the same day. All RESO endorsements expire that day too."
+    },
+    {
+      "when": "Dec 7",
+      "title": "Calendar pointers",
+      "text": "Leo Pro promo price ends Dec 7, and RESO AI and MCP webinars run Dec 8 to 9. Magloire's deadline is Dec 8, votes close Dec 13, and Tuccori briefs are due Dec 14. Court dates follow in January 2027, with hearings on Jan 13, Jan 14, and Jan 28."
+    }
+  ]
+}
