@@ -1,0 +1,128 @@
+{
+  "date_label": "Dec 8, 2026",
+  "briefings": "Briefing #54",
+  "hook": "RESO, the group that sets listing-data standards, wrote down how AI can use listing data safely. Zillow also lost parts of agents' sales records after shutting off 300,000 accounts.",
+  "market_map": "Today has four stories. RESO sets four steps for AI-ready data, Zillow accounts lose sales, HouseCanary plans Google tools, and Rentec adds an AI helper with a money fence.",
+  "where_we_play": "For Jessica: build an agent-owned profile vault. It would save dated copies of an agent's sales, reviews, photos, and listings on Zillow and other portals. In normal times, her own tools would read from that copy. After a loss like this weekend, it would list exactly what is missing, with proof.",
+  "one_line": "The agent-owned profile vault.",
+  "days": [
+    {
+      "date": "2026-12-08",
+      "stories": [
+        {
+          "title": "RESO lays out four steps for AI-ready listing data, and its Assistant opens today (Dec 7)",
+          "summary": "RESO, the group that sets listing-data standards, laid out four steps on Dec 7. They cover MCP, a plug that lets an AI tool pull data, plus usage rules, agent IDs, and school IDs. Its chief tech officer Joshua Darnell wrote the post. A new RESO Assistant also opens to members today, Dec 8.",
+          "tags": [
+            "pipes",
+            "ai",
+            "agent",
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "Dec 7, 2026, 09:35 PT, RESO blog post by CTO Joshua Darnell, read in full today",
+              "url": "https://www.reso.org/blog/desk-cto-foundations-ai-re-data/"
+            }
+          ]
+        },
+        {
+          "title": "Zillow disabled 300,000 accounts, and agents found sales histories missing (Inman, Dec 7)",
+          "summary": "Zillow shut off 300,000 accounts after unusual activity, then let people log back in. Many agents then found past sales gone. One Arizona broker lost 671 of her sales and kept only five, while her 309 reviews stayed. Zillow said no personal data was taken and it expects a fix soon.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 7, 2026, Inman, read in full today; story updated 7:56 pm ET on Dec 7",
+              "url": "https://www.inman.com/2026/12/07/zillow-missing-sales-histories-login-problems/"
+            }
+          ]
+        },
+        {
+          "title": "HouseCanary is out of bankruptcy and will launch Google tools for agents on Jan 15 (Inman, Dec 7)",
+          "summary": "HouseCanary is out of Chapter 11 bankruptcy after about 10 weeks. On Jan 15 it will launch tools to run Google profiles and local ads for agents. Its chief executive said Google takes listings only from a listing database. He said some databases are slow to sign up, so paperwork is made case by case.",
+          "tags": [
+            "pipes",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 7, 2026, Inman, two articles, both read in full today",
+              "url": "https://www.inman.com/2026/12/07/housecanary-google-chris-rediger-chapter-11/"
+            },
+            {
+              "label": "inman.com",
+              "url": "https://www.inman.com/2026/12/07/housecanary-ceo-chris-rediger-google-agent-listings/"
+            }
+          ]
+        },
+        {
+          "title": "Rentec Direct adds an AI employee with a hard fence around money and leases (Dec 8, vendor claim)",
+          "summary": "Rentec Direct said its platform now links to Weblo, an AI helper for property managers. This is a vendor claim from its own Dec 8 release. Weblo answers calls, texts, and emails all day, and turns repair requests into work orders. It cannot touch leases, charges, or payments, and it hands talks to a person on request.",
+          "tags": [
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "Dec 8, 2026, 06:00 PT, PR Newswire release from Rentec Direct, read in full today",
+              "url": "https://www.prnewswire.com/news-releases/rentec-direct-integrates-with-weblo-for-247-ai-powered-property-management-support-302960048.html"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The agent-owned profile vault",
+      "text": "One buildable gap from this edition. Build a vault that saves dated copies of an agent's sales, reviews, and listings on each portal. In normal times, her marketing and AI tools would read from that copy. After a portal loss, it would prove what was there and list what to claim back."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 8",
+      "title": "RESO proposals are now the live front",
+      "text": "RESO, the group that sets listing-data standards, has four proposals open for comment. They cover an AI plug, usage rules, agent IDs, and school records. None is a rule yet, and Data Dictionary votes close Dec 13."
+    },
+    {
+      "when": "Dec 8",
+      "title": "HouseCanary's Google channel confirms the license-box problem",
+      "text": "Google takes listings only from an MLS, the shared listing database agents use. The deal fits neither IDX, the feed that puts other brokers' listings on your site, nor the other standard license type. So each database invents its own paperwork, and signups run slow."
+    },
+    {
+      "when": "Dec 2",
+      "title": "Compass v. the MLSs: no ruling in this window",
+      "text": "The Dec 2 motions still stand. Compass asked to dismiss or split the nine suits, and the other side asked to pause. The panel's next hearing session is Jan 28, 2027."
+    },
+    {
+      "when": "Dec 8",
+      "title": "Magloire lead-plaintiff deadline is today, Dec 8",
+      "text": "Motions to serve as lead plaintiff in the Compass case are due today, Dec 8. The case was filed Oct 7 against Compass. No appointment or ruling had surfaced this morning."
+    },
+    {
+      "when": "Nov 2",
+      "title": "Tuccori: still no final approval",
+      "text": "The fund is $120.3M, with final approval still pending after the Nov 2 hearing. Briefs are due Dec 14, in 6 days. Do not cite approval."
+    },
+    {
+      "when": "Dec 8",
+      "title": "SFARMLS: no movement found",
+      "text": "SFARMLS is the San Francisco listing database. No news on vendor checks surfaced in this window. It was not in RESO's December lists, so its Data Dictionary 2.1 status stays unconfirmed."
+    },
+    {
+      "when": "Dec 8",
+      "title": "Realtor group copyright policy: no adopter surfaced",
+      "text": "The national Realtor group's listing copyright policy still has zero confirmed adopters. The count on file stays at zero."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (24 days)",
+      "text": "California AB 2025, the rental-ad disclosure law, takes effect Jan 1. Wisconsin Act 69, its ad rule for AI photos, starts the same day. All RESO endorsements expire that day too."
+    },
+    {
+      "when": "Dec 8",
+      "title": "Calendar pointers",
+      "text": "RESO webinars run Dec 8 to 9, and Data Dictionary votes close Dec 13. Tuccori briefs are due Dec 14, and HouseCanary tools launch Jan 15, 2027. Other January dates are Jan 7, Jan 13, Jan 14, and Jan 28."
+    }
+  ]
+}
