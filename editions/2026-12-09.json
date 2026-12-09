@@ -1,0 +1,134 @@
+{
+  "date_label": "Dec 9, 2026",
+  "briefings": "Briefing #55",
+  "hook": "OpenAI just put a real estate agent inside ChatGPT. The bundle has no listing data of its own, and that gap is today's opening.",
+  "market_map": "Today has four stories. OpenAI launches a ChatGPT agent, NextHome adds verified reviews, four listing systems make moves, and Agent Buddi helps during showings.",
+  "where_we_play": "For Jessica: build a governed connector for the ChatGPT shelf. It would sit between an MLS, the shared listing database agents use, and AI tools like ChatGPT. It would check each listing's rights before the AI uses it and keep a record. It can be shown now on test data from RESO, the group that sets listing-data standards, with no MLS license.",
+  "one_line": "The governed listing-data connector for the ChatGPT shelf.",
+  "days": [
+    {
+      "date": "2026-12-09",
+      "stories": [
+        {
+          "title": "OpenAI launches ChatGPT for Real Estate with its own agent plug-in (Dec 8)",
+          "summary": "OpenAI launched ChatGPT for Real Estate on Dec 8. Its own Real Estate Agent plug-in has eight skills, from listing drafts to virtual staging. It bundles tools agents may already pay for, like Follow Up Boss and DocuSign. It has no listing feed of its own and works from what the agent gives it.",
+          "tags": [
+            "pipes",
+            "ai",
+            "agent",
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "Dec 8, 2026, OpenAI release notes and plugin page, as reported in full by AI Oriens (Dec 9 Japan time) and corroborated by RuntimeWire, Datafloq and OpenAI's own launch video; Instagram walkthroughs by working agents show it installed and running",
+              "url": "https://ai-oriens.com/en/news/chatgpt-for-real-estate/"
+            },
+            {
+              "label": "runtimewire.com",
+              "url": "https://runtimewire.com/article/openai-launches-chatgpt-for-real-estate-with-partner-tools-for-staging-and"
+            },
+            {
+              "label": "youtube.com",
+              "url": "https://www.youtube.com/watch?v=Tn1YRvsZ8bQ"
+            }
+          ]
+        },
+        {
+          "title": "NextHome makes verified reviews a standard benefit (Inman, Dec 8)",
+          "summary": "NextHome said on Dec 8 that verified client reviews are now a standard benefit at no extra cost. The system is from Renowned, the firm behind RateMyAgent. Renowned says, as a vendor claim, agents with fresh reviews get 44 percent more AI reads. It checked 69 million AI requests for 31,012 agents.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 8, 2026, Inman, read in full today; the underlying figures are Renowned's own analysis and are labeled a vendor claim where they appear",
+              "url": "https://www.inman.com/2026/12/08/nexthome-agent-reviews-renowned/"
+            }
+          ]
+        },
+        {
+          "title": "Four MLS moves in one day: Colorado, Las Vegas, San Diego, and New York (Dec 8)",
+          "summary": "Four MLS, the shared listing database agents use, moves landed on Dec 8. REcolorado may buy elevateMLS, which would move about 5,500 subscribers. Las Vegas, with about 15,000 members, picked Perchwell as its next platform. San Diego and Global MLS in New York added new tools for members at no extra cost.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 8, 2026, Real Estate News MLS roundup, read in full today",
+              "url": "https://www.realestatenews.com/2026/12/08/recolorado-exploring-acquisition-of-elevatemls"
+            }
+          ]
+        },
+        {
+          "title": "Agent Buddi puts cited area answers on the agent's screen during showings (Dec 9, vendor claim)",
+          "summary": "Agent Buddi said on Dec 9 that it now puts cited area answers on the agent's phone during a showing. This is a vendor claim from its release with Local Logic. The tool listens only with consent and shows answers to the agent alone. When data has no answer, it says so and saves the question.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Dec 9, 2026, morning, Newswire release from Agent Buddi, read in full today",
+              "url": "https://www.newswire.com/newsroom/en/real-estate/agent-buddi-and-local-logic-bring-neighborhood-answers-into-the-live-home-showing-1550828"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The governed listing-data connector for the ChatGPT shelf",
+      "text": "One buildable gap from this edition. Build a connector that checks a listing's rights before ChatGPT or Claude uses it. It would answer only what the license allows and keep an audit record. It can be demoed now on RESO test data, with no MLS license needed."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 9",
+      "title": "The gate did not move for the ChatGPT launch",
+      "text": "The plug-in uses the agent's own accounts and material, under the rules those accounts already carry. Admins choose which apps are on. No MLS license, data feed, or rule change is part of the launch."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Staging tool is live 23 days before Jan 1 photo rules",
+      "text": "The staging skill is live 23 days before Jan 1, 2027. That day, California AB 2025, the rental-ad disclosure law, takes effect. Wisconsin Act 69, its ad rule, starts the same day."
+    },
+    {
+      "when": "Dec 9",
+      "title": "RESO hands-on workshop runs today, Dec 9",
+      "text": "Day 2 of RESO's webinars runs today, Dec 9, from 11:00 AM to 12:30 PM PT. It is a hands-on session on MCP, a plug that lets an AI tool pull data. The proposal stays open for comment, and Data Dictionary votes close Dec 13."
+    },
+    {
+      "when": "Dec 2",
+      "title": "Compass v. the MLSs: no ruling in this window",
+      "text": "The Dec 2 motions still stand. Compass asked to dismiss or split the nine suits, and the other side asked to pause. The panel's next hearing session is Jan 28, 2027."
+    },
+    {
+      "when": "Nov 2",
+      "title": "Tuccori: still no final approval",
+      "text": "The fund is $120.3M, with final approval still pending after the Nov 2 hearing. Briefs are due Dec 14, in 5 days. Do not cite approval."
+    },
+    {
+      "when": "Dec 9",
+      "title": "SFARMLS: no movement found",
+      "text": "SFARMLS is the San Francisco listing database. No news on vendor checks surfaced in this window. It was not in RESO's December lists, so its Data Dictionary 2.1 status stays unconfirmed."
+    },
+    {
+      "when": "Dec 9",
+      "title": "Realtor group copyright policy: no adopter surfaced",
+      "text": "The national Realtor group's listing copyright policy still has zero confirmed adopters. The count on file stays at zero."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (23 days)",
+      "text": "California AB 2025, the rental-ad disclosure law, takes effect Jan 1. Wisconsin Act 69, its ad rule for AI photos, starts the same day. All RESO endorsements expire that day too."
+    },
+    {
+      "when": "Dec 9",
+      "title": "Calendar pointers",
+      "text": "RESO workshop is today, Dec 9, and Data Dictionary votes close Dec 13. Tuccori briefs are due Dec 14, and the PPAR sale meeting is Dec 15. January dates are Jan 7, Jan 13, Jan 14, Jan 15, and Jan 28, 2027."
+    }
+  ]
+}

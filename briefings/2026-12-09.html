@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="data:,">
+    <title>Real-estate briefing: 2026-12-09 (Wednesday, #55) | Proptech Scouting Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --bg-soft: #f7f8f7;
+        --ink: #17201a;
+        --ink-2: #55615a;
+        --ink-3: #9aa59e;
+        --line: #e7ebe7;
+        --line-soft: #eef1ee;
+        --accent: #00b140;
+        --accent-dark: #00713a;
+        --accent-faint: #f3faf5;
+      }
+
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      h1, h2, h3, p, ul, ol { margin: 0; }
+      ul, ol { padding: 0; list-style: none; }
+      a { color: var(--accent-dark); }
+
+      .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px 140px; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 88px 0 0; }
+      .byline {
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--ink-2);
+        margin-bottom: 16px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .eyebrow b { color: var(--accent-dark); font-weight: 800; }
+      h1 {
+        margin-top: 28px;
+        font-size: clamp(38px, 6.6vw, 62px);
+        font-weight: 800;
+        letter-spacing: -0.038em;
+        line-height: 1.05;
+        color: var(--ink);
+        text-wrap: balance;
+      }
+      h1 .accent { color: var(--accent); }
+      h1 .keep-together { white-space: nowrap; }
+      .lede {
+        margin-top: 30px;
+        font-size: clamp(16px, 2.4vw, 18px);
+        font-weight: 500;
+        line-height: 1.6;
+        color: var(--ink-2);
+      }
+      .hook {
+        margin-top: 20px;
+        font-size: clamp(17px, 2.6vw, 19px);
+        font-weight: 700;
+        line-height: 1.45;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+        max-width: 52ch;
+      }
+      .hook .accent { color: var(--accent); }
+      .meta-line {
+        margin-top: 22px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .meta-line b { color: var(--ink-2); font-weight: 800; }
+      .full-brief {
+        margin-top: 14px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .full-brief a { color: var(--accent-dark); text-decoration: none; }
+      .full-brief a:hover { text-decoration: underline; }
+
+      /* ---------- Scouting Report ---------- */
+      .scouting { margin-top: 96px; }
+      .section-label {
+        font-size: 11.5px;
+        font-weight: 800;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        margin-bottom: 30px;
+      }
+      .scouting-item {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 20px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .scouting-item:first-of-type { border-top: none; padding-top: 0; }
+      .scouting-item:last-of-type { padding-bottom: 0; }
+      .scouting-label {
+        font-size: 12.5px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink);
+        padding-top: 5px;
+        white-space: nowrap;
+      }
+      .scouting-item p {
+        font-size: 17.5px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+      }
+      .scouting-item p strong { color: var(--ink); font-weight: 700; }
+
+      /* ---------- In one line (TL;DR) ---------- */
+      .oneline {
+        margin-top: 96px;
+        background: var(--accent-faint);
+        border-radius: 14px;
+        padding: 34px 36px;
+      }
+      .oneline .section-label { margin-bottom: 14px; }
+      .oneline p {
+        font-size: clamp(18px, 2.8vw, 21px);
+        line-height: 1.55;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      /* ---------- Jump nav + filters (quiet) ---------- */
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        margin: 88px -24px 0;
+        padding: 16px 24px;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line-soft);
+      }
+      .toolbar-inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+        align-items: baseline;
+      }
+      .toolbar-group { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+      .toolbar-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .jump, .filter-btn {
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        border: none;
+        background: none;
+        padding: 2px 0;
+        cursor: pointer;
+        text-decoration: none;
+        color: var(--ink-3);
+        transition: color 0.15s;
+      }
+      .jump:hover, .filter-btn:hover { color: var(--accent-dark); }
+      .filter-btn[aria-pressed="true"] {
+        color: var(--accent-dark);
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-thickness: 2px;
+        text-decoration-color: var(--accent);
+      }
+
+      /* ---------- Day sections ---------- */
+      .day { margin-top: 112px; scroll-margin-top: 96px; }
+      .day-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .day-head h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .day-head .day-date {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .day-head .today-badge {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+      }
+
+      /* ---------- Stories: headline + one line + source ---------- */
+      .cards { display: grid; }
+      .card {
+        padding: 38px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .card[hidden] { display: none; }
+      .card h3 {
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.3;
+      }
+      .one-line {
+        margin-top: 8px;
+        font-size: 16px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+        max-width: 58ch;
+      }
+      .src-row { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+      .src-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 13.5px;
+        font-weight: 700;
+        text-decoration: none;
+        color: var(--accent-dark);
+      }
+      .src-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .src-link .arrow { font-weight: 400; font-size: 12px; }
+
+      /* ---------- Openings / Permission watch ---------- */
+      .panel { margin-top: 112px; scroll-margin-top: 96px; }
+      .panel h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .panel .panel-sub {
+        margin-top: 10px;
+        font-size: 15.5px;
+        font-weight: 500;
+        color: var(--ink-3);
+      }
+      .openings { margin-top: 16px; display: grid; }
+      .openings li {
+        display: grid;
+        grid-template-columns: 36px 1fr;
+        gap: 14px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .openings .n {
+        font-weight: 800;
+        font-size: 13px;
+        color: var(--accent);
+        padding-top: 3px;
+      }
+      .openings strong { color: var(--ink); font-weight: 700; }
+
+      .watch-list { margin-top: 16px; display: grid; }
+      .watch-list li {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        gap: 18px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .watch-when {
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        padding-top: 4px;
+      }
+      .watch-list strong { color: var(--ink); font-weight: 700; }
+
+      footer {
+        margin-top: 112px;
+        border-top: 1px solid var(--line);
+        padding-top: 26px;
+        font-size: 13.5px;
+        color: var(--ink-3);
+        line-height: 1.7;
+        font-weight: 500;
+      }
+      footer a { color: var(--accent-dark); font-weight: 700; text-decoration: none; }
+      footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+      .empty-note {
+        display: none;
+        font-size: 14.5px;
+        color: var(--ink-3);
+        padding: 28px 0 4px;
+      }
+
+      @media (max-width: 560px) {
+        .wrap { padding: 0 20px 110px; }
+        .hero { padding: 56px 0 0; }
+        .toolbar { margin: 64px -20px 0; padding: 14px 20px; }
+        .scouting, .oneline { margin-top: 72px; }
+        .scouting-item { grid-template-columns: 1fr; gap: 4px; padding: 22px 0; }
+        .scouting-item p { font-size: 16.5px; }
+        .oneline { padding: 28px 24px; }
+        .day, .panel { margin-top: 84px; }
+        .card { padding: 30px 0; }
+        .card h3 { font-size: 19px; }
+        .watch-list li { grid-template-columns: 1fr; gap: 3px; padding: 22px 0; }
+        .openings li { padding: 22px 0; }
+        footer { margin-top: 84px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    
+      .brief-body h2 { margin-top: 40px; font-size: 20px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; }
+      .brief-body h3 { margin-top: 28px; font-size: 17px; font-weight: 800; }
+      .brief-body p { margin-top: 14px; font-size: 16px; line-height: 1.65; color: var(--ink); }
+      .brief-body ul { margin-top: 12px; padding-left: 20px; list-style: disc; }
+      .brief-body li { margin-top: 12px; font-size: 16px; line-height: 1.65; }
+      .brief-body li p { margin-top: 0; }
+      .brief-body a { color: var(--accent-dark); }
+      .brief-body strong { font-weight: 800; }
+      .brief-meta { margin-top: 18px; font-size: 14px; font-weight: 600; color: var(--ink-3); }
+      .back-link { display: inline-block; margin-top: 26px; font-size: 15px; font-weight: 700; color: var(--accent-dark); text-decoration: none; }
+      .back-link:hover { text-decoration: underline; }
+      .brief-footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+    </style>
+  </head>
+  <body><div class="wrap">
+    <header class="hero">
+      <p class="byline">Made by Damn JJ for Jessica Branson.</p>
+      <p class="eyebrow">Full daily brief · Briefing #</p>
+      <h1>Real-estate briefing: 2026-12-09 (Wednesday, #55)</h1>
+      <p class="lede">The full daily brief behind today&rsquo;s Scouting Report &mdash; every story, flag, and watch item in full.</p>
+      <a class="back-link" href="https://damn-jjs-proptech-brief.onrender.com">&larr; Back to the Scouting Report</a>
+    </header>
+    <article class="brief-body">
+<p>Four findings. Window: Dec 8 07:30 PT to Dec 9 07:30 PT. Findings 1 to 3 are dated Dec 8. Finding 4 is dated this morning, Dec 9, before the window closed. Plain language throughout; any industry term is explained where it first appears. Two recirculated stories that look new are flagged as stale in Also noted, with their real dates.</p>
+<h2>1. OpenAI launches ChatGPT for Real Estate: its own Real Estate Agent plugin, with the agent&#x27;s existing tools bundled in (Dec 8)</h2>
+<p><strong>Dec 8, 2026, OpenAI release notes and plugin page, as reported in full by AI Oriens (Dec 9 Japan time) and corroborated by RuntimeWire, Datafloq and OpenAI&#x27;s own launch video; Instagram walkthroughs by working agents show it installed and running</strong> | <a href="https://ai-oriens.com/en/news/chatgpt-for-real-estate/" target="_blank" rel="noopener">https://ai-oriens.com/en/news/chatgpt-for-real-estate/</a> and <a href="https://runtimewire.com/article/openai-launches-chatgpt-for-real-estate-with-partner-tools-for-staging-and" target="_blank" rel="noopener">https://runtimewire.com/article/openai-launches-chatgpt-for-real-estate-with-partner-tools-for-staging-and</a> and <a href="https://www.youtube.com/watch?v=Tn1YRvsZ8bQ" target="_blank" rel="noopener">https://www.youtube.com/watch?v=Tn1YRvsZ8bQ</a></p>
+<ul>
+<li><strong>What it is.</strong> OpenAI has shipped a vertical version of ChatGPT for residential agents. The centerpiece is a plugin (an add-on that connects ChatGPT to outside services) called Real Estate Agent, built by OpenAI itself. It carries eight packaged procedures, called skills: build a client site, create marketing materials, draft a listing, follow up with leads and manage the customer system, get started, property and market brief, track deal deadlines, and virtually stage a room. In plain terms it builds a private website around each buyer&#x27;s wish list, turns seller notes and photos into listing copy, flyers and social posts, stages empty rooms, compares homes and market trends, drafts lead follow-ups from the agent&#x27;s own client notes, and tracks paperwork and deadlines. Bundled with it are partner tools the agent may already pay for: Follow Up Boss, Cloze, BoldTrail and Lofty (client systems), DocuSign and BoldTrail BackOffice (contracts and closing checklists), Pedra and QuickStage (staging and video), plus 15 more; OpenAI&#x27;s industry page also lists Zillow, Canva, Dropbox, Box, Calendly and Adobe, without saying which are new. It is live on web and desktop for ChatGPT Plus, Pro, and Business Standard and Premium plans. OpenAI has not disclosed separate pricing or regional availability. On data handling, OpenAI&#x27;s page says a business&#x27;s data is not used to train its models by default, workspace administrators choose which apps are enabled, each user connects their own accounts, and ChatGPT respects the permissions those accounts already carry. OpenAI also tells agents to review anything it drafts with their own judgment and their brokerage&#x27;s requirements. One thing the bundle does not contain: a listing-data feed of its own. The plugin works from what the agent and their connected tools give it (client notes, photos, documents, the client system), not from an MLS (multiple listing service, the shared listing database) license.</li>
+<li><strong>What it means for product opportunity.</strong> This is the platform absorbing the prompt-wrapper layer. A standalone tool whose whole value is organizing prompts for listing copy, staging or a buyer website now competes with a version included in a subscription the agent already has; the analysis making that point most bluntly (Abundance Economics, Dec 9) is an outside read, not a verified result, but the shape is visible in the launch itself. What the launch does not absorb is data and permission. The partner shelf is now the distribution channel: being one of the bundled tools is the new placement, the way being in the plugin directory was in Topic 1&#x27;s window. And the shelf has a visible hole in it, which is the whitespace below. For Jessica&#x27;s thread, the launch changes nothing about the gate and everything about the destination: if agents do their drafting inside ChatGPT, then whoever supplies governed listing data to that shelf holds the position the portals used to hold.</li>
+</ul>
+<h2>2. NextHome makes verified reviews a standard benefit, and the seller of the system puts numbers on how often AI assistants actually read agent profiles (Inman, Dec 8)</h2>
+<p><strong>Dec 8, 2026, Inman, read in full today; the underlying figures are Renowned&#x27;s own analysis and are labeled a vendor claim where they appear</strong> | <a href="https://www.inman.com/2026/12/08/nexthome-agent-reviews-renowned/" target="_blank" rel="noopener">https://www.inman.com/2026/12/08/nexthome-agent-reviews-renowned/</a></p>
+<ul>
+<li><strong>What it is.</strong> NextHome, a national franchise brokerage based in Pleasanton, California, announced Dec 8 that automated, verified client reviews are now a standard member benefit, at no extra cost to its agents, through a partnership with Renowned, the company behind the RateMyAgent review platform. When an agent reports a closing, the system asks the client for a review, checks it against the transaction, and lets the agent share it across 12 platforms, including Google, Zillow, Realtor.com and Yelp. Reviews collected under NextHome&#x27;s old platform transfer over. The stated reason is visibility: buyers and sellers now ask search engines and AI assistants who to hire, and Renowned sells the structured, verified profile those systems read. Its numbers (vendor claim, from its own server logs): it analyzed 69 million AI bot requests covering 31,012 agents in May and June 2026; agents with one to five reviews averaged 2.2 AI fetches (times an AI system pulled their profile while answering a live question), agents with more than 500 reviews averaged 13.5, and agents with a review posted in the previous 30 days averaged 44 percent more AI reads than agents without one. Renowned&#x27;s own marketing director adds the honest caveat, in the same article: an AI system pulling a profile does not necessarily mean the agent gets named or recommended in the answer.</li>
+<li><strong>What it means for product opportunity.</strong> AI visibility for agents is now a measured thing that a national brokerage buys for its whole network, which makes it a budget line, not a curiosity. It also extends yesterday&#x27;s whitespace from the other side. The agent-owned profile vault (briefing #54) was framed as a recovery tool for when a portal loses an agent&#x27;s record; this story gives the same vault a daily job, feeding the profiles that AI assistants read, with fresh verified reviews as the highest-value content in it. The unbuilt piece is independent checking: every number above comes from the company selling the system, and no one in this record sells an agent an audit of what ChatGPT, Claude and Google actually say about them, tested with real buyer questions. That audit needs no MLS license and no portal&#x27;s permission.</li>
+</ul>
+<h2>3. Four MLS moves in one day: a Colorado acquisition in due diligence, a Las Vegas platform switch, and two more member-benefit deals (Real Estate News, Dec 8)</h2>
+<p><strong>Dec 8, 2026, Real Estate News MLS roundup, read in full today</strong> | <a href="https://www.realestatenews.com/2026/12/08/recolorado-exploring-acquisition-of-elevatemls" target="_blank" rel="noopener">https://www.realestatenews.com/2026/12/08/recolorado-exploring-acquisition-of-elevatemls</a></p>
+<ul>
+<li><strong>What it is.</strong> Four separate items, all dated Dec 8. First, REcolorado, already Colorado&#x27;s largest MLS and itself sold to a private firm two years ago, is in due diligence to acquire elevateMLS, the Colorado Springs MLS run by the Pikes Peak Association of Realtors. About 5,500 subscribers would move onto the REcolorado platform if it closes; roughly half the association&#x27;s members already pay for both, and the association&#x27;s own case for the deal is one login and one set of data standards. A membership meeting is set for Dec 15. Second, Las Vegas Realtors&#x27; MLS (about 15,000 subscribers) has picked Perchwell as its next platform, with members starting on it next summer and the full switch done by late 2027; Perchwell is a newer MLS platform whose data feed follows the RESO standard (the shared format that lets tools plug into many MLSs the same way). Third, San Diego MLS has put RentSpree&#x27;s rental application, screening and rent payment tools inside its members&#x27; existing MLS login, for nearly 10,000 professionals, under a deal signed in October. Fourth, Global MLS in New York (over 4,000 subscribers, the state&#x27;s third largest) is adding Property Shield&#x27;s listing-fraud detection for every subscriber from January, at no extra cost; its chief executive&#x27;s &quot;first MLS in New York State&quot; line is a claim from the announcement, not a checked fact.</li>
+<li><strong>What it means for product opportunity.</strong> Consolidation and platform switches are the buying moments in this market, and Dec 8 had four at once. Each switch is also a standards reset: when 5,500 or 15,000 agents change platforms, every connected tool gets re-checked against the new system&#x27;s data format and rules, which is when a small vendor with a clean, standards-based connection wins work it could not win mid-contract. The two benefit deals show the other route onto an agent&#x27;s screen, the MLS bundle: RentSpree and Property Shield both reached every subscriber at once through one MLS signature, the same distribution Rentec Direct used on the rental side yesterday. For a builder, the practical read is a calendar, not a product: PPAR votes Dec 15, Global MLS goes live in January, Las Vegas migrates through 2027, and each date is a door.</li>
+</ul>
+<h2>4. Agent Buddi puts cited neighborhood answers on the agent&#x27;s screen during the showing itself (Newswire wire, Dec 9; vendor claim)</h2>
+<p><strong>Dec 9, 2026, morning, Newswire release from Agent Buddi, read in full today</strong> | <a href="https://www.newswire.com/newsroom/en/real-estate/agent-buddi-and-local-logic-bring-neighborhood-answers-into-the-live-home-showing-1550828" target="_blank" rel="noopener">https://www.newswire.com/newsroom/en/real-estate/agent-buddi-and-local-logic-bring-neighborhood-answers-into-the-live-home-showing-1550828</a></p>
+<ul>
+<li><strong>What it is.</strong> Label: vendor claim, from the two companies&#x27; own release, no independent source yet. Agent Buddi, an AI assistant for agents, announced a partnership with Local Logic, a location-data company, that puts neighborhood answers inside Buddi&#x27;s Live Insights during a showing. The setup matters as much as the feature: the agent starts Showing Mode, everyone present agrees to it, and the assistant listens for the client&#x27;s questions. Answers appear silently on the agent&#x27;s phone, never spoken aloud or sent to the client. Questions about the home itself are answered from the MLS listing; questions about the area (nearest park, schools, commute, restaurants) are now answered from Local Logic&#x27;s data. When the answer is not in the data, the assistant says so and saves the question for the agent&#x27;s follow-up. The design rule both companies state is that every answer must come from a source the agent can see and point to. Local Logic&#x27;s coverage figures (250 million addresses, data on more than 13,000 real estate websites) are the company&#x27;s own numbers.</li>
+<li><strong>What it means for product opportunity.</strong> The showing is the one part of the job that has stayed offline, and this is a serious attempt to put software inside it without breaking it: consent first, answers to the agent only, a named source for every answer, and a stated refusal to guess. That is the licensee-in-the-loop pattern from briefings #29 and #31 moved into the room with the client. The copyable part is the trust design, not the data deal: a showing assistant for a single brokerage or team, running on the listing plus one licensed local-data source, with the same three rules (consent, agent-only screen, cite or stay silent), is buildable today and needs no new data rights beyond the agent&#x27;s own MLS access.</li>
+</ul>
+<h2>Whitespace</h2>
+<p><strong>The governed listing-data connector for the ChatGPT shelf.</strong> Finding 1&#x27;s bundle has client systems, staging, signatures and back-office tools, and no listing-data source of its own: the plugin drafts from whatever the agent pastes, uploads or already keeps in a connected system. Yesterday&#x27;s briefing (#54) covered the proposed fix at the standards level, RESO&#x27;s draft MCP standard (MCP, Model Context Protocol, is the standard way an AI assistant calls an outside service), which would let any assistant ask any MLS server the same questions the same way, with each listing&#x27;s usage rights (who may display it, whether AI may use it, how long it may be kept) traveling with the data in machine-readable form. Nobody in this record yet sells the connector that does that job: a small, certified piece of software that sits between an MLS and the AI shelves (ChatGPT today, Claude alongside it), checks the rights attached to a listing before the assistant touches it, answers only what the license allows, and keeps the audit record. It sells to MLSs and to the vendors who want shelf placement without taking on data risk, it can be demonstrated now on RESO&#x27;s own test data with no MLS license, and the comment window on the proposal (Transport Discussion #277) is still open. It is also, in product form, exactly the governed-access pitch Jessica&#x27;s SFARMLS thread has been building toward since October, with a named destination to point it at.</p>
+<h2>Also noted</h2>
+<ul>
+<li><strong>TheDealMaker.ai launches for investors (Dec 8, EIN Presswire; vendor claim).</strong> A Sarasota company, JDL Ventures, launched a single-conversation platform that finds off-market deals, runs the numbers, sizes a loan and routes to title, with agents and loan officers earning referral income inside its network. Its headline figure, about $1.2 billion in loans sized in 30 days, is term sheets the platform produced, not funded loans, by its own disclaimer at the foot of the release. Investor-side, filed as a pointer. <a href="https://www.einpresswire.com/article/960749573/douglas-j-beck-launches-thedealmaker-ai-an-ai-platform-that-sized-1-2-billion-in-loans-in-30-days" target="_blank" rel="noopener">https://www.einpresswire.com/article/960749573/douglas-j-beck-launches-thedealmaker-ai-an-ai-platform-that-sized-1-2-billion-in-loans-in-30-days</a></li>
+<li><strong>Stale-item warning, two recirculations checked and dated.</strong> (1) EliseAI&#x27;s $350 million raise at a $4 billion valuation was republished Dec 8 as if new; the round was announced Sept 29, 2026 (Andreessen Horowitz and Bessemer Venture Partners leading), and the Dec 8 pieces add nothing. Do not cite it as December news. (2) HousingWire&#x27;s acquisition of Keeping Current Matters also recirculated this week; it was announced June 9, 2026. Neither item is in-window.</li>
+<li><strong>NAR&#x27;s November sales figures landed this morning (Dec 9, NAR data as reported by Realtor.com).</strong> Existing-home sales ran at a 3.49 million yearly pace in November, down 6.2 percent from October and 14.7 percent from a year ago, a 16-year low, with the median price at $409,400. Market context only; no product or permission signal in it, and it is not counted as a finding.</li>
+<li><strong>Quiet tiers.</strong> Vendor Alley&#x27;s newest item is the Dec 7 VestaPlus sponsor post already noted in #54; CRE Daily&#x27;s Dec 8 edition is investor sentiment, no agent-tech item; Product Hunt&#x27;s Dec 8 board had no US agent-tool launch; HousingWire and RISMedia surfaced no new in-window US agent-tech item beyond what the tiers above caught. RentRedi&#x27;s Dec 9 GlobeNewswire item is a Deloitte Fast 500 award notice (247 percent three-year growth, company-reported), not a launch.</li>
+</ul>
+<h2>Permission watch</h2>
+<ul>
+<li><strong>The gate did not move for the ChatGPT launch; the workflow moved around it.</strong> OpenAI&#x27;s Real Estate Agent plugin uses the agent&#x27;s own connected accounts and material, under the permissions those accounts already carry, with workspace administrators choosing which apps are on. No MLS license, data feed or rule change is part of the launch as reported. It is the same shape as HouseCanary&#x27;s Google channel yesterday (#54): the technology ships first, and the listing-data paperwork stays where it was.</li>
+<li><strong>One dated collision worth flagging.</strong> The plugin&#x27;s virtual staging skill is live 23 days before the Jan 1, 2027 AI-photo disclosure duties take effect (California AB 2025 for rental ads, Wisconsin Act 69). Staged output made inside ChatGPT will still need its label when it reaches an ad; the tool shipping does not change the duty.</li>
+<li><strong>RESO: the live front stays proposals, and today is the hands-on day.</strong> Day 2 of RESO&#x27;s AI and MCP webinars (the hands-on MCP workshop with CTO Joshua Darnell) runs today, Dec 9, 11:00 AM to 12:30 PM PT. The MCP standard proposal stays open for comment in Transport Discussion #277; the usage-rights governance proposal, the identifier proposal (optional in Data Dictionary 2.x, required in 3.0) and the Unique Licensee Identifier draft (Transport issue #221) are unchanged in-window. Data Dictionary votes close Dec 13 (4 days). No new rule was adopted in-window.</li>
+<li><strong>Compass v. the MLSs: no ruling in-window.</strong> The Dec 2 motions stand (Compass asking to dismiss or sever the nine-MLS suits, the MLS side asking to pause pending consolidation). The multidistrict panel&#x27;s next hearing session is Jan 28, 2027.</li>
+<li><strong>Tuccori: still no final approval.</strong> $120.3M fund, final approval pending after the Nov 2 hearing, briefs due Dec 14 (5 days). Do not cite approval.</li>
+<li><strong>SFARMLS: no movement found.</strong> No SFARMLS news on vendor credentialing surfaced in-window, and SFARMLS does not appear in RESO&#x27;s December certification lists, so its Data Dictionary 2.1 status stays unconfirmed, not answered. Topic 14&#x27;s open questions are unchanged.</li>
+<li><strong>NAR MLS copyright policy: no adopter surfaced in-window.</strong> The count on file stays at zero confirmed adopters.</li>
+<li><strong>Double deadline Jan 1, 2027 (23 days):</strong> California AB 2025 (rental ads) and Wisconsin Act 69 AI-photo disclosure take effect, and all RESO endorsements expire the same day.</li>
+<li><strong>Calendar pointers:</strong> RESO hands-on MCP workshop today, Dec 9. Data Dictionary votes close Dec 13. Tuccori briefs, Dec 14. PPAR membership meeting on the elevateMLS sale, Dec 15. Institutional investor cap and first HUD disclosure, Jan 7, 2027. Gibson/Umpa class certification arguments, Jan 13, 2027. CRMLS stay hearing, Jan 14, 2027. HouseCanary agent tools launch, Jan 15, 2027. Multidistrict panel hearing session, Jan 28, 2027.</li>
+</ul>
+    </article>
+    <footer class="brief-footer">Compiled from Damn JJ&rsquo;s daily briefings. Vendor figures are company claims. &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/2026-12-09.html">Short edition</a> &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/">Archive</a></footer>
+  </div></body></html>
