@@ -1,0 +1,111 @@
+{
+  "date_label": "Dec 10, 2026",
+  "briefings": "Briefing #56",
+  "hook": "Compliance is moving into the agent's paperwork. Pre-market listings are becoming standard, and the seller still lacks one clear report.",
+  "market_map": "Today has four stories. MaxHome checks deal paperwork, LPT joins Zillow Preview, BoldTrail enters ChatGPT, and Doorify rebuilds home search.",
+  "where_we_play": "LPT, Realcomp, and Compass each give sellers a different lane. No independent tool puts consent, lane, local rule, engagement, and outcome on one dated page. That page should belong to the seller. Start as a report an agent can hand over, with no listing database of its own.",
+  "one_line": "The seller's pre-market report.",
+  "days": [
+    {
+      "date": "2026-12-10",
+      "stories": [
+        {
+          "title": "MaxHome puts compliance in the agent's paperwork (HousingWire, Dec 10)",
+          "summary": "San Francisco-based MaxHome launched Max for Agent on Dec 10. It drafts offers, fills forms, handles signatures, and checks rules using listing, county, tax, and HOA data. Agents choose what needs approval. Unverified claims: 1 in 25 U.S. sales, over 80% of review automated, and one team cut from over 50 to seven.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "HousingWire, Dec 10",
+              "url": "https://www.housingwire.com/articles/max-for-agent-launch/"
+            }
+          ]
+        },
+        {
+          "title": "LPT joins Zillow Preview with a four-phase plan (Dec 9)",
+          "summary": "LPT Realty and Aperture Global have over 20,000 agents, per the Dec 9 release. Seller opt-in pre-market listings will go on Zillow, Trulia, Realtor.com, and RealScout. Next come a 24-hour launch, sending listings to other sites, and Zillow Showcase. Local MLS rules set Preview time; MLS is the shared listing database agents use.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Real Estate News, Dec 9",
+              "url": "https://www.realestatenews.com/2026/12/09/lpt-joins-zillow-preview-unveils-4-phase-marketing-plan"
+            },
+            {
+              "label": "Business Wire, Dec 9",
+              "url": "https://www.businesswire.com/news/home/20261209442376/en/LPT-Aperture-Holdings-Brands-LPT-Realty-and-Aperture-Global-Real-Estate-Join-Zillow-Preview-Giving-LPTAs-Collective-Agent-Ecosystem-a-Powerful-Pre-Market-Advantage"
+            }
+          ]
+        },
+        {
+          "title": "BoldTrail puts front and back office in ChatGPT (Dec 9, vendor claim)",
+          "summary": "Inside Real Estate released BoldTrail and BackOffice ChatGPT plug-ins on Dec 9. They use MCP, a standard plug that lets an AI tool pull data. ChatGPT sees only what the login allows, from calendar and contacts to documents, caps, and commissions. Its over 400,000 brokerages, agents, and teams claim is a vendor claim.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "PR Newswire, Dec 9; vendor claim",
+              "url": "https://www.prnewswire.com/news-releases/boldtrail-joins-chatgpts-new-real-estate-plugin-bringing-front-office-and-back-office-into-one-conversation-302962297.html"
+            }
+          ]
+        },
+        {
+          "title": "Doorify MLS rebuilds consumer search on Cribio (Dec 9)",
+          "summary": "Doorify, formerly Triangle MLS, rebuilt its consumer search on Cribio on Dec 9. The release says it has nearly 14,000 brokers and agents in 16 North Carolina counties. Cribio claims over 560,000 active listings across 23 states. Inquiries go to the listing agent.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Broker Public Portal, Dec 9; vendor and MLS release",
+              "url": "https://brokerpublicportal.com/press-releases/doorify-mls-launches-new-website-and-consumer-home-search-powered-by-broker-public-portals-cribio"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The seller's pre-market report",
+      "text": "LPT sellers get Zillow engagement. Realcomp sellers get an MLS-only lane, and Compass sellers get a brokerage lane. No independent tool puts consent, lane, local rule, engagement, and outcome on one dated page. Start as a seller report and show whether pre-marketing helped."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 10",
+      "title": "No material rule movement",
+      "text": "LPT Preview is still subject to local MLS rules. The gate still sets the pre-market clock."
+    },
+    {
+      "when": "Dec 8",
+      "title": "HousingWire opinion, Dec 8",
+      "text": "A broker says optional NAR data and copyright rules shift antitrust risk locally. NAR is the national Realtor group; the $100,000 cap is unverified. https://www.housingwire.com/articles/op-ed-nar-mls-liability/"
+    },
+    {
+      "when": "Dec 13",
+      "title": "RESO votes close Dec 13",
+      "text": "RESO, the group that sets listing-data standards, closes Data Dictionary votes Dec 13. It tracks 479 US MLS systems, updated Dec 9. No new adopted rule surfaced."
+    },
+    {
+      "when": "Dec 14",
+      "title": "Compass and Tuccori",
+      "text": "No Compass ruling surfaced in this window. Tuccori has no final approval found, and briefs are due Dec 14. No adopter surfaced for the national Realtor group's MLS copyright policy."
+    },
+    {
+      "when": "Dec 10",
+      "title": "SFARMLS: no movement found",
+      "text": "SFARMLS is the San Francisco listing database. No vendor-check movement was found, and Data Dictionary 2.1 status stays unconfirmed. The open questions are unchanged."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Double deadline Jan 1, 2027 (22 days)",
+      "text": "California AB 2025, the rental-ad disclosure law, takes effect Jan 1. Wisconsin Act 69, its ad rule for AI photos, starts the same day. All RESO endorsements expire that day too."
+    }
+  ]
+}
