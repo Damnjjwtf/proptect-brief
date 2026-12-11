@@ -1,0 +1,92 @@
+{
+  "date_label": "Dec 11, 2026",
+  "briefings": "Briefing #57",
+  "hook": "The listing gate now has a name: Ostra. The open job is a clear packet that helps small tools get approved.",
+  "market_map": "Today has three stories. Ostra names the gate, listing rules may travel with the record, and RulesRadar sells HOA rules before an offer.",
+  "where_we_play": "Build one testable packet for a small vendor's ask. List the fields, purpose, how long data is kept, and a ban on training. Add human checks and a fake-data test that banned fields never show. Sell it to vendors and listing groups, starting with Jessica's own ask.",
+  "one_line": "The approval packet.",
+  "days": [
+    {
+      "date": "2026-12-11",
+      "stories": [
+        {
+          "title": "Ostra names the MLS gate for AI tools (PR Newswire, Dec 10; vendor claim)",
+          "summary": "REcore renamed NorthstarMLS's June Project NexusRE to Ostra. MLS is the shared listing database agents use, and Ostra would sit at its gate. One AI tool gets set fields, maybe read only, under group and broker rules. Early partners are testing, with no wider date or named live MLS; claims are the vendor's.",
+          "tags": [
+            "pipes",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "PR Newswire, Dec 10; vendor claim",
+              "url": "https://www.prnewswire.com/news-releases/project-nexusre-gets-its-name-recore-introduces-ostra-302963589.html"
+            }
+          ]
+        },
+        {
+          "title": "RESO rules may travel inside the listing itself (December; Dec 11 analysis)",
+          "summary": "RESO, the group that sets listing-data standards, may widen its AI rights plan. One rule set could cover keeping and showing data, via FeedRules in Single Feeds. Matt Cohen's Dec 11 take says RCP-35 is still in review, not approved. FeedTypes and FeedRules could say which feeds a record joins and what shows.",
+          "tags": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "RESO product updates, December",
+              "url": "https://www.reso.org/product-updates/"
+            },
+            {
+              "label": "Proptech Nerd analysis, Dec 11",
+              "url": "https://proptechnerd.com/idx-in-the-age-of-ai/"
+            }
+          ]
+        },
+        {
+          "title": "RulesRadar sells the HOA rules before the offer (Real Estate News, Dec 10)",
+          "summary": "RulesRadar launched a $39.99 Community Report on long HOA papers. HOA means homeowners association, and the report cites the source papers. It sums up risks and questions, from papers it finds or you upload. Agents can add contact details and share it; no coverage or accuracy count surfaced.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "Real Estate News, Dec 10; vendor claim via release",
+              "url": "https://www.realestatenews.com/2026/12/10/chatgpt-for-real-estate-launches-with-popular-agent-tools"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The approval packet",
+      "text": "Ostra wants narrow passes, and RESO wants rules software can read. No independent tool turns a small vendor's ask into one testable packet. List fields, purpose, data keeping, training ban, and human checks. Test with fake data that banned fields never show, then start with Jessica."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 9",
+      "title": "New York City proposes an AI-photo rule (Dec 9)",
+      "text": "Landlords, brokers, and managers would flag changed photos or video and share originals. Comments through Jan 8, 2027; not adopted, sales cover unclear. https://www.nyc.gov/mayors-office/news/2026/12/no-more--housefishing---mamdani-administration-cracks-down-on-fa"
+    },
+    {
+      "when": "Dec 13",
+      "title": "RESO votes close Dec 13",
+      "text": "Data Dictionary votes close Dec 13. RCP-35 is in review, not approved. No new adopted data rule from NAR, the national Realtor group, or an MLS surfaced."
+    },
+    {
+      "when": "Dec 14",
+      "title": "Compass and Tuccori",
+      "text": "No Compass ruling surfaced in this window. Tuccori has no final approval found, and briefs are due Dec 14. Do not cite approval."
+    },
+    {
+      "when": "Dec 11",
+      "title": "SFARMLS: no movement found",
+      "text": "SFARMLS is the San Francisco listing database. No vendor check movement was found. Data Dictionary 2.1 stays unconfirmed, and the open questions are unchanged."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Jan 1, 2027 deadlines (21 days)",
+      "text": "California AB 2025, the rental-ad disclosure law, starts Jan 1, 2027. Wisconsin Act 69, its ad rule for changed images, starts that day too. RESO says outdated endorsements expire then, not all endorsements."
+    }
+  ]
+}
