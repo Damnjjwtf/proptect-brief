@@ -1,0 +1,85 @@
+{
+  "date_label": "Dec 12, 2026",
+  "briefings": "Briefing #58",
+  "hook": "Agents were already using AI in the gray zone. Now one listing group can count who came through the approved door.",
+  "market_map": "Today has three stories. Approved listing AI gets a use number, big money skips agent tools, and staged rooms turn shoppable.",
+  "where_we_play": "Help members use the approved door well. Invite gray-zone users in, teach five safe jobs, and log what AI touched. Report use and rules kept to the listing group. It needs no listing data of its own.",
+  "one_line": "Approved-access onboarding.",
+  "days": [
+    {
+      "date": "2026-12-12",
+      "stories": [
+        {
+          "title": "Approved MLS AI gets its first use number: about 8% in two weeks (Inman, Dec 11)",
+          "summary": "MLS is the shared listing database agents use, and SourceRE's ChatGPT plug-in went live Dec 10; 'first and only' is its own claim. Intermountain's MCP, a standard plug that lets an AI tool pull data, is about two weeks old. CEO Richard Gibbens says near 8% of 8,200 members joined, after some shared logins or pasted bulk data. FBS has a Flexmls plug, Paragon does not yet, and Solid Earth is building one.",
+          "tags": [
+            "ai",
+            "agent",
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "Inman, Dec 11",
+              "url": "https://www.inman.com/2026/12/11/openai-launches-chatgpt-for-real-estate/"
+            }
+          ]
+        },
+        {
+          "title": "CRETI year-end: the money is still not in agent tools (CRETI, Dec 11)",
+          "summary": "CRETI's own database, not audited here, counts $9.43 billion through Dec 2. It spans 416 deals and 401 firms; debt was $2.1B. Just 25 rounds of $100M or more took $5.4B, or 57.3% of the total. Its top five themes do not include agent tools.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "CRETI, Dec 11",
+              "url": "https://creti.org/insights/top-5-proptech-investment-trends-2026"
+            }
+          ]
+        },
+        {
+          "title": "Palazzo buys Shoptelligence: staged rooms become shoppable (Palazzo, Dec 11; vendor claim)",
+          "summary": "Palazzo said Dec 11 it bought Shoptelligence; terms were not shared. Its Spaces tool fills empty rooms with real furniture people can buy. Shoptelligence adds picks for what pairs well. The vendor claims ten years, millions of purchase choices, and orders about 35% larger, unverified.",
+          "tags": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "Palazzo, Dec 11; vendor claim",
+              "url": "https://www.palazzo.ai/press/palazzo-acquires-shoptelligence"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "Approved-access onboarding",
+      "text": "Intermountain got about 8% of members in two weeks. No independent tool in this record runs the next step. Invite gray-zone users in, teach five safe jobs, log AI use, and report back. It needs no listing data, sells to the MLS, and turns Jessica's ask into opening a door, not just getting a key."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 13",
+      "title": "RESO votes close Dec 13",
+      "text": "RESO, the group that sets listing-data standards, closes Data Dictionary votes Dec 13. RCP-35 stays in review, not approved. Nothing big moved on the ARMLS, Bright, Metro, SFAR or FTC pages checked Dec 11 to 12. https://www.reso.org/product-updates/"
+    },
+    {
+      "when": "Dec 12",
+      "title": "SFARMLS: Certified Legacy, no version stated (Dec 12)",
+      "text": "SFARMLS is the San Francisco listing database. RESO lists it as Certified Legacy, dated 2022-10-13, with no version stated. No proof of version 2.1 or a vendor-check change surfaced. https://www.reso.org/certificates/"
+    },
+    {
+      "when": "Dec 14",
+      "title": "Tuccori and Compass",
+      "text": "Tuccori's official site shows no final-approval notice, and briefs are due Dec 14. Do not cite approval. News search found no Compass filing or ruling Dec 11 to 12; court dockets were not checked."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Jan 1, 2027 deadlines (20 days)",
+      "text": "California AB 2025, the rental-ad disclosure law, starts Jan 1, 2027. Wisconsin Act 69, its ad rule for changed photos, starts that day too. RESO says outdated endorsements expire then, not all endorsements."
+    }
+  ]
+}
