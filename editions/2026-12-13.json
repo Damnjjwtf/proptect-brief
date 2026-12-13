@@ -1,0 +1,80 @@
+{
+  "date_label": "Dec 13, 2026",
+  "briefings": "Briefing #59",
+  "hook": "A second small listing group picked an approved AI door. A phone app sells property lines one home at a time.",
+  "market_map": "Today has two stories. One is approved AI access in Washington, and one is a property-line app.",
+  "where_we_play": "Give the buyer one phone page at the curb. Show the property line, its source, and how far off it may be. Add homeowners association or permit pointers, plus original photos where changed ones were used. It needs no listing data of its own.",
+  "one_line": "The showing receipt.",
+  "days": [
+    {
+      "date": "2026-12-13",
+      "stories": [
+        {
+          "title": "Missed item: Pacific Regional MLS picks SourceRE for governed AI access (Dec 10; vendor claim)",
+          "summary": "Pacific Regional MLS is the shared listing database with more than 1,500 Washington members, per the release. It said Dec 10 it will use SourceRE's MCP, a standard plug that lets an AI tool pull data. Brokers, agents, and approved partners could use ChatGPT or Claude, with access the MLS can grant, limit, revoke, and log. Its one-of-the-first Pacific Northwest line is its own wording; no live date, use number, or outside check.",
+          "tags": [
+            "ai",
+            "agent",
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "mlsproptech.com",
+              "url": "https://www.mlsproptech.com/press-room/pacific-regional-mls-opens-a-governed-ai-pathway-to-its-mls-data-with-sourcere?utm_content=391995723&utm_medium=social&utm_source=facebook&hss_channel=fbp-410892355448522"
+            }
+          ]
+        },
+        {
+          "title": "ParcelVision: property lines through the phone camera, $14.99 once (Product Hunt listing Dec 12; vendor claim)",
+          "summary": "A launch tracker lists ParcelVision on Product Hunt Dec 12 with 2 votes. The app is not new; its App Store page shows version 2.7.0 on Nov 11. The vendor says address search is free and one property costs $14.99 once, with no subscription. It draws the county line through the camera, warns GPS may be 3 to 15 feet off, and says it is not a legal survey.",
+          "tags": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "launchindex.ai",
+              "url": "https://launchindex.ai/product/265584"
+            },
+            {
+              "label": "apps.apple.com",
+              "url": "https://apps.apple.com/us/app/property-lines-parcelvision/id6756094107"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The showing receipt",
+      "text": "One phone page an agent can hand a buyer at the curb. It shows the property line with its source and accuracy. It adds homeowners association or permit pointers and original photos where changed ones were used. It needs no listing data of its own, and each piece answers a rule or a doubt."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 13",
+      "title": "New York City rental rule, checked Dec 13",
+      "text": "The proposed rule is for rental property and rental listings. Comments and a hearing are Jan 8, 2027; #57's sales flag is settled. Source: https://rules.cityofnewyork.us/rule/disclosures-of-digitally-altered-listings-for-rental-property/"
+    },
+    {
+      "when": "Dec 13",
+      "title": "RESO votes through Dec 13",
+      "text": "RESO, the group that sets listing-data standards, listed Data Dictionary votes through Dec 13, 2026. No result was found, and RCP-35 stays in review, not ratified. Source: http://www.reso.org/product-updates/"
+    },
+    {
+      "when": "Dec 14",
+      "title": "Tuccori and Compass",
+      "text": "No final approval was found in searches, and briefs are due Dec 14. Do not cite approval. News search found no new Compass ruling; dockets were not checked, so that is not a docket finding."
+    },
+    {
+      "when": "Dec 13",
+      "title": "SFARMLS: no December vendor item",
+      "text": "SFARMLS, the San Francisco listing database, showed no December vendor item on its data-feeds page Dec 13. Vendor guides conflict with #58's RESO check and are not proof; open questions are unchanged. Source: https://sfar.freshdesk.com/support/solutions/folders/69000638373"
+    },
+    {
+      "when": "Jan 1",
+      "title": "Jan 1, 2027 deadlines",
+      "text": "California and Wisconsin changed-photo disclosure rules start Jan 1, 2027. RESO outdated endorsements expire then too, not all endorsements."
+    }
+  ]
+}
