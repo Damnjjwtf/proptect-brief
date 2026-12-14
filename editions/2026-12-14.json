@@ -1,0 +1,74 @@
+{
+  "date_label": "Dec 14, 2026",
+  "briefings": "Briefing #60",
+  "hook": "Listing reels now start at $14.99 a month. AI search help now has a public price list.",
+  "market_map": "Today has two stories. One turns listing photos into a reel, and one prices AI search help.",
+  "where_we_play": "Give each listing one page that ties the pieces together. Show the first photos, any AI edit or reel, and the approved words. Add the disclosure the rules ask for. It needs no listing data of its own, and it sells trust as tools get cheap.",
+  "one_line": "The marketing receipt.",
+  "days": [
+    {
+      "date": "2026-12-14",
+      "stories": [
+        {
+          "title": "Kadapt: listing photos to a vertical reel (launch week Dec 14 to 21; vendor claim)",
+          "summary": "Its Dec 14 launch listing says agents upload photos they have and pick a style. It plans the order, writes a script, adds an AI voice, and makes a reel. The reel is for Instagram, TikTok, and YouTube Shorts, from $14.99 a month. Vendor claims only: a 14-day trial needs a card, and no outside test was found.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "openhunts.com",
+              "url": "https://openhunts.com/projects/kadapt"
+            }
+          ]
+        },
+        {
+          "title": "One Click SEO publishes 2027 AI-search pricing (Dec 14; vendor wire)",
+          "summary": "EIN Presswire on Dec 14 lists a free one-page AI snapshot. A $1,500 two-week plan checks 25 prompts on five AI engines. IDX, the feed that puts other brokers' listings on your site, is $249 to $299 a month. Managed plans start at $2,950 a month; its 91 percent and 2.5 times claims are unverified.",
+          "tags": [
+            "pipes"
+          ],
+          "sources": [
+            {
+              "label": "ems.einnews.com",
+              "url": "https://ems.einnews.com/pr_news/962432886/one-click-seo-launches-2027-real-estate-ai-pricing"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The marketing receipt",
+      "text": "One page per listing that ties the pieces together. It shows the first photos, any AI edit or reel, and the approved words. It adds the disclosure the rules ask for. It needs no listing data of its own, and it sells trust as tools get cheap."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 14",
+      "title": "Tuccori briefs due Dec 14",
+      "text": "Court briefs are due today, Dec 14. Dec 13 and today found no final approval; do not cite it. Source: https://wrenews.com/homebuyer-commission-settlement-120-million-november-2026-court-decision-pending/"
+    },
+    {
+      "when": "Dec 14",
+      "title": "Compass and the shared listing database groups",
+      "text": "HousingWire's Dec 14 recap says the court has yet to rule. The open asks cover joining cases, dismissal, and a pause. It is a recap, not a new filing, and dockets were not checked: https://www.housingwire.com/articles/compass-mls-office-exclusives-lawsuits/"
+    },
+    {
+      "when": "Dec 14",
+      "title": "RESO vote result not posted",
+      "text": "RESO, the group that sets listing-data standards, listed voting through Dec 13. Its page, opened Dec 14, had no result; RCP-35 stays in review, not ratified. Source: https://www.reso.org/product-updates/"
+    },
+    {
+      "when": "Dec 14",
+      "title": "SFARMLS: no December vendor news",
+      "text": "SFARMLS, the San Francisco listing database, showed no December vendor news in today's search. Vendor guides are not proof from SFAR, and open questions are unchanged."
+    },
+    {
+      "when": "Jan 1",
+      "title": "Jan 1, 2027 deadlines",
+      "text": "California and Wisconsin changed-photo disclosure rules start Jan 1, 2027. RESO outdated endorsements expire then too, not all endorsements."
+    }
+  ]
+}
