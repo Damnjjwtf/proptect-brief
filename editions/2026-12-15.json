@@ -1,0 +1,95 @@
+{
+  "date_label": "Dec 15, 2026",
+  "briefings": "Briefing #61",
+  "hook": "California now asks for proof on private listings. Redfin adds a search tool that remembers what buyers like.",
+  "market_map": "Today has four stories. One is a California warning, two are vendor claims, and one is about tech outages.",
+  "where_we_play": "Build one packet for each listing. It shows the marketing choices shown, proof for any limited path, and the client's written instruction. It also shows the broker review. The Dec 14 advisory creates the need, and no exact product surfaced in the searches.",
+  "one_line": "The California marketing-choice receipt.",
+  "days": [
+    {
+      "date": "2026-12-15",
+      "stories": [
+        {
+          "title": "California regulator asks for proof on private listings (Dec 14)",
+          "summary": "Real Estate News says California's Department of Real Estate warned agents on Dec 14. Steering clients to limited marketing, including private listings, may break California law. Agents must be ready to show it served the client best. Staff will look closely, discipline can reach license revocation, and the advisory itself was not opened.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "realestatenews.com",
+              "url": "https://www.realestatenews.com/2026/12/14/california-dre-issues-warning-about-limited-marketing-tactics"
+            }
+          ]
+        },
+        {
+          "title": "Ask Redfin becomes a persistent search companion (Dec 15; vendor claim)",
+          "summary": "Redfin's PR Newswire release says Ask Redfin remembers preferences across map, results, and listings. It saves chats for logged-in users and can help book a tour. It can start mortgage preapproval or connect an agent, on desktop and the latest iOS and Android apps. Vendor claim, unverified: users favorite 50 percent more homes, with no sample or method.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "prnewswire.com",
+              "url": "https://www.prnewswire.com/news-releases/meet-ask-redfin-a-search-companion-that-finds-homes-for-you-302967339.html"
+            }
+          ]
+        },
+        {
+          "title": "Homesage.ai sells its data API and MCP through AWS (Dec 14; vendor wire)",
+          "summary": "An EIN Presswire release says one AWS Marketplace plan covers its real estate data feeds. It also covers MCP, a standard plug that lets an AI tool pull data, and a web analyst. Prices run $100 a month for 750 credits to $1,000 for 20,000 credits. Coverage, scores, return estimates, and ranking are unverified vendor claims; the AWS listing was not opened.",
+          "tags": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "einpresswire.com",
+              "url": "https://www.einpresswire.com/article-print/962345406/homesage-ai-lands-on-aws-marketplace-putting-real-estate-ai-one-click-from-every-aws-account"
+            }
+          ]
+        },
+        {
+          "title": "Agents have outage habits, fewer formal plans (Inman, Dec 15)",
+          "summary": "Inman spoke with agents, brokerage leaders, and tech experts after recent outages. Backups were common in that group, but formal plans were less common. Agents kept offline pending files, clean forms, a second signature tool, key dates, and phone numbers. One source warned backups on one cloud or login may fail together; client data needs secure accounts.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "inman.com",
+              "url": "https://www.inman.com/2026/12/15/how-agents-keep-deals-alive-when-tech-goes-dark/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The California marketing-choice receipt",
+      "text": "One packet for each listing. It shows the marketing choices shown, proof for any limited path, and the client's written instruction. It also shows the broker review. The Dec 14 advisory creates the need, and no exact product surfaced in the searches."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 16",
+      "title": "California DRE is the mover",
+      "text": "No new data-access rule surfaced from NAR, the national Realtor group. None surfaced for MLS, the shared listing database agents use, in the searches run. NAR results had its four MLS policy changes and a Dec 16 Broker Power Hour listing."
+    },
+    {
+      "when": "Dec 15",
+      "title": "Tuccori: no final approval found",
+      "text": "Today's search found no final approval. Dockets were not checked. A Dec 15 piece said no ruling was out yet; do not cite approval: https://propertypleadings.com/cases/tuccori"
+    },
+    {
+      "when": "Dec 13",
+      "title": "RESO Data Dictionary vote",
+      "text": "RESO, the group that sets listing-data standards, still showed Data Dictionary voting through Dec 13. A blog result said Data Dictionary 2.2 should be done by the end of 2026. The pages were not opened: https://www.reso.org/product-updates/"
+    },
+    {
+      "when": "Dec 15",
+      "title": "SFARMLS: no December vendor news",
+      "text": "SFARMLS, the San Francisco listing database, showed no December vendor-credentialing news in today's search. Results were vendor guides and SFAR pages. Topic 14 open questions are unchanged, so topics.md was not updated."
+    }
+  ]
+}
