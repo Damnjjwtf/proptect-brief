@@ -1,0 +1,103 @@
+{
+  "date_label": "Dec 16, 2026",
+  "briefings": "Briefing #62",
+  "hook": "A trade group wrote rules for AI that acts for clients. A new lawsuit asks who said yes to emails sent in an agent's name.",
+  "market_map": "Today has four stories, two missed earlier this week. The others cover lender AI access and a brokerage system now open to all.",
+  "where_we_play": "Build one receipt for each AI or client message. It names the licensed agent in charge, the risk level, and the exact words approved. It also shows who approved them, when, and what data was used. Teams already using ChatGPT tools or Follow Up Boss could buy it first.",
+  "one_line": "The AI supervision receipt.",
+  "days": [
+    {
+      "date": "2026-12-16",
+      "stories": [
+        {
+          "title": "ARA proposes a licensed agent in charge of AI (Dec 14)",
+          "summary": "HousingWire says the American Real Estate Association shared Codex Praedium and a model bill on Dec 14. Paid software that advises, negotiates, or prepares offers would need a named licensed agent. That agent must approve binding terms before they are sent. It is only a proposal, with public comment through Jan 31, 2027.",
+          "tags": [
+            "pipes",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "housingwire.com",
+              "url": "https://www.housingwire.com/articles/ara-licensee-oversight-ai-agents/"
+            }
+          ]
+        },
+        {
+          "title": "Second agent lawsuit says Zillow sent emails in agents' names (filed Dec 11)",
+          "summary": "HousingWire says 19 agents and Next Step Realty sued Zillow in Seattle on Dec 11. They claim Follow Up Boss, the system agents use to track leads, sent client emails as if from the agent. Those emails allegedly pointed clients to Zillow Home Loans. These are claims only, and Zillow calls them flawed.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "housingwire.com",
+              "url": "https://www.housingwire.com/articles/zillow-preferred-antitrust-lawsuit/"
+            }
+          ]
+        },
+        {
+          "title": "ICE lets some lenders connect their own AI to loan data (Dec 16)",
+          "summary": "HousingWire says ICE started a limited release for Encompass and MSP users. The link uses MCP, a standard plug that lets an AI tool pull data. Each AI sees only what the signed-in user may see. Lenders must govern and test their own AI, with wider details due in 2027.",
+          "tags": [
+            "ai",
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "housingwire.com",
+              "url": "https://www.housingwire.com/articles/ice-ai-connectors-encompass-msp/"
+            }
+          ]
+        },
+        {
+          "title": "Buildout opens its brokerage system to all (Dec 15; vendor claim)",
+          "summary": "Buildout says its commercial brokerage system is now open to all, after a Nov 19 announcement. It puts prospecting, client tracking, marketing, deals, and pay on one record. Teams can also connect their own Claude or Gemini. Buildout claims brokers spend under 19 percent of time on high-value work; that is unverified.",
+          "tags": [
+            "ai",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "buildout.com",
+              "url": "https://www.buildout.com/blog-posts/buildout-introduces-the-first-brokerage-operating-system"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The AI supervision receipt",
+      "text": "Build one receipt for each AI or client message. It names the licensed agent in charge, the risk level, and the exact words approved. It also shows who approved them, when, and what data was used. Teams already using ChatGPT tools or Follow Up Boss could buy it first."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Jan 31",
+      "title": "ARA Codex Praedium is the mover",
+      "text": "This is a proposal only, not a bill filed in any state. Public comment runs through Jan 31, 2027. No state sponsor was named in the piece read."
+    },
+    {
+      "when": "Dec 16",
+      "title": "No new listing-data rule found",
+      "text": "No new rule surfaced from NAR, the national Realtor group. None surfaced for MLS, the shared listing database agents use. Results repeat the November four-policy package for the 2027 handbook, expected in January."
+    },
+    {
+      "when": "Dec 15",
+      "title": "Tuccori: still no final approval",
+      "text": "A Dec 15 piece says approval is still not final. No ruling date is set. The Dec 14 briefs are past due: https://dollarquant.com/news/homebuyer-commission-settlement-tuccori-120m-final-approval-pending/"
+    },
+    {
+      "when": "Dec 16",
+      "title": "RESO certification page updated Dec 16",
+      "text": "RESO, the group that sets listing-data standards, updated its page Dec 16. It lists Web API Core 2.1.0 and Data Dictionary 2.1, with 65 percent on 2.0. Jan 1, 2027 expirations stand: https://www.reso.org/certification/"
+    },
+    {
+      "when": "Dec 16",
+      "title": "SFARMLS: no December vendor news",
+      "text": "SFARMLS, the San Francisco listing database, showed no December vendor news. A Santa Fe group with a similar name is not San Francisco. Topic 14 questions are unchanged, so topics.md was not updated."
+    }
+  ]
+}
