@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="data:,">
+    <title>Real-estate briefing: 2026-12-17 (Thursday, #63) | Proptech Scouting Report</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --bg-soft: #f7f8f7;
+        --ink: #17201a;
+        --ink-2: #55615a;
+        --ink-3: #9aa59e;
+        --line: #e7ebe7;
+        --line-soft: #eef1ee;
+        --accent: #00b140;
+        --accent-dark: #00713a;
+        --accent-faint: #f3faf5;
+      }
+
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Manrope", -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+      h1, h2, h3, p, ul, ol { margin: 0; }
+      ul, ol { padding: 0; list-style: none; }
+      a { color: var(--accent-dark); }
+
+      .wrap { max-width: 720px; margin: 0 auto; padding: 0 24px 140px; }
+
+      /* ---------- Hero ---------- */
+      .hero { padding: 88px 0 0; }
+      .byline {
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: 0.01em;
+        color: var(--ink-2);
+        margin-bottom: 16px;
+      }
+      .eyebrow {
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .eyebrow b { color: var(--accent-dark); font-weight: 800; }
+      h1 {
+        margin-top: 28px;
+        font-size: clamp(38px, 6.6vw, 62px);
+        font-weight: 800;
+        letter-spacing: -0.038em;
+        line-height: 1.05;
+        color: var(--ink);
+        text-wrap: balance;
+      }
+      h1 .accent { color: var(--accent); }
+      h1 .keep-together { white-space: nowrap; }
+      .lede {
+        margin-top: 30px;
+        font-size: clamp(16px, 2.4vw, 18px);
+        font-weight: 500;
+        line-height: 1.6;
+        color: var(--ink-2);
+      }
+      .hook {
+        margin-top: 20px;
+        font-size: clamp(17px, 2.6vw, 19px);
+        font-weight: 700;
+        line-height: 1.45;
+        letter-spacing: -0.01em;
+        color: var(--ink);
+        max-width: 52ch;
+      }
+      .hook .accent { color: var(--accent); }
+      .meta-line {
+        margin-top: 22px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .meta-line b { color: var(--ink-2); font-weight: 800; }
+      .full-brief {
+        margin-top: 14px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .full-brief a { color: var(--accent-dark); text-decoration: none; }
+      .full-brief a:hover { text-decoration: underline; }
+
+      /* ---------- Scouting Report ---------- */
+      .scouting { margin-top: 96px; }
+      .section-label {
+        font-size: 11.5px;
+        font-weight: 800;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        margin-bottom: 30px;
+      }
+      .scouting-item {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        gap: 20px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .scouting-item:first-of-type { border-top: none; padding-top: 0; }
+      .scouting-item:last-of-type { padding-bottom: 0; }
+      .scouting-label {
+        font-size: 12.5px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink);
+        padding-top: 5px;
+        white-space: nowrap;
+      }
+      .scouting-item p {
+        font-size: 17.5px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+      }
+      .scouting-item p strong { color: var(--ink); font-weight: 700; }
+
+      /* ---------- In one line (TL;DR) ---------- */
+      .oneline {
+        margin-top: 96px;
+        background: var(--accent-faint);
+        border-radius: 14px;
+        padding: 34px 36px;
+      }
+      .oneline .section-label { margin-bottom: 14px; }
+      .oneline p {
+        font-size: clamp(18px, 2.8vw, 21px);
+        line-height: 1.55;
+        font-weight: 600;
+        color: var(--ink);
+      }
+
+      /* ---------- Jump nav + filters (quiet) ---------- */
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        margin: 88px -24px 0;
+        padding: 16px 24px;
+        background: rgba(255, 255, 255, 0.92);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line-soft);
+      }
+      .toolbar-inner {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 22px;
+        align-items: baseline;
+      }
+      .toolbar-group { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; }
+      .toolbar-label {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-3);
+      }
+      .jump, .filter-btn {
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        border: none;
+        background: none;
+        padding: 2px 0;
+        cursor: pointer;
+        text-decoration: none;
+        color: var(--ink-3);
+        transition: color 0.15s;
+      }
+      .jump:hover, .filter-btn:hover { color: var(--accent-dark); }
+      .filter-btn[aria-pressed="true"] {
+        color: var(--accent-dark);
+        font-weight: 800;
+        text-decoration: underline;
+        text-underline-offset: 5px;
+        text-decoration-thickness: 2px;
+        text-decoration-color: var(--accent);
+      }
+
+      /* ---------- Day sections ---------- */
+      .day { margin-top: 112px; scroll-margin-top: 96px; }
+      .day-head {
+        display: flex;
+        align-items: baseline;
+        gap: 14px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .day-head h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .day-head .day-date {
+        font-size: 13.5px;
+        font-weight: 600;
+        color: var(--ink-3);
+      }
+      .day-head .today-badge {
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+      }
+
+      /* ---------- Stories: headline + one line + source ---------- */
+      .cards { display: grid; }
+      .card {
+        padding: 38px 0;
+        border-top: 1px solid var(--line-soft);
+      }
+      .card[hidden] { display: none; }
+      .card h3 {
+        font-size: 21px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.3;
+      }
+      .one-line {
+        margin-top: 8px;
+        font-size: 16px;
+        line-height: 1.6;
+        font-weight: 500;
+        color: var(--ink-2);
+        max-width: 58ch;
+      }
+      .src-row { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 6px 22px; }
+      .src-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 13.5px;
+        font-weight: 700;
+        text-decoration: none;
+        color: var(--accent-dark);
+      }
+      .src-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+      .src-link .arrow { font-weight: 400; font-size: 12px; }
+
+      /* ---------- Openings / Permission watch ---------- */
+      .panel { margin-top: 112px; scroll-margin-top: 96px; }
+      .panel h2 {
+        font-size: 28px;
+        font-weight: 800;
+        letter-spacing: -0.025em;
+      }
+      .panel .panel-sub {
+        margin-top: 10px;
+        font-size: 15.5px;
+        font-weight: 500;
+        color: var(--ink-3);
+      }
+      .openings { margin-top: 16px; display: grid; }
+      .openings li {
+        display: grid;
+        grid-template-columns: 36px 1fr;
+        gap: 14px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .openings .n {
+        font-weight: 800;
+        font-size: 13px;
+        color: var(--accent);
+        padding-top: 3px;
+      }
+      .openings strong { color: var(--ink); font-weight: 700; }
+
+      .watch-list { margin-top: 16px; display: grid; }
+      .watch-list li {
+        display: grid;
+        grid-template-columns: 130px 1fr;
+        gap: 18px;
+        padding: 26px 0;
+        border-top: 1px solid var(--line-soft);
+        font-size: 16px;
+        line-height: 1.6;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      .watch-when {
+        font-size: 12px;
+        font-weight: 800;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-dark);
+        padding-top: 4px;
+      }
+      .watch-list strong { color: var(--ink); font-weight: 700; }
+
+      footer {
+        margin-top: 112px;
+        border-top: 1px solid var(--line);
+        padding-top: 26px;
+        font-size: 13.5px;
+        color: var(--ink-3);
+        line-height: 1.7;
+        font-weight: 500;
+      }
+      footer a { color: var(--accent-dark); font-weight: 700; text-decoration: none; }
+      footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+      .empty-note {
+        display: none;
+        font-size: 14.5px;
+        color: var(--ink-3);
+        padding: 28px 0 4px;
+      }
+
+      @media (max-width: 560px) {
+        .wrap { padding: 0 20px 110px; }
+        .hero { padding: 56px 0 0; }
+        .toolbar { margin: 64px -20px 0; padding: 14px 20px; }
+        .scouting, .oneline { margin-top: 72px; }
+        .scouting-item { grid-template-columns: 1fr; gap: 4px; padding: 22px 0; }
+        .scouting-item p { font-size: 16.5px; }
+        .oneline { padding: 28px 24px; }
+        .day, .panel { margin-top: 84px; }
+        .card { padding: 30px 0; }
+        .card h3 { font-size: 19px; }
+        .watch-list li { grid-template-columns: 1fr; gap: 3px; padding: 22px 0; }
+        .openings li { padding: 22px 0; }
+        footer { margin-top: 84px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+      }
+    
+      .brief-body h2 { margin-top: 40px; font-size: 20px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; }
+      .brief-body h3 { margin-top: 28px; font-size: 17px; font-weight: 800; }
+      .brief-body p { margin-top: 14px; font-size: 16px; line-height: 1.65; color: var(--ink); }
+      .brief-body ul { margin-top: 12px; padding-left: 20px; list-style: disc; }
+      .brief-body li { margin-top: 12px; font-size: 16px; line-height: 1.65; }
+      .brief-body li p { margin-top: 0; }
+      .brief-body a { color: var(--accent-dark); }
+      .brief-body strong { font-weight: 800; }
+      .brief-meta { margin-top: 18px; font-size: 14px; font-weight: 600; color: var(--ink-3); }
+      .back-link { display: inline-block; margin-top: 26px; font-size: 15px; font-weight: 700; color: var(--accent-dark); text-decoration: none; }
+      .back-link:hover { text-decoration: underline; }
+      .brief-footer { margin-top: 72px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); }
+    </style>
+  </head>
+  <body><div class="wrap">
+    <header class="hero">
+      <p class="byline">Made by Damn JJ for Jessica Branson.</p>
+      <p class="eyebrow">Full daily brief · Briefing #</p>
+      <h1>Real-estate briefing: 2026-12-17 (Thursday, #63)</h1>
+      <p class="lede">The full daily brief behind today&rsquo;s Scouting Report &mdash; every story, flag, and watch item in full.</p>
+      <a class="back-link" href="https://damn-jjs-proptech-brief.onrender.com">&larr; Back to the Scouting Report</a>
+    </header>
+    <article class="brief-body">
+<p>Window: Dec 16 to 17. Plain language; vendor and single-source claims labeled. No em dashes.</p>
+<h2>1. RealScout puts its AI search in buyers&#x27; hands, agent keeps the keys (Dec 16)</h2>
+<p><a href="https://www.inman.com/2026/12/16/realscout-ai-home-search/" target="_blank" rel="noopener">https://www.inman.com/2026/12/16/realscout-ai-home-search/</a> and <a href="https://www.housingwire.com/articles/realscout-client-ai-search/" target="_blank" rel="noopener">https://www.housingwire.com/articles/realscout-client-ai-search/</a></p>
+<ul>
+<li>What: Inman and HousingWire, both read directly, report RealScout launched Client AI Search Dec 16. Buyers describe a home in plain language, the tool turns it into an MLS search, and results explain trade-offs instead of silently dropping criteria: three bedrooms plus a convertible room can stand in for four, style is inferred from MLS fields, remarks, and construction dates, and thin results come with suggested loosening and how many homes each change adds. Access still starts with an agent: only clients of eligible RealScout agents in supported MLS markets, capabilities vary by local MLS rules, buyer searches land in saved alerts where the agent can review and edit them, and school or market questions route back to the agent. Also in the batch: Hot Sheets, commute-time search, eXp coming-soon listings beside the Zillow Preview inventory already shown, a rebuilt agent app, Compare Plus pricing tool, and a public API with a direct ChatGPT and Claude connection promised for February. Vendor claims, unverified here: more than 100,000 professionals served, most advanced AI home search, and the unnamed rival tests CEO Andrew Flachner described at the press demo.</li>
+<li>Opportunity: This is the sanctioned shape again, consumer AI inside the agent relationship, permissioned by MLS, with the agent seeing every change. Reverse-engineer the trade-off explainer and the criteria receipt: what the buyer asked, what was loosened, what it added. That receipt is also the answer to Flachner&#x27;s own charge that rivals silently drop criteria. For Jessica, RealScout aggregating pre-market sources, Zillow Preview plus eXp coming-soon, with Open Real Estate named as on its radar, is the agent-side aggregator whitespace from November being built by an incumbent.</li>
+</ul>
+<h2>2. brightplace raises $2M pre-seed on AI-referred renters (Dec 17; vendor wire)</h2>
+<p><a href="https://www.einpresswire.com/article/963196636/brightplace-raises-2m-pre-seed-as-renters-and-ai-agents-drive-rapid-adoption" target="_blank" rel="noopener">https://www.einpresswire.com/article/963196636/brightplace-raises-2m-pre-seed-as-renters-and-ai-agents-drive-rapid-adoption</a></p>
+<ul>
+<li>What: EIN Presswire release, read directly, Finsmes lists the same round. brightplace, an AI-native rental platform, raised $2 million pre-seed from Communitas Capital, RET Ventures, Ciao Capital, and Lettermark. Vendor claims, unverified here: tour booking since Sept 25 across 265 cities and 162 management companies, AI tools drive one-third of traffic, ChatGPT referrals grew 2.5 times in November, and renters arriving through ChatGPT book tours at seven times the rate of traditional search, with no paid search or lead buying.</li>
+<li>Opportunity: Rental, not agent-tech, but the distribution lesson is the point. Being the answer inside ChatGPT is now a fundable channel with a conversion claim attached. The for-sale version, an agent&#x27;s listings and showing slots surfaced inside AI assistants with booking attached, is still mostly portals. Whoever makes independent agents findable and bookable there, with permission, owns a new front door.</li>
+</ul>
+<h2>3. Three independents form Partnering Worldwide (Dec 16)</h2>
+<p><a href="https://www.housingwire.com/articles/partnering-worldwide-brokerage-alliance/" target="_blank" rel="noopener">https://www.housingwire.com/articles/partnering-worldwide-brokerage-alliance/</a></p>
+<ul>
+<li>What: HousingWire, with RISMedia and Real Estate News reporting the same Dec 16 announcement. Brown Harris Stevens, FirstTeam, and Lamacchia Realty formed a marketing and referral alliance: cross-market listing promotion, agent networking, referral pathways across New York, Southern California, New England, and Florida, each firm staying independent. No combined brokerage, no shared MLS, no referral volume promised in the announcement as reported.</li>
+<li>Opportunity: Independents are buying reach without selling. The product gap is the plumbing under alliances like this: a shared listing-promotion feed, referral routing with status, and credit for who sent whom, sold to the alliance instead of to one brokerage. Small market, clear buyer, no MLS data of your own needed if members supply their listings.</li>
+</ul>
+<h2>Also noted</h2>
+<ul>
+<li>Topmoon, Austin, raised an undisclosed several-million-dollar seed led by Impa Ventures for done-for-you AI listing videos checked by human editors, reported Dec 17 by Dealroom. No amount, customer, or revenue figures disclosed; sector signal only, and it sits next to the Pennsylvania disclosure duty below. <a href="http://dealroom.co/news/182664-topmoon-raises-seed-round-for-ai-real-estate-videos/" target="_blank" rel="noopener">http://dealroom.co/news/182664-topmoon-raises-seed-round-for-ai-real-estate-videos/</a></li>
+</ul>
+<h2>Whitespace</h2>
+<p>The disclosure label that travels with the photo. Pennsylvania&#x27;s duty starts Dec 21, California and Wisconsin follow Jan 1, and the rules conflict in placement: Pennsylvania guidance says watermark each qualifying photo, Bright MLS practice says disclose in remarks and keep text off the photo. A tool that tags each AI-edited asset once, what changed, which rule applies where it will run, and renders the right label per channel, sells to every staging and video vendor now shipping into these deadlines. It needs no MLS data and the deadline does the selling.</p>
+<h2>Permission watch</h2>
+<ul>
+<li>Pennsylvania Act 99 of 2026 takes effect Dec 21, four days out. GenLens covered the general law Dec 16; the real-estate layer, from the Pennsylvania Association of Realtors FAQ read directly today: it likely covers listing photos, video, floor plans, email, and social content when AI content creates a false consumer perception; disclosure must be clear, at first presentation, in the same medium, and hard to remove, which likely means a watermark on every qualifying photo, not a remarks footnote; virtually staged alone may not be enough; text-only content is excepted; enforcement by the Attorney General or district attorneys, civil fine up to $3,000 plus costs. The law does not name real estate and key terms are undefined, so this is guidance, not settled law. <a href="https://www.parealtors.org/resources/ai-deceptive-advertising-act/" target="_blank" rel="noopener">https://www.parealtors.org/resources/ai-deceptive-advertising-act/</a></li>
+<li>Tuccori: still no final approval. Inman, Dec 15, reports the Dec 14 briefs are in: class counsel puts average recovery at $359.64 per claim across 229,216 claims, Batton objectors argue the claims are worth far more, and Judge Jenkins has yet to rule with no decision date announced. Do not cite approval. <a href="https://www.inman.com/2026/12/15/tuccori-homebuyer-commission-settlements-claim-amount/" target="_blank" rel="noopener">https://www.inman.com/2026/12/15/tuccori-homebuyer-commission-settlements-claim-amount/</a></li>
+<li>NAR and MLS data access: no new rule surfaced today. Results recycle the November four-policy MLS package and the Dec 16 Broker Power Hour listing, matching today&#x27;s research briefing.</li>
+<li>RESO: no new release surfaced today; the December Add/Edit issue and Jan 1, 2027 endorsement expirations stand as last reported.</li>
+<li>SFARMLS: no December vendor-credentialing news surfaced. Topic 14 open questions unchanged, so topics.md was not updated.</li>
+</ul>
+    </article>
+    <footer class="brief-footer">Compiled from Damn JJ&rsquo;s daily briefings. Vendor figures are company claims. &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/2026-12-17.html">Short edition</a> &middot; <a href="https://damnjjwtf.github.io/proptect-brief/archive/">Archive</a></footer>
+  </div></body></html>

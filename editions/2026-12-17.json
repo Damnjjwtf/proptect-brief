@@ -1,0 +1,91 @@
+{
+  "date_label": "Dec 17, 2026",
+  "briefings": "Briefing #63",
+  "hook": "Buyers get AI home search, but the agent keeps control. A new state rule may force labels on AI listing photos.",
+  "market_map": "Three stories today: RealScout AI search, a $2M rental raise, and three brokerages teaming up. The label rule is the deadline to watch.",
+  "where_we_play": "Build a label that travels with each AI-edited photo. Tag what changed and which state rule applies, then show the right label per site. Pennsylvania starts Dec 21, and California and Wisconsin follow Jan 1.",
+  "one_line": "The disclosure label that travels with the photo.",
+  "days": [
+    {
+      "date": "2026-12-17",
+      "stories": [
+        {
+          "title": "RealScout gives buyers AI search, agent keeps control (Dec 16)",
+          "summary": "Inman and HousingWire say RealScout launched Client AI Search Dec 16. Buyers describe a home in plain words. The tool searches MLS, the shared listing database agents use. It explains trade-offs and shows the agent every change.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "inman.com",
+              "url": "https://www.inman.com/2026/12/16/realscout-ai-home-search/"
+            },
+            {
+              "label": "housingwire.com",
+              "url": "https://www.housingwire.com/articles/realscout-client-ai-search/"
+            }
+          ]
+        },
+        {
+          "title": "brightplace raises $2M on renters from AI chat (Dec 17)",
+          "summary": "A company release says brightplace raised $2 million in early funding. It claims ChatGPT renters book tours seven times more often. That is a company claim, not checked here. Being the answer inside AI chat is now a fundable channel.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "einpresswire.com",
+              "url": "https://www.einpresswire.com/article/963196636/brightplace-raises-2m-pre-seed-as-renters-and-ai-agents-drive-rapid-adoption"
+            }
+          ]
+        },
+        {
+          "title": "Three independent brokerages form Partnering Worldwide (Dec 16)",
+          "summary": "HousingWire says Brown Harris Stevens, FirstTeam, and Lamacchia Realty formed an alliance Dec 16. They will promote listings and pass referrals across four regions. Each firm stays independent. No shared listing database was announced.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "housingwire.com",
+              "url": "https://www.housingwire.com/articles/partnering-worldwide-brokerage-alliance/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The disclosure label that travels with the photo",
+      "text": "Build a label that travels with each AI-edited photo. Tag what changed and which state rule applies, then show the right label per site. Pennsylvania starts Dec 21, and California and Wisconsin follow Jan 1."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 21",
+      "title": "Pennsylvania AI ad rule starts Dec 21",
+      "text": "The new state law starts Dec 21, four days out. Guidance says AI listing photos may need a watermark, a mark showing the image is AI-made. Fines can reach $3,000 plus costs: https://www.parealtors.org/resources/ai-deceptive-advertising-act/"
+    },
+    {
+      "when": "Dec 15",
+      "title": "Tuccori: still no final approval",
+      "text": "Inman said Dec 15 that final approval is still pending. The average claim is $359.64, across 229,216 claims. No ruling date is set: https://www.inman.com/2026/12/15/tuccori-homebuyer-commission-settlements-claim-amount/"
+    },
+    {
+      "when": "Dec 16",
+      "title": "No new listing-data rule found",
+      "text": "No new rule surfaced from NAR, the national Realtor group. None surfaced for MLS either. Results repeat the November four-policy package."
+    },
+    {
+      "when": "Jan 1",
+      "title": "RESO: no new release found",
+      "text": "RESO, the group that sets listing-data standards, showed no new release. The December Add/Edit issue stands. Jan 1, 2027 expirations also stand."
+    },
+    {
+      "when": "Dec 17",
+      "title": "SFARMLS: no December vendor news",
+      "text": "SFARMLS, the San Francisco listing database, showed no December vendor news. Topic 14 questions are unchanged. So topics.md was not updated."
+    }
+  ]
+}
