@@ -1,0 +1,88 @@
+{
+  "date_label": "Dec 18, 2026",
+  "briefings": "Briefing #64",
+  "hook": "Zillow signed a deal with NTREIS, the North Texas listing system. Its MLS, the shared listing database agents use, controls AI use.",
+  "market_map": "Three stories today: that Zillow deal, a platform counting MLS sign-ups first, and AI 3D tours. Consent is the thread through all three.",
+  "where_we_play": "Build the consent ledger for MLSs and their vendors. Track which vendor got which listings, for what use, and who approved it. Show agents where their listing data went. It needs no listing data of its own.",
+  "one_line": "The AI consent ledger.",
+  "days": [
+    {
+      "date": "2026-12-18",
+      "stories": [
+        {
+          "title": "Zillow and NTREIS: no AI pass-along without MLS consent (Dec 17)",
+          "summary": "Real Estate News says Zillow and NTREIS signed a new data deal Dec 17. NTREIS, the North Texas listing system, has over 53,000 subscribers. Zillow cannot pass data to outside AI firms, for training or their own gain, without direct consent. The license text was not published, so exact limits are unverified.",
+          "tags": [
+            "pipes",
+            "policy"
+          ],
+          "sources": [
+            {
+              "label": "realestatenews.com",
+              "url": "https://www.realestatenews.com/2026/12/17/zillow-ntreis-partner-on-data-license-built-for-the-ai-era"
+            }
+          ]
+        },
+        {
+          "title": "Open Real Estate's first scoreboard is MLS sign-ups (Dec 17)",
+          "summary": "HomeServices CEO Chris Kelly called Open Real Estate his firm's biggest 2027 chance. HomeServices, Real REMAX Group, eXp, and Keller Williams back it. It is due in early 2027. Kelly will judge it first by MLS sign-ups, then data completeness.",
+          "tags": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "realestatenews.com",
+              "url": "https://www.realestatenews.com/2026/12/17/chris-kelly-openre-is-homeservices-biggest-opportunity-in-2027"
+            }
+          ]
+        },
+        {
+          "title": "stepinside turns a listing link into a 3D tour (Dec 17; vendor claim)",
+          "summary": "Product Hunt listed stepinside Dec 17, a single source. Paste a Zillow, Redfin, or Airbnb link or an address, says the maker. It says GPT-6.3 Astra builds a walkable 3D tour from photos and floor plans. The layout is AI-made, may differ from the home, and tours are public.",
+          "tags": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "producthunt.com",
+              "url": "https://www.producthunt.com/products/stepinside"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The AI consent ledger",
+      "text": "Build the consent ledger for MLSs and their vendors. Track which vendor got which listings, for what use, and who approved it. Show agents where their listing data went. It needs no listing data of its own."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 17",
+      "title": "Compass and the MLSs: filing, not a ruling",
+      "text": "Law360's Dec 17 index is a single source, not opened in full. It says MLSs asked a New York court to reject Compass's bid to dismiss antitrust suits over cooperation rules. Existing listing rules are unchanged: https://www.law360.co.uk/california/news?nl_pk=87b5ceb4-66ad-46f1-b8f9-a0324e649e34&page=1"
+    },
+    {
+      "when": "Dec 17",
+      "title": "RESO: old certifications start expiring",
+      "text": "RESO sets listing-data standards, posted Dec 17. Certifications over two years old start expiring January 2027. MLSs should prepare to recertify: https://www.reso.org/blog/author/claire-northrop/"
+    },
+    {
+      "when": "Dec 21",
+      "title": "Pennsylvania Act 99 starts Dec 21",
+      "text": "Pennsylvania Act 99 takes effect Dec 21, three days out. The guidance layer was covered Dec 17 and stands. California and Wisconsin listing-photo duties follow Jan 1, 2027."
+    },
+    {
+      "when": "Dec 14",
+      "title": "Tuccori: still no final approval",
+      "text": "No final approval order surfaced today. Dec 14 briefs are in, and Judge Jenkins has yet to rule. Do not cite approval, as reported Dec 15 and carried Dec 17."
+    },
+    {
+      "when": "Dec 18",
+      "title": "NAR and SFARMLS: no new rule found",
+      "text": "No new data-access rule surfaced from NAR, the national Realtor group. No vendor news surfaced for SFARMLS, the San Francisco listing database. Topic 14 questions are unchanged, so topics.md was not updated."
+    }
+  ]
+}
