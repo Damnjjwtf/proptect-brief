@@ -1,0 +1,88 @@
+{
+  "date_label": "Dec 19, 2026",
+  "briefings": "Briefing #65",
+  "hook": "NTREIS, the North Texas listing system, will pay brokers from Zillow's license. Survey leaders still miss broker pain, and Lofty adds build-your-own agents.",
+  "market_map": "Three stories today: broker pay from an AI license, a survey on listing data pain, and Lofty's agent builder. Permission is the thread: who may use data, and who gets paid.",
+  "where_we_play": "Build the MLS-owned MCP gateway, priced like a license, not a feed. An MLS is the shared listing database agents use. MCP is a standard plug that lets an AI tool pull data. Each tool gets one named job, consent, broker credit, and a usage meter, so SFARMLS, the San Francisco listing database, is a first talk through Jessica.",
+  "one_line": "Own the AI plug, pay the brokers.",
+  "days": [
+    {
+      "date": "2026-12-19",
+      "stories": [
+        {
+          "title": "NTREIS deal, day two: brokers get paid, MLS-owned MCP server advised (Dec 18)",
+          "summary": "Inman says NTREIS, the North Texas listing system, will send Zillow license money to brokers. It flows through NTREIS Rewards, started July 2026. Terms stay secret, and OpenAI is not named. Victor Lund advises each MLS, the shared listing database agents use, to run its own MCP server, a standard plug that lets an AI tool pull data.",
+          "tags": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "inman.com",
+              "url": "https://www.inman.com/2026/12/18/zillow-ntreis-ai-listing-data/"
+            }
+          ]
+        },
+        {
+          "title": "MLS leaders miss broker pain, and governance beats tech (Dec 17 survey)",
+          "summary": "Inman reports a survey of 85 MLS leaders in 33 states, Nov 9 to 30. MLS means the shared listing database agents use. Only 18 percent expect Open Real Estate live listings by June 30, 2027, and 45 percent are unsure. And 84 percent want local rules checked at entry, while 58 percent back MLS-led entry.",
+          "tags": [
+            "pipes",
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "inman.com",
+              "url": "https://www.inman.com/2026/12/17/mls-open-real-estate-survey-clint-skutchan-listing-data/"
+            }
+          ]
+        },
+        {
+          "title": "Lofty ships build-your-own agents inside its CRM (Dec 18; vendor changelog)",
+          "summary": "Lofty's own notes say users can now build AI agents by describing the job. CRM means the system agents use to track leads. Sales Agent now answers calls too, on Max and Team plans. Listing buttons grey out where an agent cannot use that listing.",
+          "tags": [
+            "agent"
+          ],
+          "sources": [
+            {
+              "label": "help.lofty.com",
+              "url": "https://help.lofty.com/hc/en-us/articles/60290105953179-Lofty-Updates-December-18-2026"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The MLS-owned MCP gateway, priced like a license, not a feed",
+      "text": "Build an MLS-run gateway where each AI tool gets one named job. An MLS is the shared listing database agents use, and MCP is a standard plug that lets an AI tool pull data. Add consent, broker credit, and a usage meter for Rewards-style payout. Nobody sells this yet, and SFARMLS, the San Francisco listing database, is a first talk through Jessica."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 21",
+      "title": "Pennsylvania Act 99 starts Dec 21",
+      "text": "Pennsylvania Act 99 takes effect Dec 21, two days out. Disclosure must come at first showing, in the same medium, and be hard to remove. So build it into how the ad is made."
+    },
+    {
+      "when": "Jan 28",
+      "title": "Compass and the MLSs: no ruling",
+      "text": "No ruling yet; yesterday's filing from the MLS side still stands, and MLS means the shared listing database agents use. One summary puts the hearing Jan 28, 2027, single-source and unverified. Local rules are unchanged."
+    },
+    {
+      "when": "Dec 14",
+      "title": "Tuccori: still no final approval",
+      "text": "No final approval order surfaced today. Dec 14 briefs are in, and Judge Jenkins has yet to rule. Do not cite approval."
+    },
+    {
+      "when": "Dec 18",
+      "title": "NAR 2027 policy and RESO recertification",
+      "text": "No new rule from NAR, the national Realtor group, today. Its handbook is still due January 2027. RESO, the group that sets listing-data standards, starts recertifying old approvals in January 2027."
+    },
+    {
+      "when": "Dec 19",
+      "title": "SFARMLS: no vendor news found",
+      "text": "No vendor news for SFARMLS, the San Francisco listing database, today. Topic 14 questions are unchanged. So topics.md was not updated."
+    }
+  ]
+}
