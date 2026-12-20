@@ -1,0 +1,66 @@
+{
+  "date_label": "Dec 20, 2026",
+  "briefings": "Briefing #66",
+  "hook": "A quiet Sunday. One date now matters: Jan 28, when a panel hears the Compass cases.",
+  "market_map": "One story today: the Compass fight with the listing databases moves to a Jan 28 hearing. Rules, not new tools, set the next move.",
+  "where_we_play": "Nothing to build today. Plan any Jessica pitch on today's local rules, not a Compass win. An MLS is the shared listing database agents use. Jan 28 will help price private and pre-market listing tools.",
+  "one_line": "Jan 28 decides more than today does.",
+  "days": [
+    {
+      "date": "2026-12-20",
+      "stories": [
+        {
+          "title": "Compass and the MLSs: Jan 28 hearing confirmed, OneKey case paused (Dec 18)",
+          "summary": "HousingWire and Real Estate News both confirm the Jan 28, 2027 hearing. An MLS is the shared listing database agents use. The panel weighs two suits against Compass and Compass's 16 suits. OneKey's case is paused while that choice is made.",
+          "tags": [
+            "policy",
+            "pipes"
+          ],
+          "sources": [
+            {
+              "label": "housingwire.com",
+              "url": "https://www.housingwire.com/articles/mls-plaintiffs-compass-lawsuits-together/"
+            },
+            {
+              "label": "realestatenews.com",
+              "url": "https://www.realestatenews.com/2026/12/18/mlss-push-back-against-compass-bid-to-split-cases"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "No new gap today: yesterday's gateway still stands",
+      "text": "Yesterday's MLS-run gateway is still the open slot. An MLS is the shared listing database agents use, and MCP is a standard plug that lets an AI tool pull data. No new US agent tool launched today. Next movement is rules: Pennsylvania Dec 21, then Compass Jan 28."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 21",
+      "title": "Pennsylvania Act 99 starts Dec 21",
+      "text": "Pennsylvania Act 99 takes effect tomorrow, Dec 21. The Dec 19 brief has the detail, so it is not repeated here."
+    },
+    {
+      "when": "Jan 28",
+      "title": "Compass hearing confirmed for Jan 28",
+      "text": "HousingWire and Real Estate News confirm Jan 28, 2027, and an MLS is the shared listing database agents use. OneKey's pause was granted Dec 16. No ruling yet on the rules."
+    },
+    {
+      "when": "Dec 20",
+      "title": "Tuccori: still no final approval",
+      "text": "No final approval order surfaced today. Do not cite approval."
+    },
+    {
+      "when": "Jan 2027",
+      "title": "NAR 2027 policy: no new rule",
+      "text": "No new rule today from NAR, the national Realtor group. Its 2027 handbook is still expected in January 2027."
+    },
+    {
+      "when": "Dec 20",
+      "title": "SFARMLS: no vendor news found",
+      "text": "No vendor news for SFARMLS, the San Francisco listing database, today. Topic 14 questions are unchanged."
+    }
+  ]
+}
