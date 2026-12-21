@@ -1,0 +1,80 @@
+{
+  "date_label": "Dec 21, 2026",
+  "briefings": "Briefing #67",
+  "hook": "A quiet Monday. Appraisers still have no AI terms, and a new staging tool skips the label.",
+  "market_map": "Two stories today: who may keep AI answers from listing data, and a staged photo with no label.",
+  "where_we_play": "Build the receipt for AI answers. An MLS is the shared listing database agents use. MCP is a standard plug that lets an AI tool pull data. For Jessica, sell that trail to SFARMLS, the San Francisco listing database, and to appraisers too.",
+  "one_line": "The answer plus the trail.",
+  "days": [
+    {
+      "date": "2026-12-21",
+      "stories": [
+        {
+          "title": "Appraisers missing from MLS AI terms as blocked bot logins climb (Dec 20)",
+          "summary": "ValuSignal found no AI terms for appraisers in three new data plugs or the North Texas deal. Solid Earth says it blocks well over 2,000 AI tries a day, near 3,000. That is up from under 10 a day early this year. The count is the company's own claim, unchecked outside.",
+          "tags": [
+            "pipes",
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "valusignal.com",
+              "url": "https://www.valusignal.com/blog/mls-ai-listing-data-appraisers"
+            }
+          ]
+        },
+        {
+          "title": "Stagingmate ships watermark-free staged photos as Pennsylvania label law starts (Dec 21; vendor claim)",
+          "summary": "TinyLaunch lists it Dec 21, single source, no outside check; first 10 photos free, 12 styles. It says a room photo becomes staged in under a minute, with walls and fixtures kept true. Watermark-free means no hidden mark showing it is AI-made. No label, original photo, or state rule is mentioned.",
+          "tags": [
+            "ai"
+          ],
+          "sources": [
+            {
+              "label": "tinylaunch.com",
+              "url": "https://www.tinylaunch.com/launch/33725-stagingmate"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "openings": [
+    {
+      "title": "The answer plus the trail",
+      "text": "AI answers need a receipt appraisers can keep. Save listing IDs, filters, dropped counts, and original photos. Add consent scope and a right to keep the record. It needs no listings and fits the Dec 19 gateway."
+    }
+  ],
+  "watch": [
+    {
+      "when": "Dec 21",
+      "title": "Pennsylvania Act 99 starts today",
+      "text": "Act 99 takes effect Dec 21. For listings, the duty turns on a false impression, not AI use alone."
+    },
+    {
+      "when": "Jan 28",
+      "title": "Compass and the MLSs: no new ruling",
+      "text": "No new filing or ruling surfaced today. The Jan 28, 2027 hearing and OneKey stay stand as filed Dec 20."
+    },
+    {
+      "when": "Dec 21",
+      "title": "Tuccori: still no final approval",
+      "text": "No final approval order surfaced today. Do not cite approval."
+    },
+    {
+      "when": "Jan 2027",
+      "title": "NAR 2027 policy: no new rule",
+      "text": "No new rule today from NAR, the national Realtor group. The handbook is due in January 2027. RESO, the group that sets listing-data standards, then recertifies old certifications."
+    },
+    {
+      "when": "Dec 14",
+      "title": "California DRE advisory already on file",
+      "text": "The Dec 14 private-listings advisory was filed Dec 15. Today's searches only recirculated it."
+    },
+    {
+      "when": "Dec 21",
+      "title": "SFARMLS: no vendor news found",
+      "text": "No vendor news for SFARMLS, the San Francisco listing database, today. Topic 14 questions are unchanged."
+    }
+  ]
+}
